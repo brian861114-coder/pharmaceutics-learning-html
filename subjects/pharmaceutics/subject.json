@@ -1,0 +1,62 @@
+{
+  "$schema": "../../docs/learning-html/textbook-subject.schema.json",
+  "schema_version": 1,
+  "subject": {"slug": "pharmaceutics", "title": "藥劑學 I（Pharmaceutics I, Liaw 2024）", "language": "zh-TW"},
+  "source": {
+    "edition": "2024 lecture",
+    "authors": ["廖嘉鴻 (Liaw)"],
+    "files": [{"path": "sources/pharmaceutics/textbook/2024_Liaw_Pharmaceutics_I.pdf", "kind": "pdf", "status": "complete", "sha256": "e33216f05256c9d447306b4aedce3b23eaa24119852904b90fa2486e7aebb208"}],
+    "metadata": [
+      {"path": "sources/pharmaceutics/metadata/book_structure.json", "kind": "book_structure", "status": "NEEDS_CHECK"},
+      {"path": "sources/pharmaceutics/metadata/fig_map.json", "kind": "figure_index", "status": "NEEDS_CHECK"}
+    ],
+    "status": "partial",
+    "notes": ["來源為 142 頁投影片。正式語言為 zh-TW；章節頁另提供英文層，由閱讀設定切換。"]
+  },
+  "scope": {
+    "mode": "full",
+    "included_chapters": ["ch01", "ch02", "ch03", "ch04", "ch05", "ch06", "ch07", "ch08", "ch09"],
+    "excluded": [],
+    "status": "partial"
+  },
+  "pilot": {"chapter_id": "ch04", "status": "partial", "notes": "講義 Chapter 3 Adsorption（PDF p41–48）。雙語切換與插圖覆蓋的校準章。"},
+  "chapters": [
+    {"id": "ch01", "number": 1, "title": "膠體與分散系統", "source": {"ref": "sources/pharmaceutics/metadata/book_structure.json#chapters[0]", "page_range": [1, 10], "status": "complete"}, "html": "subjects/pharmaceutics/html/chapters/ch01_colloid_zh.html", "status": "draft"},
+    {"id": "ch02", "number": 2, "title": "流變學", "source": {"ref": "sources/pharmaceutics/metadata/book_structure.json#chapters[1]", "page_range": [11, 28], "status": "complete"}, "html": "subjects/pharmaceutics/html/chapters/ch02_rheology_zh.html", "status": "draft"},
+    {"id": "ch03", "number": 3, "title": "分子量與粒子重量", "source": {"ref": "sources/pharmaceutics/metadata/book_structure.json#chapters[2]", "page_range": [29, 40], "status": "complete"}, "html": "subjects/pharmaceutics/html/chapters/ch03_molecular_weight_zh.html", "status": "draft"},
+    {"id": "ch04", "number": 4, "title": "吸附", "source": {"ref": "sources/pharmaceutics/metadata/book_structure.json#chapters[3]", "page_range": [41, 48], "status": "complete"}, "html": "subjects/pharmaceutics/html/chapters/ch04_adsorption_zh.html", "status": "draft", "pilot": true, "notes": ["講義標為 Chapter 3；本教材章號為 ch04。"]},
+    {"id": "ch05", "number": 5, "title": "微粉學", "source": {"ref": "sources/pharmaceutics/metadata/book_structure.json#chapters[4]", "page_range": [49, 60], "status": "complete"}, "html": "subjects/pharmaceutics/html/chapters/ch05_micromeritics_zh.html", "status": "draft"},
+    {"id": "ch06", "number": 6, "title": "界面活性劑", "source": {"ref": "sources/pharmaceutics/metadata/book_structure.json#chapters[5]", "page_range": [61, 93], "status": "complete"}, "html": "subjects/pharmaceutics/html/chapters/ch06_surfactant_zh.html", "status": "draft"},
+    {"id": "ch07", "number": 7, "title": "疏液膠體與凝膠", "source": {"ref": "sources/pharmaceutics/metadata/book_structure.json#chapters[6]", "page_range": [95, 109], "status": "NEEDS_CHECK"}, "html": "subjects/pharmaceutics/html/chapters/ch07_lyophobic_colloids_zh.html", "status": "draft", "notes": ["講義無章號；p94 空白略過。"]},
+    {"id": "ch08", "number": 8, "title": "懸浮液", "source": {"ref": "sources/pharmaceutics/metadata/book_structure.json#chapters[7]", "page_range": [110, 125], "status": "complete"}, "html": "subjects/pharmaceutics/html/chapters/ch08_suspension_zh.html", "status": "draft"},
+    {"id": "ch09", "number": 9, "title": "乳劑與洗劑", "source": {"ref": "sources/pharmaceutics/metadata/book_structure.json#chapters[8]", "page_range": [126, 142], "status": "complete"}, "html": "subjects/pharmaceutics/html/chapters/ch09_emulsion_zh.html", "status": "draft"}
+  ],
+  "coverage": {"path": "docs/subjects/pharmaceutics/coverage.json", "status": "partial"},
+  "pipeline": {
+    "stages": ["prepare", "source", "coverage", "generate", "crops", "verify", "review"],
+    "generator": {
+      "mode": "disabled",
+      "enabled": false,
+      "command": [],
+      "timeout_seconds": 900,
+      "working_directory": "build/textbook_pipeline/pharmaceutics/staging/{chapter}",
+      "input_manifest": "pipeline-input.json",
+      "output_manifest": "generator-output.json",
+      "output_contract_version": 1,
+      "prompt_path": "shared/prompts/textbook-generator.md",
+      "prompt_version": "v1",
+      "model": "NEEDS_CHECK",
+      "notes": "預設人工／Cursor 填 IR；不得啟用 API generator。"
+    },
+    "checkpoint_dir": "build/textbook_pipeline/pharmaceutics/checkpoints"
+  },
+  "security": {
+    "status": "safe",
+    "shell": false,
+    "env_allowlist": ["PATH", "PYTHONPATH", "TEXTBOOK_SUBJECT", "TEXTBOOK_CHAPTER", "TEXTBOOK_STAGE", "TEXTBOOK_STAGING"],
+    "publish_requires_apply": true,
+    "notes": ["禁止把生成輸出直接標成 ready。"]
+  },
+  "status": "draft",
+  "notes": ["本科目章節頁使用 data-bilingual。插圖等人工裁切後再補。"]
+}

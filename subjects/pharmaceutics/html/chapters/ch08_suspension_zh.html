@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="zh-TW" data-theme="light" data-font="medium" data-width="wide" data-bilingual="true">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="藥劑學 I 懸浮液：熱力學安定性、沉降體積比 F、絮凝度 β、去絮凝與絮凝比較、絮凝劑機制、結構化載體與配方製備。">
+  <title>第 8 章 懸浮液｜藥劑學 I</title>
+  <script>window.MathJax={loader:{load:["[tex]/boldsymbol"]},tex:{packages:{"[+]":["boldsymbol"]},inlineMath:[["$","$"]],displayMath:[["$$","$$"]],tags:"ams"},startup:{typeset:false}};</script>
+  <script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+  <link rel="stylesheet" href="../../../../shared/core.css">
+  <link rel="stylesheet" href="../../../../shared/navigation.css" data-shared-navigation>
+  <script src="../../../../shared/core.js" defer></script>
+</head>
+<body>
+<a class="portal-home-link" href="../../index.html">← 返回學習中心</a>
+<nav class="sidebar" aria-label="本章目錄">
+  <div class="sidebar-header">
+    <div class="sidebar-subtitle"><span data-content-lang="zh" lang="zh-TW">藥劑學 I</span><span data-content-lang="en" lang="en">Pharmaceutics I</span></div>
+    <h2 class="sidebar-title"><span data-content-lang="zh" lang="zh-TW">懸浮液</span><span data-content-lang="en" lang="en">Suspensions</span></h2>
+  </div>
+  <ul class="toc">
+    <li class="ns"><span data-content-lang="zh" lang="zh-TW">本章預覽</span><span data-content-lang="en" lang="en">Overview</span></li>
+    <li class="nsub"><a href="#preview"><span data-content-lang="zh" lang="zh-TW">核心問題與學習目標</span><span data-content-lang="en" lang="en">Question and objectives</span></a></li>
+    <li class="ns"><span data-content-lang="zh" lang="zh-TW">核心內容</span><span data-content-lang="en" lang="en">Core content</span></li>
+    <li class="nsub"><a href="#s8-1"><span data-content-lang="zh" lang="zh-TW">8.1 定義與品質要求</span><span data-content-lang="en" lang="en">8.1 Definitions and qualities</span></a></li>
+    <li class="nsub"><a href="#s8-2"><span data-content-lang="zh" lang="zh-TW">8.2 熱力學與粒子交互作用</span><span data-content-lang="en" lang="en">8.2 Thermodynamics and interactions</span></a></li>
+    <li class="nsub"><a href="#s8-3"><span data-content-lang="zh" lang="zh-TW">8.3 沉降參數 F 與絮凝度</span><span data-content-lang="en" lang="en">8.3 Sedimentation F and beta</span></a></li>
+    <li class="nsub"><a href="#s8-4"><span data-content-lang="zh" lang="zh-TW">8.4 去絮凝與絮凝比較</span><span data-content-lang="en" lang="en">8.4 Deflocculated vs flocculated</span></a></li>
+    <li class="nsub"><a href="#s8-5"><span data-content-lang="zh" lang="zh-TW">8.5 絮凝劑與機制</span><span data-content-lang="en" lang="en">8.5 Flocculating agents</span></a></li>
+    <li class="nsub"><a href="#s8-6"><span data-content-lang="zh" lang="zh-TW">8.6 配方設計與製備儲存</span><span data-content-lang="en" lang="en">8.6 Formulation and preparation</span></a></li>
+    <li class="ns"><span data-content-lang="zh" lang="zh-TW">章末整理</span><span data-content-lang="en" lang="en">Wrap-up</span></li>
+    <li><a href="#summary"><span data-content-lang="zh" lang="zh-TW">本章摘要</span><span data-content-lang="en" lang="en">Summary</span></a></li>
+    <li><a href="#common-mistakes"><span data-content-lang="zh" lang="zh-TW">常見錯誤</span><span data-content-lang="en" lang="en">Common mistakes</span></a></li>
+    <li><a href="#self-check"><span data-content-lang="zh" lang="zh-TW">自我檢測</span><span data-content-lang="en" lang="en">Self-check</span></a></li>
+    <li><a href="#extras"><span data-content-lang="zh" lang="zh-TW">延伸閱讀</span><span data-content-lang="en" lang="en">Further reading</span></a></li>
+  </ul>
+  <div class="sidebar-tools"><button type="button" data-action="toggle-theme" aria-label="切換深色或淺色模式">切換顯示主題</button></div>
+</nav>
+
+<main class="chapter-page" data-chapter-title="懸浮液" data-prev-href="ch07_lyophobic_colloids_zh.html" data-prev-label="疏液膠體與凝膠" data-next-href="ch09_emulsion_zh.html" data-next-label="乳劑與洗劑">
+  <header class="chapter-header">
+    <div class="tag">Ch 8 · lecture Chapter 6</div>
+    <h1><span data-content-lang="zh" lang="zh-TW">懸浮液</span><span data-content-lang="en" lang="en">Suspensions</span></h1>
+    <p class="chapter-subtitle" lang="en">Pharmaceutics I · Liaw 2024 · PDF pp. 110–125</p>
+    <div class="chapter-meta" data-display-group="source"><span>Pharmaceutics I</span><span>廖嘉鴻 (Liaw)</span><span>pp. 110–125</span></div>
+  </header>
+
+  <section id="preview">
+    <h2><span data-content-lang="zh" lang="zh-TW">本章預覽</span><span data-content-lang="en" lang="en">Chapter preview</span></h2>
+    <div class="chapter-preview" data-display-group="orientation">
+      <h3><span data-content-lang="zh" lang="zh-TW">核心問題</span><span data-content-lang="en" lang="en">Core question</span></h3>
+      <div class="core-question">
+        <span data-content-lang="zh" lang="zh-TW">不溶性固體藥物如何均勻分散於液體中？熱力學不穩定性如何驅使沉降與結塊？配方又該如何運用受控絮凝與結構化載體確保均一劑量與容易再分散？</span>
+        <span data-content-lang="en" lang="en">How are insoluble solid drugs uniformly dispersed in a liquid, how does thermodynamic instability drive settling and caking, and how are controlled flocculation and structured vehicles used to ensure dosage uniformity and easy redispersibility?</span>
+      </div>
+      <h3><span data-content-lang="zh" lang="zh-TW">學習目標</span><span data-content-lang="en" lang="en">Objectives</span></h3>
+      <ol class="learning-objectives">
+        <li><span data-content-lang="zh" lang="zh-TW">說明懸浮液定義、給藥途徑、粒徑規範與口服製劑的製備理由與品質要件。</span><span data-content-lang="en" lang="en">State the definition, administration routes, particle size limits, and formulation reasons and qualities for oral suspensions.</span></li>
+        <li><span data-content-lang="zh" lang="zh-TW">以表面自由能 $\Delta F = \gamma_{sl} \Delta A$ 與界面電位/溶劑化層解析粒子在載體中的熱力學聚集與分散機制。</span><span data-content-lang="en" lang="en">Explain particle thermodynamics and aggregation via $\Delta F = \gamma_{sl} \Delta A$, surface charge, and solvated sheaths.</span></li>
+        <li><span data-content-lang="zh" lang="zh-TW">定義並計算沉降體積比 $F$ 與絮凝度 $\beta$，並深入比較去絮凝與絮凝系統的 5 大物理特性。</span><span data-content-lang="en" lang="en">Define and calculate sedimentation volume $F$ and degree of flocculation $\beta$, and compare deflocculated versus flocculated systems across 5 key properties.</span></li>
+        <li><span data-content-lang="zh" lang="zh-TW">掌握電解質、界面活性劑與親液性高分子等絮凝劑的作用機制，以及結構化載體、常用懸浮劑、潤濕劑與製備儲存規範。</span><span data-content-lang="en" lang="en">Master flocculating mechanisms (electrolytes, surfactants, polymers) and formulation strategies (structured vehicles, suspending agents, wetting agents, compounding, and storage).</span></li>
+      </ol>
+      <div class="callout-warn prerequisite"><strong><span data-content-lang="zh" lang="zh-TW">先備知識</span><span data-content-lang="en" lang="en">Prerequisites</span></strong><br>
+        <span data-content-lang="zh" lang="zh-TW">需要粗分散系統、界面張力與表面自由能（第 6 章）以及動電電位（Zeta potential）與流變學（第 2 章）的基本觀念。</span>
+        <span data-content-lang="en" lang="en">You need fundamentals of coarse dispersions, interfacial tension and surface free energy (Ch 6), Zeta potential, and rheology (Ch 2).</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="s8-1">
+    <h2><span data-content-lang="zh" lang="zh-TW">8.1 定義與品質要求</span><span data-content-lang="en" lang="en">8.1 Definitions and quality requirements</span></h2>
+    <div class="section-keypoints" data-display-group="keypoints"><strong><i data-lucide="key-round" class="course-icon" aria-hidden="true"></i> <span data-content-lang="zh" lang="zh-TW">本節重點</span><span data-content-lang="en" lang="en">Key points</span></strong>
+      <span>① <span data-content-lang="zh" lang="zh-TW">懸浮液為不溶性固體藥物顆粒組成的二相製劑</span><span data-content-lang="en" lang="en">Suspensions are two-phase systems of insoluble solid drug particles</span></span>
+      <span>② <span data-content-lang="zh" lang="zh-TW">口服懸浮液適用於化學不安定、吞嚥困難或超大劑量藥物</span><span data-content-lang="en" lang="en">Oral suspensions suit unstable drugs in solution, dysphagia, or large doses</span></span>
+      <span>③ <span data-content-lang="zh" lang="zh-TW">合格製劑需粒徑均勻、沉降不結塊、輕搖即可完全均勻再分散</span><span data-content-lang="en" lang="en">Acceptable products must have uniform size, no hard cake, and easy redispersion</span></span>
+    </div>
+    <p><span data-content-lang="zh" lang="zh-TW"><strong>懸浮液（suspension）</strong>為由不溶性固體藥品之顆粒分散於液體介質所組成的二相製劑（two-phase system）。懸浮液可製成直接使用（ready to use）的液劑，或製成乾粉並在使用前需回溶於適合載體（reconstitution in a suitable vehicle）。</span><span data-content-lang="en" lang="en">A <strong>suspension</strong> is a two-phase preparation composed of insoluble solid drug particles dispersed in a liquid vehicle. It can be prepared ready for use or as dry powder requiring reconstitution in a suitable vehicle.</span></p>
+    <ul class="content">
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>給藥途徑</strong>：口服（oral）、局部（topical）、吸入（inhalation）、眼用（ophthalmic）、耳用（otic）及注射（injectable）。</span><span data-content-lang="en" lang="en"><strong>Routes of administration</strong>: oral, topical, inhalation, ophthalmic, otic, and injectable.</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>粒徑範圍</strong>：可吸收微粒約 20–100 μm；一般懸浮液粒子多為 0.5–5 μm；眼用懸浮液微粒則須小於 10 μm 以免刺激眼部。</span><span data-content-lang="en" lang="en"><strong>Particle sizes</strong>: absorbable microparticles are 20–100 μm; general suspension particles are 0.5–5 μm; ophthalmic particles must be &lt; 10 μm to prevent ocular irritation.</span></li>
+    </ul>
+    <p><span data-content-lang="zh" lang="zh-TW">講義列出製備<strong>口服懸浮液的三大理由（reasons for preparing oral suspensions）</strong>：</span><span data-content-lang="en" lang="en">The lecture outlines three primary <strong>reasons for preparing oral suspensions</strong>:</span></p>
+    <ul class="content">
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>化學安定性考量</strong>：藥物在真溶液中易水解或化學不安定，但製成固體懸浮狀態時能大幅提升安定性（利用溶解度與飽和濃度限制解離與降解速率）。</span><span data-content-lang="en" lang="en"><strong>Chemical stability</strong>: drugs that are chemically unstable in solution can be substantially stabilized when suspended (controlling solubility and saturation).</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>吞嚥困難與病患配合度</strong>：許多病患（如兒童與長者）吞嚥固體劑型（錠劑、膠囊）困難，液劑能顯著提升服藥順從性。</span><span data-content-lang="en" lang="en"><strong>Liquid vs. solid dosage forms</strong>: liquid forms are preferred for patients with difficulty swallowing solid tablets or capsules.</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>劑量過大之便利性</strong>：對於臨床上單次劑量極大（unusually large dose）的藥品，難以製成單顆吞服的固體劑型，懸浮液具備更佳的服用便利性。</span><span data-content-lang="en" lang="en"><strong>Greater convenience for large doses</strong>: suspensions offer convenient administration when an unusually large dose cannot fit into a single solid unit.</span></li>
+    </ul>
+    <p><span data-content-lang="zh" lang="zh-TW">講義歸納<strong>合格口服懸浮液之品質要件（qualities for an acceptable oral suspension）</strong>：</span><span data-content-lang="en" lang="en">The lecture summarizes seven key <strong>qualities for an acceptable oral suspension</strong>:</span></p>
+    <ul class="content">
+      <li><span data-content-lang="zh" lang="zh-TW">微粒粒徑小且均勻（0.5–5 μm；眼用 &lt; 10 μm）。</span><span data-content-lang="en" lang="en">Particle sizes are small and uniform (0.5–5 μm; ophthalmic &lt; 10 μm).</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW">顆粒沉降速率不可過快（not settle rapidly）。</span><span data-content-lang="en" lang="en">Particles do not settle rapidly.</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW">即使粒子沉降到底部，絕不可壓密形成堅硬結塊（not pack into hard cake）。</span><span data-content-lang="en" lang="en">Particles settling to the bottom must not pack into a hard cake.</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW">只需最小程度的搖晃（minimum agitation），即可完全且均勻再分散（redisperse completely and evenly）。</span><span data-content-lang="en" lang="en">Redisperse completely and evenly with minimum agitation.</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW">黏度適中，不可過於黏稠，能自由順暢倒出（pour freely）。</span><span data-content-lang="en" lang="en">Not too viscous, allowing the suspension to pour freely.</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW">具備宜人的氣味、顏色與口感味道（agreeable odor, color, taste）。</span><span data-content-lang="en" lang="en">Possess agreeable odor, color, and taste.</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW">化學性質不分解、無黴菌或微生物滋生（not decompose, no mold growth）。</span><span data-content-lang="en" lang="en">Remain chemically stable without decomposition or mold/microbial growth.</span></li>
+    </ul>
+  </section>
+
+  <section id="s8-2">
+    <h2><span data-content-lang="zh" lang="zh-TW">8.2 熱力學與粒子交互作用</span><span data-content-lang="en" lang="en">8.2 Thermodynamics and particle interactions</span></h2>
+    <div class="section-keypoints" data-display-group="keypoints"><strong><i data-lucide="key-round" class="course-icon" aria-hidden="true"></i> <span data-content-lang="zh" lang="zh-TW">本節重點</span><span data-content-lang="en" lang="en">Key points</span></strong>
+      <span>① <span data-content-lang="zh" lang="zh-TW">懸浮液屬疏液系統，粉碎使比表面積與表面自由能大增</span><span data-content-lang="en" lang="en">Suspensions are lyophobic; comminution increases surface area and free energy</span></span>
+      <span>② <span data-content-lang="zh" lang="zh-TW">系統具有自發團聚以降低 $\Delta F = \gamma_{sl} \Delta A$ 的熱力學趨勢</span><span data-content-lang="en" lang="en">Systems tend to agglomerate to minimize $\Delta F = \gamma_{sl} \Delta A$</span></span>
+      <span>③ <span data-content-lang="zh" lang="zh-TW">表面同性電荷靜電排斥與溶劑化層能維持微粒分散</span><span data-content-lang="en" lang="en">Electrostatic repulsion from like surface charges and solvated sheaths keep particles dispersed</span></span>
+    </div>
+    <p><span data-content-lang="zh" lang="zh-TW">懸浮液在本質上屬於<strong>疏液系統（lyophobic system）</strong>。當固體藥物被粉碎為微細顆粒時，總表面積（$\Delta A$）顯著增加，伴隨系統表面自由能（$\Delta F$）的大幅上升。</span><span data-content-lang="en" lang="en">Suspensions are inherently <strong>lyophobic systems</strong>. Dividing solid drug into fine particles greatly increases total surface area ($\Delta A$), leading to a large increase in surface free energy ($\Delta F$).</span></p>
+    <figure class="figure" data-display-group="visual">
+      <img src="../../pages/slides/fig_ch08-p112-1_c.png" alt="講義 p.112：微粒粉碎使表面積與自由能上升。" width="329" height="342" loading="eager" decoding="async">
+      <figcaption><span data-content-lang="zh" lang="zh-TW"><strong>圖 8.1</strong>（講義 p.112）微粒粉碎使表面積與自由能上升。</span><span data-content-lang="en" lang="en"><strong>Fig. 8.1</strong> (lecture p.112) Size reduction raises area and surface free energy.</span></figcaption>
+    </figure>
+
+    <div class="formula-card" data-display-group="formula">
+      <div class="formula-label"><span data-content-lang="zh" lang="zh-TW">表面自由能增量公式（講義 p.112）</span><span data-content-lang="en" lang="en">Increase in surface free energy (lecture p.112)</span></div>
+      <div class="eq">$$\Delta F = \gamma_{sl} \cdot \Delta A$$</div>
+      <div class="formula-note"><span data-content-lang="zh" lang="zh-TW">$\Delta F$ 為微粒化產生的自由能增量；$\Delta A$ 為粒徑縮小所增加的總表面積；$\gamma_{sl}$（講義標記為 $\gamma_{sl}$ 或 $r_{sl}$）為固體微粒與液體分散介質間的界面張力。</span><span data-content-lang="en" lang="en">$\Delta F$: increase in free energy from fine particle division; $\Delta A$: increase in surface area from particle size reduction; $\gamma_{sl}$ (slide notation $\gamma_{sl}$ or $r_{sl}$): interfacial tension between particles and liquid medium.</span></div>
+    </div>
+    <p><span data-content-lang="zh" lang="zh-TW">從熱力學觀點來看，高表面自由能狀態極不穩定（thermodynamically unstable）。微粒會自發性嘗試聚集成大團塊（agglomerate into large mass），藉此減少總暴露表面積，使表面自由能達到極小化。</span><span data-content-lang="en" lang="en">Thermodynamically, this high surface free energy state is unstable. Particles spontaneously attempt to agglomerate into large masses to reduce exposed surface area and minimize surface free energy.</span></p>
+    <ul class="content">
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>潤濕劑（wetting agents）</strong>：界面活性劑能透過降低固–液界面張力（$\gamma_{sl}$）來減少過剩的表面自由能，使液體能順利潤濕微粒表面並排擠微粒夾帶的空氣。</span><span data-content-lang="en" lang="en"><strong>Wetting agents</strong>: surfactants that reduce the excess surface free energy by lowering interfacial tension ($\gamma_{sl}$), allowing liquid to wet particles and displace entrapped air.</span></li>
+    </ul>
+    <p><span data-content-lang="zh" lang="zh-TW">除了熱力學自由能外，<strong>粒子與粒子之間的交互作用（particle-particle interactions）</strong>亦由表面電荷與溶劑化層所支配：</span><span data-content-lang="en" lang="en">In addition to free energy, <strong>particle-particle interactions</strong> are governed by surface charges and solvated sheaths:</span></p>
+    <ul class="content">
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>表面電荷產生</strong>：微粒藉由其表面可解離官能基的解離，或從周圍分散介質中吸附特定離子，使微粒表面帶有同性（全為正或全為負）的電荷。</span><span data-content-lang="en" lang="en"><strong>Surface charge acquisition</strong>: particles bear either a positive or negative charge via surface ionizable groups or ion adsorption from the solution.</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>靜電排斥能障</strong>：相鄰微粒間產生的同性靜電排斥力（electrostatic repulsion），可阻擋粒子彼此過度靠近而黏著團聚。</span><span data-content-lang="en" lang="en"><strong>Electrostatic barrier</strong>: electrostatic repulsion between adjacent like-charged particles prevents them from adhering together.</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>溶劑化層保護</strong>：在適當載體中，微粒表面的電荷與周圍形成的溶劑化鞘層（solvated sheath），能提供立體與水合防護，促使微粒維持分散狀態而非聚集。</span><span data-content-lang="en" lang="en"><strong>Solvated sheath</strong>: in a suitable vehicle, surface charges and a surrounding solvated sheath favor stable dispersion rather than aggregation.</span></li>
+    </ul>
+  </section>
+
+  <section id="s8-3">
+    <h2><span data-content-lang="zh" lang="zh-TW">8.3 沉降參數 F 與絮凝度</span><span data-content-lang="en" lang="en">8.3 Sedimentation parameters: F and degree of flocculation</span></h2>
+    <div class="section-keypoints" data-display-group="keypoints"><strong><i data-lucide="key-round" class="course-icon" aria-hidden="true"></i> <span data-content-lang="zh" lang="zh-TW">本節重點</span><span data-content-lang="en" lang="en">Key points</span></strong>
+      <span>① <span data-content-lang="zh" lang="zh-TW">沉降體積比 $F = V_u / V_0$ 反映沉降物體積佔原始體積的比例</span><span data-content-lang="en" lang="en">Sedimentation volume $F = V_u / V_0$ reflects sediment volume relative to initial volume</span></span>
+      <span>② <span data-content-lang="zh" lang="zh-TW">$F=1$ 為藥劑學最理想狀態，$F>1$ 表示疏鬆網狀結構膨脹</span><span data-content-lang="en" lang="en">$F=1$ is pharmaceutically ideal; $F>1$ indicates swollen loose network</span></span>
+      <span>③ <span data-content-lang="zh" lang="zh-TW">絮凝度 $\beta = F / F_\infty = V_u / V_\infty$，$\beta$ 愈大表示絮凝結構愈疏鬆</span><span data-content-lang="en" lang="en">Degree of flocculation $\beta = F / F_\infty = V_u / V_\infty$; higher $\beta$ means looser floccules</span></span>
+    </div>
+    <p><span data-content-lang="zh" lang="zh-TW">評估懸浮液物理安定性與沉降特性的兩個最關鍵定量參數為<strong>沉降體積比（sedimentation volume, $F$）</strong>與<strong>絮凝度（degree of flocculation, $\beta$）</strong>。</span><span data-content-lang="en" lang="en">The two key quantitative parameters evaluating physical stability and sedimentation are <strong>sedimentation volume ($F$)</strong> and <strong>degree of flocculation ($\beta$)</strong>.</span></p>
+    <figure class="figure" data-display-group="visual">
+      <img src="../../pages/slides/fig_ch08-p114-1_c.png" alt="講義 p.114：沉降體積比 $F=V_u/V_0$。" width="1228" height="354" loading="lazy" decoding="async">
+      <figcaption><span data-content-lang="zh" lang="zh-TW"><strong>圖 8.2</strong>（講義 p.114）沉降體積比 $F=V_u/V_0$。</span><span data-content-lang="en" lang="en"><strong>Fig. 8.2</strong> (lecture p.114) Sedimentation volume ratio $F=V_u/V_0$.</span></figcaption>
+    </figure>
+    <figure class="figure" data-display-group="visual">
+      <img src="../../pages/slides/fig_ch08-p115-1_c.png" alt="講義 p.115：絮凝度 $\beta=F/F_\infty$。" width="703" height="332" loading="lazy" decoding="async">
+      <figcaption><span data-content-lang="zh" lang="zh-TW"><strong>圖 8.3</strong>（講義 p.115）絮凝度 $\beta=F/F_\infty$。</span><span data-content-lang="en" lang="en"><strong>Fig. 8.3</strong> (lecture p.115) Degree of flocculation $\beta=F/F_\infty$.</span></figcaption>
+    </figure>
+
+    <div class="formula-card" data-display-group="formula">
+      <div class="formula-label"><span data-content-lang="zh" lang="zh-TW">沉降體積比公式（講義 p.114）</span><span data-content-lang="en" lang="en">Sedimentation volume equation (lecture p.114)</span></div>
+      <div class="eq">$$F = \frac{V_u}{V_0}$$</div>
+      <div class="formula-note"><span data-content-lang="zh" lang="zh-TW">$V_u$：沉降物最終體積（ultimate volume of the sediment）；$V_0$：懸浮液原始總體積（original volume of the suspension）。</span><span data-content-lang="en" lang="en">$V_u$: ultimate volume of the sediment; $V_0$: original volume of the suspension.</span></div>
+    </div>
+    <ul class="content">
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>$F < 1$</strong>：沉降物體積小於原始體積，上層出現澄清上清液。</span><span data-content-lang="en" lang="en"><strong>$F &lt; 1$</strong>: the final sediment volume is less than the original volume, leaving a clear supernatant layer.</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>$F = 1$</strong>：沉降物充滿整個容器體積，無視覺沉降界面（no sediment），在藥劑學觀點上為最理想、最可接受的狀態。</span><span data-content-lang="en" lang="en"><strong>$F = 1$</strong>: no sediment boundary forms; the suspension remains uniformly dispersed throughout, which is ideal pharmaceutically.</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>$F > 1$</strong>：微粒形成極度疏鬆蓬鬆的立體網狀結構（loose fluffy network），其沉降物在液體中膨脹（swell），導致最終體積大於原始體積。</span><span data-content-lang="en" lang="en"><strong>$F &gt; 1$</strong>: particles form a loose fluffy network that swells in final volume, exceeding the initial volume.</span></li>
+    </ul>
+    <div class="formula-card" data-display-group="formula">
+      <div class="formula-label"><span data-content-lang="zh" lang="zh-TW">絮凝度公式（講義 p.115）</span><span data-content-lang="en" lang="en">Degree of flocculation equation (lecture p.115)</span></div>
+      <div class="eq">$$\beta = \frac{F}{F_\infty} = \frac{V_u / V_0}{V_\infty / V_0} = \frac{V_u}{V_\infty}$$</div>
+      <div class="formula-note"><span data-content-lang="zh" lang="zh-TW">$\beta$（講義符號寫為 $\beta$ 或 $b$）為絮凝度；$F$ 為絮凝懸浮液的沉降體積比；$F_\infty = V_\infty / V_0$ 為完全去絮凝（deflocculated）懸浮液的沉降體積比；$V_\infty$ 為去絮凝沉降物的最終體積。</span><span data-content-lang="en" lang="en">$\beta$ (lecture symbol $\beta$ or $b$): degree of flocculation; $F$: sedimentation volume of flocculated system; $F_\infty = V_\infty / V_0$: sedimentation volume of fully deflocculated system; $V_\infty$: deflocculated sediment volume.</span></div>
+    </div>
+    <ul class="content">
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>較大的 $\beta$（Large $\beta$）</strong>：表示懸浮液由排列疏鬆的絮團組成，結構容積大且不易形成硬結。</span><span data-content-lang="en" lang="en"><strong>Large $\beta$</strong>: indicates the suspension consists of loosely held floccules with large sediment volume.</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>較小的 $\beta$（Small $\beta$）</strong>：表示懸浮液中沉降物高度緊密壓實（condensed sediment），接近去絮凝狀態。</span><span data-content-lang="en" lang="en"><strong>Small $\beta$</strong>: indicates a highly condensed sediment approaching deflocculated state.</span></li>
+    </ul>
+    <details class="example">
+      <summary><span data-content-lang="zh" lang="zh-TW">計算例：計算沉降體積比與絮凝度（講義 p.115）</span><span data-content-lang="en" lang="en">Calculation example: sedimentation volume and degree of flocculation (lecture p.115)</span></summary>
+      <p><span data-content-lang="zh" lang="zh-TW">已知某絮凝懸浮液初始體積 $V_0 = 100\text{ mL}$，沉降後沉降物體積 $V_u = 80\text{ mL}$；同配方在完全去絮凝狀態下的沉降物體積 $V_\infty = 20\text{ mL}$。求 $F$、$F_\infty$ 及 $\beta$。</span><span data-content-lang="en" lang="en">A flocculated suspension has $V_0 = 100\text{ mL}$ and final sediment $V_u = 80\text{ mL}$. When fully deflocculated, $V_\infty = 20\text{ mL}$. Calculate $F$, $F_\infty$, and $\beta$.</span></p>
+      <ul class="content">
+        <li><span data-content-lang="zh" lang="zh-TW">絮凝沉降體積比：$F = \frac{V_u}{V_0} = \frac{80}{100} = 0.8$</span><span data-content-lang="en" lang="en">Flocculated sedimentation volume: $F = \frac{V_u}{V_0} = \frac{80}{100} = 0.8$</span></li>
+        <li><span data-content-lang="zh" lang="zh-TW">去絮凝沉降體積比：$F_\infty = \frac{V_\infty}{V_0} = \frac{20}{100} = 0.2$</span><span data-content-lang="en" lang="en">Deflocculated sedimentation volume: $F_\infty = \frac{V_\infty}{V_0} = \frac{20}{100} = 0.2$</span></li>
+        <li><span data-content-lang="zh" lang="zh-TW">絮凝度：$\beta = \frac{F}{F_\infty} = \frac{0.8}{0.2} = 4$（亦即 $\beta = \frac{V_u}{V_\infty} = \frac{80}{20} = 4$）</span><span data-content-lang="en" lang="en">Degree of flocculation: $\beta = \frac{F}{F_\infty} = \frac{0.8}{0.2} = 4$ (or $\beta = \frac{V_u}{V_\infty} = \frac{80}{20} = 4$)</span></li>
+      </ul>
+    </details>
+  </section>
+
+  <section id="s8-4">
+    <h2><span data-content-lang="zh" lang="zh-TW">8.4 去絮凝與絮凝系統比較</span><span data-content-lang="en" lang="en">8.4 Deflocculated vs. flocculated systems</span></h2>
+    <div class="section-keypoints" data-display-group="keypoints"><strong><i data-lucide="key-round" class="course-icon" aria-hidden="true"></i> <span data-content-lang="zh" lang="zh-TW">本節重點</span><span data-content-lang="en" lang="en">Key points</span></strong>
+      <span>① <span data-content-lang="zh" lang="zh-TW">去絮凝粒子獨立沉降速率慢，但會壓密形成不可逆之堅硬結塊</span><span data-content-lang="en" lang="en">Deflocculated particles settle slowly but form irreversible hard cakes</span></span>
+      <span>② <span data-content-lang="zh" lang="zh-TW">絮凝粒子形成疏鬆聚集體沉降快，但不結塊且極易均勻再分散</span><span data-content-lang="en" lang="en">Flocculated particles settle rapidly as flocs, do not cake, and redisperse easily</span></span>
+      <span>③ <span data-content-lang="zh" lang="zh-TW">去絮凝外觀維持混濁均勻，絮凝則上清液迅速澄清</span><span data-content-lang="en" lang="en">Deflocculated suspensions look turbid for long, while flocculated ones yield clear supernatant</span></span>
+    </div>
+    <p><span data-content-lang="zh" lang="zh-TW">在懸浮液配方學中，<strong>去絮凝（deflocculated）</strong>與<strong>絮凝（flocculated）</strong>代表兩種截然不同的物理狀態。講義從 5 個核心性質詳細對比兩者：</span><span data-content-lang="en" lang="en">In suspension formulation, <strong>deflocculated</strong> and <strong>flocculated</strong> represent two distinct physical states. The lecture contrasts them across 5 fundamental properties:</span></p>
+    <figure class="figure" data-display-group="visual">
+      <img src="../../pages/slides/fig_ch08-p122-1_c.png" alt="講義 p.122：去絮凝與絮凝懸浮液對照。" width="1195" height="1056" loading="lazy" decoding="async">
+      <figcaption><span data-content-lang="zh" lang="zh-TW"><strong>圖 8.4</strong>（講義 p.122）去絮凝與絮凝懸浮液對照。</span><span data-content-lang="en" lang="en"><strong>Fig. 8.4</strong> (lecture p.122) Deflocculated versus flocculated suspension.</span></figcaption>
+    </figure>
+    <figure class="figure" data-display-group="visual">
+      <img src="../../pages/slides/fig_ch08-p123-1_c.png" alt="講義 p.123：絮凝與去絮凝外觀／再分散對照（續）。" width="1194" height="1162" loading="lazy" decoding="async">
+      <figcaption><span data-content-lang="zh" lang="zh-TW"><strong>圖 8.5</strong>（講義 p.123）絮凝與去絮凝外觀／再分散對照（續）。</span><span data-content-lang="en" lang="en"><strong>Fig. 8.5</strong> (lecture p.123) Flocculated vs deflocculated appearance and redispersion (continued).</span></figcaption>
+    </figure>
+
+    <ul class="content">
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>1. 粒子存在狀態</strong>：
+        <br>• 去絮凝：微粒以個別、單獨的獨立實體（separate entities）存在。
+        <br>• 絮凝：微粒彼此聚集成疏鬆的聚集體（loose aggregates / flocs）。</span>
+        <span data-content-lang="en" lang="en"><strong>1. State of particles</strong>:
+        <br>• Deflocculated: particles exist as separate entities.
+        <br>• Flocculated: particles form loose aggregates.</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>2. 沉降單位與沉降速率</strong>：
+        <br>• 去絮凝：每顆粒子單獨沉降，沉降單元粒徑最小，因此沉降速率緩慢（settles slowly）。
+        <br>• 絮凝：粒子以絮團為單位集體沉降，有效流體力學直徑大，沉降速率迅速（settles rapidly）。</span>
+        <span data-content-lang="en" lang="en"><strong>2. Sedimentation unit and rate</strong>:
+        <br>• Deflocculated: each particle settles individually with minimal size, so a sediment forms slowly.
+        <br>• Flocculated: particles settle as floccules, forming a sediment rapidly.</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>3. 沉降物排列結構</strong>：
+        <br>• 去絮凝：小顆粒能填入大顆粒間隙，在重力與上層微粒重量壓迫下克服排斥能障，形成緊密排列（closely packed）。
+        <br>• 絮凝：微粒形成疏鬆排列的網狀或鷹架狀結構（scaffold-like structure），內部包覆大量液體。</span>
+        <span data-content-lang="en" lang="en"><strong>3. Sediment packing structure</strong>:
+        <br>• Deflocculated: small particles fill voids; under upper layer weight, repulsive forces are overcome to become closely packed.
+        <br>• Flocculated: particles pack loosely into scaffold-like structures with entrapped liquid.</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>4. 結塊與再分散性（Caking &amp; Redispersion）</strong>：
+        <br>• 去絮凝：沉降物形成堅硬結塊（hard cake），粒子間結合緊密，極難搖晃再分散（difficult to redisperse）。
+        <br>• 絮凝：粒子間不形成緊密化學鍵，無堅硬結塊產生（no hard cake），只需輕微搖晃即可完全均勻再分散（easy to redisperse）。</span>
+        <span data-content-lang="en" lang="en"><strong>4. Caking and redispersibility</strong>:
+        <br>• Deflocculated: forms a hard cake that is extremely difficult to redisperse.
+        <br>• Flocculated: particles do not bond tightly, avoiding hard cakes and redispersing easily.</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>5. 外觀與沉降體積（Appearance &amp; Volume）</strong>：
+        <br>• 去絮凝：微細粒子長時間懸浮於介質中，外觀維持混濁均勻且美觀（pleasing appearance for a long time），但最終沉降體積比 $F$ 極小。
+        <br>• 絮凝：絮團快速下沉後上方呈現明顯的澄清上清液區域（clear supernatant regions），外觀視覺上較不均勻（unsightly），但沉降體積比 $F$ 較大。</span>
+        <span data-content-lang="en" lang="en"><strong>5. Appearance and sediment volume</strong>:
+        <br>• Deflocculated: pleasing turbid appearance for a long time; however, ultimate sediment volume is small.
+        <br>• Flocculated: distinct clear supernatant appears quickly (visually unsightly), but sediment volume is high.</span></li>
+    </ul>
+    <div class="callout" data-display-group="supplemental"><strong><span data-content-lang="zh" lang="zh-TW">教學補充：藥劑學的配方權衡</span><span data-content-lang="en" lang="en">Teaching note: pharmaceutical trade-off</span></strong><br>
+      <span data-content-lang="zh" lang="zh-TW">雖然去絮凝懸浮液初期外觀均勻美觀，但一旦沉降形成 hard cake 將導致劑量不均且無法挽救；因此現代藥劑學配方多採用「受控絮凝（controlled flocculation）」，犧牲部分沉降初期的美觀以確保絕對的再分散性與用藥安全。</span>
+      <span data-content-lang="en" lang="en">Although deflocculated suspensions look pleasing initially, irreversible hard caking ruins dosage uniformity; modern pharmaceutics employs controlled flocculation to guarantee redispersion and patient safety.</span>
+    </div>
+  </section>
+
+  <section id="s8-5">
+    <h2><span data-content-lang="zh" lang="zh-TW">8.5 絮凝劑與機制</span><span data-content-lang="en" lang="en">8.5 Flocculating agents and mechanisms</span></h2>
+    <div class="section-keypoints" data-display-group="keypoints"><strong><i data-lucide="key-round" class="course-icon" aria-hidden="true"></i> <span data-content-lang="zh" lang="zh-TW">本節重點</span><span data-content-lang="en" lang="en">Key points</span></strong>
+      <span>① <span data-content-lang="zh" lang="zh-TW">電解質中和微粒表面電荷、降低 Zeta 電位並形成離子架橋</span><span data-content-lang="en" lang="en">Electrolytes neutralize surface charge, lower Zeta potential, and form ionic bridges</span></span>
+      <span>② <span data-content-lang="zh" lang="zh-TW">界面活性劑調控界面電荷與沉降體積</span><span data-content-lang="en" lang="en">Surfactants adjust interfacial charge and sedimentation volume</span></span>
+      <span>③ <span data-content-lang="zh" lang="zh-TW">親液性高分子藉由吸附端與伸展端跨粒子架橋形成絮團</span><span data-content-lang="en" lang="en">Lyophilic polymers form flocs through adsorbed and protruding bridging segments</span></span>
+    </div>
+    <p><span data-content-lang="zh" lang="zh-TW">為了促使懸浮液形成受控絮凝狀態，配方中常加入<strong>絮凝劑（flocculating agents）</strong>。講義介紹了三類主要絮凝劑及其機制：</span><span data-content-lang="en" lang="en">To induce controlled flocculation, <strong>flocculating agents</strong> are added. The lecture details three major classes and their mechanisms:</span></p>
+    <ul class="content">
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>1. 電解質（Electrolytes）</strong>：
+        <br>• 機制：帶有相反電荷的離子能中和微粒表面電荷，壓縮雙電層並降低 Zeta 電位（$\zeta$），降低微粒間的靜電排斥能障（electrical barrier）。
+        <br>• 離子架橋：絮凝離子在相鄰微粒間形成架橋（form a bridge between particles），將粒子鬆散連結在一起，維持疏鬆排列結構。
+        <br>• 經典範例：帶正電荷的次硝酸鉍懸浮液（Bismuth subnitrate suspension, $+$）加入磷酸二氫鉀（$\text{KH}_2\text{PO}_4$, $-$）；帶負電荷的磺胺二甲基嘧啶（Sulfamerazine, $-$）加入三氯化鋁（$\text{AlCl}_3$, $+$）。</span>
+        <span data-content-lang="en" lang="en"><strong>1. Electrolytes</strong>:
+        <br>• Mechanism: counterions neutralize surface charge, compress the electrical double layer, lower Zeta potential ($\zeta$), and reduce the electrostatic barrier.
+        <br>• Ionic bridging: flocculating ions form bridges between particles, holding them loosely in a scaffold-like structure.
+        <br>• Classic examples: positively charged bismuth subnitrate ($+$) with $\text{KH}_2\text{PO}_4$ ($-$) ; negatively charged sulfamerazine ($-$) with $\text{AlCl}_3$ ($+$).</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>2. 清潔劑／界面活性劑（Detergents / Surfactants）</strong>：
+        <br>• 離子性（ionic）與非離子性（nonionic）界面活性劑皆可用於調控微粒表面電荷並改變沉降體積（sedimentation volume），促進受控絮凝。</span>
+        <span data-content-lang="en" lang="en"><strong>2. Detergents / Surfactants</strong>:
+        <br>• Ionic and nonionic surfactants are used to alter surface charge and optimize sedimentation volume for controlled flocculation.</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>3. 親液性高分子絮凝劑（Lyophilic Polymer Flocculating Agents）</strong>：
+        <br>• 活性吸附端（active group）：高分子鏈的部分鏈段吸附固定在微粒表面。
+        <br>• 延伸伸出端（extended group）：未吸附的高分子鏈段向外伸入分散介質中（project out / protrude into medium）。
+        <br>• 高分子架橋（bridging across particles）：伸展的長鏈同時吸附到相鄰的另一個微粒上，在粒子間建立分子級架橋，構成疏鬆的絮團結構（floc）。</span>
+        <span data-content-lang="en" lang="en"><strong>3. Lyophilic polymer flocculating agents</strong>:
+        <br>• Active group: adsorbed onto the particle surface.
+        <br>• Extended group: projects out and protrudes into the medium.
+        <br>• Polymer bridging: extended chains bridge across to neighboring particles, anchoring them into loose flocs.</span></li>
+    </ul>
+  </section>
+
+  <section id="s8-6">
+    <h2><span data-content-lang="zh" lang="zh-TW">8.6 配方設計與製備儲存</span><span data-content-lang="en" lang="en">8.6 Formulation, structured vehicles, and preparation</span></h2>
+    <div class="section-keypoints" data-display-group="keypoints"><strong><i data-lucide="key-round" class="course-icon" aria-hidden="true"></i> <span data-content-lang="zh" lang="zh-TW">本節重點</span><span data-content-lang="en" lang="en">Key points</span></strong>
+      <span>① <span data-content-lang="zh" lang="zh-TW">減小粒徑與增加黏度需權衡微粒團聚與傾倒分散難度</span><span data-content-lang="en" lang="en">Particle size reduction and viscosity increase require balancing clumping and pourability</span></span>
+      <span>② <span data-content-lang="zh" lang="zh-TW">結構化載體提供假塑性或搖變性網狀阻力以延緩沉降</span><span data-content-lang="en" lang="en">Structured vehicles provide pseudoplastic or thixotropic networks to delay settling</span></span>
+      <span>③ <span data-content-lang="zh" lang="zh-TW">懸浮劑包括 Acacia、Bentonite、CMC-Na、MC、Veegum 等</span><span data-content-lang="en" lang="en">Suspending agents include Acacia, Bentonite, CMC-Na, MC, Veegum, etc.</span></span>
+      <span>④ <span data-content-lang="zh" lang="zh-TW">潤濕劑排擠微粒表面空氣，包裝須選廣口瓶以留適當搖晃空間</span><span data-content-lang="en" lang="en">Wetting agents displace air; wide-mouth bottles provide headspace for agitation</span></span>
+    </div>
+    <p><span data-content-lang="zh" lang="zh-TW">懸浮液配方設計必須同時滿足<strong>物理安定性（physical stability）</strong>與<strong>生體可用率（bioavailability）</strong>要求：在調配前、調配中與使用期間均維持均勻分散、流動特性符合正確倒出劑量、且粒徑符合預期給藥途徑的溶出與吸收。</span><span data-content-lang="en" lang="en">Formulation of suspensions must satisfy physical stability and bioavailability: uniform dispersion before, during, and after use; proper flow for accurate pouring; and particle sizes tailored for drug release.</span></p>
+    <figure class="figure" data-display-group="visual">
+      <img src="../../pages/slides/fig_ch08-p124-1_c.png" alt="講義 p.124：結構化載體與助懸處方示意。" width="1324" height="1110" loading="lazy" decoding="async">
+      <figcaption><span data-content-lang="zh" lang="zh-TW"><strong>圖 8.6</strong>（講義 p.124）結構化載體與助懸處方示意。</span><span data-content-lang="en" lang="en"><strong>Fig. 8.6</strong> (lecture p.124) Structured vehicle and suspending-agent layout.</span></figcaption>
+    </figure>
+
+    <p><span data-content-lang="zh" lang="zh-TW">維持物理安定性（減緩沉降且搖晃容易再分散）的兩種傳統物理方法與其限制：</span><span data-content-lang="en" lang="en">Two traditional approaches to physical stability (slowing sedimentation and facilitating redispersion) and their limitations:</span></p>
+    <ul class="content">
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>減小粒徑（reducing particle size）</strong>：依據 Stokes 定律可使沉降速率變慢且均勻；但總表面積劇增會導致表面自由能過高，若無適當防護易造成不受控的結塊團聚（uncontrolled clumping）。</span><span data-content-lang="en" lang="en"><strong>Reducing particle size</strong>: slows and unifies sedimentation; but increases total surface area and free energy, risking uncontrolled clumping if unprotected.</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>增加分散介質黏度（increasing viscosity）</strong>：能顯著減緩沉降速率；但若黏度過高會導致藥液倒出困難（difficult to remove a dose）、劑量分佈不均、且沉降後更加難以搖晃再分散。</span><span data-content-lang="en" lang="en"><strong>Increasing viscosity</strong>: slows sedimentation; but excess viscosity makes dosing difficult to pour, causes uneven distribution, and hinders redispersion.</span></li>
+    </ul>
+    <p><span data-content-lang="zh" lang="zh-TW">現代配方核心策略為<strong>結構化載體中的受控絮凝（controlled flocculation in structured vehicles）</strong>：</span><span data-content-lang="en" lang="en">The modern formulation strategy is <strong>controlled flocculation in structured vehicles</strong>:</span></p>
+    <ul class="content">
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>受控絮凝目標</strong>：添加最適量絮凝劑以最大化沉降體積（maximum sedimentation volume）並消除結塊（minimize caking）。</span><span data-content-lang="en" lang="en"><strong>Controlled flocculation goal</strong>: add optimal flocculating agent to maximize sedimentation volume and eliminate caking.</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>結構化載體（Structured vehicles）</strong>：加入具特殊流變性質（假塑性或搖變性）的<strong>懸浮劑（suspending agent）</strong>，在靜置時形成可截留絮團的網狀結構以防止快速沉降，但在搖晃與傾倒時能迅速流動。</span><span data-content-lang="en" lang="en"><strong>Structured vehicles</strong>: incorporate suspending agents with pseudoplastic or thixotropic rheology, forming a network that traps flocs at rest yet flows freely when agitated or poured.</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>受控絮凝調配步驟（以帶負電懸浮液為例）</strong>：
+        <br>① 固體微粒先以帶正電荷之試劑包覆（如陽離子明膠 amine gelatin 或陽離子分子）。
+        <br>② 加入帶負電荷試劑（如陰離子親水膠體或磷酸根離子），形成受控絮團且不結塊。
+        <br>③ 加入最小必要量（minimum amount）之懸浮劑以建立結構化載體。</span>
+        <span data-content-lang="en" lang="en"><strong>Controlled flocculation formulation steps (e.g. negatively charged suspension)</strong>:
+        <br>① Coat particles with positively charged agents (e.g. amine gelatin or cationic molecules).
+        <br>② Add negatively charged agents (hydrophilic colloids or phosphate ions) to form flocs without caking.
+        <br>③ Add the minimum required amount of suspending agent to structure the vehicle.</span></li>
+    </ul>
+    <p><span data-content-lang="zh" lang="zh-TW">講義列出<strong>常用懸浮劑與常用濃度（commonly used suspending agents）</strong>：</span><span data-content-lang="en" lang="en">The lecture lists <strong>commonly used suspending agents and concentrations</strong>:</span></p>
+    <ul class="content">
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>阿拉伯膠（Acacia）</strong>：10%</span><span data-content-lang="en" lang="en"><strong>Acacia</strong>: 10%</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>膨潤土（Bentonite）</strong>：5%</span><span data-content-lang="en" lang="en"><strong>Bentonite</strong>: 5%</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>羧甲基纖維素鈉（CMC-Na / Sodium carboxymethylcellulose）</strong>：1–3%</span><span data-content-lang="en" lang="en"><strong>CMC(Na)</strong>: 1–3%</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>甲基纖維素（MC / Methylcellulose）</strong>：1–7%</span><span data-content-lang="en" lang="en"><strong>MC</strong>: 1–7%</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>海藻酸鈉（Sodium alginate）</strong>：1–2%</span><span data-content-lang="en" lang="en"><strong>Na alginate</strong>: 1–2%</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>西黃蓍膠（Tragacanth）</strong>：1–3%</span><span data-content-lang="en" lang="en"><strong>Tragacanth</strong>: 1–3%</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>矽酸鎂鋁（Veegum）</strong>：6%</span><span data-content-lang="en" lang="en"><strong>Veegum</strong>: 6%</span></li>
+    </ul>
+    <p><span data-content-lang="zh" lang="zh-TW">懸浮液的<strong>調配製備、潤濕、包裝與儲存（preparation, wetting, packaging, and storage）</strong>規範：</span><span data-content-lang="en" lang="en">Specifications for <strong>preparation, wetting, packaging, and storage</strong> of suspensions:</span></p>
+    <ul class="content">
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>製備設備</strong>：小量調配使用研缽與研棒（mortar and pestle）；大量工業生產使用膠體磨（colloid mill）。</span><span data-content-lang="en" lang="en"><strong>Equipment</strong>: mortar and pestle for small scale; colloid mill for large-scale manufacture.</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>潤濕劑（Wetting agent）</strong>：使疏水性藥物表面更易被分散介質滲透（penetrable），防止微粒團聚或漂浮在載體表面（clump or float on vehicle）。常用吸濕性液體（hygroscopic liquids），例如酒精（alcohol）、甘油（glycerin）、丙二醇（propylene glycol）。</span><span data-content-lang="en" lang="en"><strong>Wetting agents</strong>: make drug particles penetrable by dispersion medium and prevent clumping or floating; common examples are hygroscopic liquids including alcohol, glycerin, and propylene glycol.</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>包裝容器</strong>：必須裝在<strong>廣口瓶（wide mouth container）</strong>中，並保留足夠的空氣頂部空間（adequate air space），以利使用前徹底搖晃均勻與方便傾倒。</span><span data-content-lang="en" lang="en"><strong>Packaging</strong>: package in a wide-mouth container with adequate air space to ensure thorough shaking and easy pouring.</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>儲存條件</strong>：置於緊密容器（tight container），並避光、防熱、防冷凍（protect from freeze, heat, light）。</span><span data-content-lang="en" lang="en"><strong>Storage</strong>: store in tight containers; protect from freezing, heat, and light.</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>配方跨領域學門</strong>：懸浮液配方融合了流變學（rheology）、微粉學（micromeritics）、物理化學（physical chemistry）及動電現象（electrokinetics）。</span><span data-content-lang="en" lang="en"><strong>Formulation disciplines</strong>: suspension science integrates rheology, micromeritics, physical chemistry, and electrokinetics.</span></li>
+    </ul>
+  </section>
+
+  <section id="summary" data-display-group="keypoints">
+    <h2><span data-content-lang="zh" lang="zh-TW">本章摘要</span><span data-content-lang="en" lang="en">Summary</span></h2>
+    <div class="chapter-summary">
+      <ul class="content">
+        <li><span data-content-lang="zh" lang="zh-TW">懸浮液為不溶性固體分散於液體之二相系統，可提升化學不安定藥物的安定性，並解決吞嚥困難與大劑量給藥問題。</span><span data-content-lang="en" lang="en">Suspensions are two-phase systems of insoluble solids in liquid, improving chemical stability and facilitating dosing for dysphagia or large doses.</span></li>
+        <li><span data-content-lang="zh" lang="zh-TW">微粒化使表面自由能增量 $\Delta F = \gamma_{sl} \Delta A$ 大幅上升，系統具有自發團聚的熱力學傾向；需藉由潤濕劑、表面同性電荷靜電排斥與溶劑化鞘層維持分散。</span><span data-content-lang="en" lang="en">Particle reduction increases free energy via $\Delta F = \gamma_{sl} \Delta A$, driving aggregation; wetting agents, electrostatic repulsion, and solvated sheaths prevent uncontrolled clumping.</span></li>
+        <li><span data-content-lang="zh" lang="zh-TW">沉降體積比 $F = V_u / V_0$（$F=1$ 為藥劑學最理想狀態）；絮凝度 $\beta = F / F_\infty = V_u / V_\infty$，定量反映絮凝結構之疏鬆程度。</span><span data-content-lang="en" lang="en">Sedimentation volume $F = V_u / V_0$ ($F=1$ ideal); degree of flocculation $\beta = F / F_\infty = V_u / V_\infty$ quantifies the looseness of floccules.</span></li>
+        <li><span data-content-lang="zh" lang="zh-TW">去絮凝系統雖沉降慢且外觀均勻，但沉降後會形成不可逆之堅硬結塊（hard cake）；絮凝系統沉降快且上清液澄清，但沉降物疏鬆且極易搖勻再分散。</span><span data-content-lang="en" lang="en">Deflocculated systems settle slowly but form irreversible hard cakes; flocculated systems settle fast with clear supernatant but form loose sediments that redisperse easily.</span></li>
+        <li><span data-content-lang="zh" lang="zh-TW">配方可利用電解質、界面活性劑或親液性高分子進行受控絮凝，並結合結構化載體（如 Acacia 10%、Bentonite 5%、CMC-Na 1–3%、MC 1–7%、Veegum 6% 等懸浮劑）、甘油/丙二醇等潤濕劑，配合廣口瓶包裝確保用藥均一性。</span><span data-content-lang="en" lang="en">Formulations utilize controlled flocculation (electrolytes, surfactants, polymers) combined with structured vehicles (Acacia, Bentonite, CMC-Na, MC, Veegum) and wetting agents, packaged in wide-mouth bottles.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="common-mistakes" data-display-group="keypoints">
+    <h2><span data-content-lang="zh" lang="zh-TW">常見錯誤</span><span data-content-lang="en" lang="en">Common mistakes</span></h2>
+    <div class="callout-warn"><strong><i data-lucide="zap" class="course-icon" aria-hidden="true"></i> <span data-content-lang="zh" lang="zh-TW">不要將「外觀持久混濁」誤判為安定性良好的懸浮液</span><span data-content-lang="en" lang="en">Do not mistake long-lasting turbidity for good suspension stability</span></strong><br>
+      <span data-content-lang="zh" lang="zh-TW">去絮凝懸浮液因個別微粒粒徑小，初期可維持長時間均勻混濁且美觀的外觀；然而一旦微粒慢慢沉降到底部，會被上層重量壓密克服排斥力而形成堅硬且無法再分散的結塊（hard cake），造成嚴重的劑量不均。相反地，絮凝懸浮液雖然上清液迅速澄清，但其沉降物疏鬆不結塊，輕搖即可完全均勻再分散，才是藥劑學上真正理想的受控系統。</span>
+      <span data-content-lang="en" lang="en">Deflocculated suspensions look pleasantly turbid initially because individual small particles settle slowly. However, once settled, they pack into an irreversible hard cake. Conversely, flocculated suspensions quickly show a clear supernatant, but their loose network never cakes and redisperses effortlessly upon mild shaking.</span>
+    </div>
+    <div class="callout-warn"><strong><i data-lucide="zap" class="course-icon" aria-hidden="true"></i> <span data-content-lang="zh" lang="zh-TW">不要混淆沉降體積比 $F$ 與絮凝度 $\beta$ 的定義與分母</span><span data-content-lang="en" lang="en">Do not confuse the definitions and denominators of F and beta</span></strong><br>
+      <span data-content-lang="zh" lang="zh-TW">沉降體積比 $F = V_u / V_0$ 的分母是懸浮液的「原始總體積 $V_0$」；而絮凝度 $\beta = F / F_\infty = V_u / V_\infty$ 的分母則是「完全去絮凝狀態下的最終沉降體積 $V_\infty$（或其沉降比 $F_\infty$）」。$\beta$ 代表絮凝使沉降體積膨脹了幾倍，其值通常 $\ge 1$。</span>
+      <span data-content-lang="en" lang="en">The denominator for sedimentation volume $F = V_u / V_0$ is the initial suspension volume $V_0$. In contrast, the denominator for degree of flocculation $\beta = F / F_\infty = V_u / V_\infty$ is the sediment volume of the fully deflocculated state $V_\infty$. $\beta$ reflects how many times the sediment volume has expanded due to flocculation (typically $\ge 1$).</span>
+    </div>
+  </section>
+
+  <section id="self-check" data-display-group="practice">
+    <h2><span data-content-lang="zh" lang="zh-TW">自我檢測</span><span data-content-lang="en" lang="en">Self-check</span></h2>
+    <details class="self-check-item">
+      <summary><span data-content-lang="zh" lang="zh-TW">為什麼去絮凝懸浮液沉降後會形成無法挽救的堅硬結塊（hard cake）？</span><span data-content-lang="en" lang="en">Why do deflocculated suspensions form irreversible hard cakes upon settling?</span></summary>
+      <div class="self-check-answer"><span data-content-lang="zh" lang="zh-TW">去絮凝系統中微粒各自獨立存在，沉降時細小粒子會填入較大粒子的縫隙中，且在重力與上層沉積物重量的持續壓迫下克服了粒子間的靜電排斥能障，使微粒緊密緊貼並形成緊密交聯，極難藉由搖晃再分散。</span><span data-content-lang="en" lang="en">In deflocculated systems, particles settle individually. Smaller particles fill interstitial spaces between larger ones, and the weight of upper layers overcomes the electrostatic repulsion barrier, packing particles tightly into an irreversible hard cake that resists redispersion.</span></div>
+    </details>
+    <details class="self-check-item">
+      <summary><span data-content-lang="zh" lang="zh-TW">某懸浮液原體積為 50 mL，絮凝沉降物最終體積為 40 mL；加入分散劑使其完全去絮凝後沉降體積為 10 mL。試計算其 $F$、$F_\infty$ 與 $\beta$。</span><span data-content-lang="en" lang="en">A 50 mL suspension has a flocculated sediment of 40 mL. When fully deflocculated, its sediment is 10 mL. Calculate $F$, $F_\infty$, and $\beta$.</span></summary>
+      <div class="self-check-answer"><span data-content-lang="zh" lang="zh-TW">$F = \frac{V_u}{V_0} = \frac{40}{50} = 0.8$；$F_\infty = \frac{V_\infty}{V_0} = \frac{10}{50} = 0.2$；絮凝度 $\beta = \frac{F}{F_\infty} = \frac{0.8}{0.2} = 4$（亦可由 $\beta = \frac{V_u}{V_\infty} = \frac{40}{10} = 4$ 算得）。</span><span data-content-lang="en" lang="en">$F = \frac{V_u}{V_0} = \frac{40}{50} = 0.8$; $F_\infty = \frac{V_\infty}{V_0} = \frac{10}{50} = 0.2$; degree of flocculation $\beta = \frac{F}{F_\infty} = \frac{0.8}{0.2} = 4$ (or $\beta = \frac{V_u}{V_\infty} = \frac{40}{10} = 4$).</span></div>
+    </details>
+    <details class="self-check-item">
+      <summary><span data-content-lang="zh" lang="zh-TW">親液性高分子與電解質作為絮凝劑時，其物理機制有何不同？</span><span data-content-lang="en" lang="en">How do the physical mechanisms of lyophilic polymers and electrolytes differ as flocculating agents?</span></summary>
+      <div class="self-check-answer"><span data-content-lang="zh" lang="zh-TW">電解質主要透過相反電荷離子中和微粒表面電荷、壓縮雙電層並降低 Zeta 電位，藉由離子架橋使微粒鬆散聚集；親液性高分子則是以分子鏈的部分活性鏈段吸附在微粒表面，其餘伸展鏈段向介質伸出並同時吸附至相鄰微粒，形成空間高分子架橋（polymer bridging）。</span><span data-content-lang="en" lang="en">Electrolytes neutralize surface charge, compress the double layer, lower Zeta potential, and provide ionic bridging; lyophilic polymers anchor via active segments on particle surfaces while extended segments protrude into the medium to bridge across neighboring particles (polymer bridging).</span></div>
+    </details>
+  </section>
+
+  <section id="extras" data-display-group="resource">
+    <h2><span data-content-lang="zh" lang="zh-TW">延伸閱讀</span><span data-content-lang="en" lang="en">Further reading</span></h2>
+    <div class="further-reading">
+      <p><span data-content-lang="zh" lang="zh-TW">來源：2024 Liaw《Pharmaceutics I》講義 Chapter 6，PDF 第 110–125 頁。涵蓋粗分散系統、粒子熱力學 $\Delta F = \gamma_{sl} \Delta A$、沉降體積比 $F$、絮凝度 $\beta$、去絮凝與絮凝系統比較、絮凝劑機制、結構化載體、常用懸浮劑與調配包裝儲存規範。</span><span data-content-lang="en" lang="en">Source: 2024 Liaw Pharmaceutics I lecture, Chapter 6, PDF pp. 110–125. Covers coarse dispersions, particle thermodynamics $\Delta F = \gamma_{sl} \Delta A$, sedimentation parameters $F$ and $\beta$, deflocculated vs. flocculated comparison, flocculating mechanisms, structured vehicles, suspending agents, and compounding/storage rules.</span></p>
+    </div>
+  </section>
+</main>
+</body>
+</html>

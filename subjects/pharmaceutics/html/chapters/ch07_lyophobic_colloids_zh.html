@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="zh-TW" data-theme="light" data-font="medium" data-width="wide" data-bilingual="true">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="藥劑學 I 疏液膠體與凝膠：電雙層、Zeta 電位、DLVO 理論、保護膠體、金數、親液膠體、凝聚相分離、乳漿劑、爐甘石洗劑與凝膠。">
+  <title>第 7 章 疏液膠體與凝膠｜藥劑學 I</title>
+  <script>window.MathJax={loader:{load:["[tex]/boldsymbol"]},tex:{packages:{"[+]":["boldsymbol"]},inlineMath:[["$","$"]],displayMath:[["$$","$$"]],tags:"ams"},startup:{typeset:false}};</script>
+  <script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+  <link rel="stylesheet" href="../../../../shared/core.css">
+  <link rel="stylesheet" href="../../../../shared/navigation.css" data-shared-navigation>
+  <script src="../../../../shared/core.js" defer></script>
+</head>
+<body>
+<a class="portal-home-link" href="../../index.html">← 返回學習中心</a>
+<nav class="sidebar" aria-label="本章目錄">
+  <div class="sidebar-header">
+    <div class="sidebar-subtitle"><span data-content-lang="zh" lang="zh-TW">藥劑學 I</span><span data-content-lang="en" lang="en">Pharmaceutics I</span></div>
+    <h2 class="sidebar-title"><span data-content-lang="zh" lang="zh-TW">疏液膠體與凝膠</span><span data-content-lang="en" lang="en">Lyophobic Colloids and Gels</span></h2>
+  </div>
+  <ul class="toc">
+    <li class="ns"><span data-content-lang="zh" lang="zh-TW">本章預覽</span><span data-content-lang="en" lang="en">Overview</span></li>
+    <li class="nsub"><a href="#preview"><span data-content-lang="zh" lang="zh-TW">核心問題與學習目標</span><span data-content-lang="en" lang="en">Question and objectives</span></a></li>
+    <li class="ns"><span data-content-lang="zh" lang="zh-TW">核心內容</span><span data-content-lang="en" lang="en">Core content</span></li>
+    <li class="nsub"><a href="#s7-1"><span data-content-lang="zh" lang="zh-TW">7.1 電雙層與 Zeta 電位</span><span data-content-lang="en" lang="en">7.1 Electric double layer and Zeta</span></a></li>
+    <li class="nsub"><a href="#s7-2"><span data-content-lang="zh" lang="zh-TW">7.2 疏液膠體凝聚與 DLVO</span><span data-content-lang="en" lang="en">7.2 Coagulation and DLVO</span></a></li>
+    <li class="nsub"><a href="#s7-3"><span data-content-lang="zh" lang="zh-TW">7.3 安定化與保護膠體</span><span data-content-lang="en" lang="en">7.3 Stabilization and protection</span></a></li>
+    <li class="nsub"><a href="#s7-4"><span data-content-lang="zh" lang="zh-TW">7.4 親液膠體與凝聚相分離</span><span data-content-lang="en" lang="en">7.4 Lyophilic and coacervation</span></a></li>
+    <li class="nsub"><a href="#s7-5"><span data-content-lang="zh" lang="zh-TW">7.5 乳漿劑與代表處方</span><span data-content-lang="en" lang="en">7.5 Magmas and formulations</span></a></li>
+    <li class="nsub"><a href="#s7-6"><span data-content-lang="zh" lang="zh-TW">7.6 爐甘石洗劑調製</span><span data-content-lang="en" lang="en">7.6 Calamine lotions</span></a></li>
+    <li class="nsub"><a href="#s7-7"><span data-content-lang="zh" lang="zh-TW">7.7 凝膠分類與氫氧化鋁</span><span data-content-lang="en" lang="en">7.7 Gels and aluminum hydroxide</span></a></li>
+    <li class="ns"><span data-content-lang="zh" lang="zh-TW">章末整理</span><span data-content-lang="en" lang="en">Wrap-up</span></li>
+    <li><a href="#summary"><span data-content-lang="zh" lang="zh-TW">本章摘要</span><span data-content-lang="en" lang="en">Summary</span></a></li>
+    <li><a href="#common-mistakes"><span data-content-lang="zh" lang="zh-TW">常見錯誤</span><span data-content-lang="en" lang="en">Common mistakes</span></a></li>
+    <li><a href="#self-check"><span data-content-lang="zh" lang="zh-TW">自我檢測</span><span data-content-lang="en" lang="en">Self-check</span></a></li>
+    <li><a href="#extras"><span data-content-lang="zh" lang="zh-TW">延伸閱讀</span><span data-content-lang="en" lang="en">Further reading</span></a></li>
+  </ul>
+  <div class="sidebar-tools"><button type="button" data-action="toggle-theme" aria-label="切換深色或淺色模式">切換顯示主題</button></div>
+</nav>
+
+<main class="chapter-page" data-chapter-title="疏液膠體與凝膠" data-prev-href="ch06_surfactant_zh.html" data-prev-label="界面活性劑" data-next-href="ch08_suspension_zh.html" data-next-label="懸浮液">
+  <header class="chapter-header">
+    <div class="tag">Ch 7 · lecture pp. 95–109</div>
+    <h1><span data-content-lang="zh" lang="zh-TW">疏液膠體與凝膠</span><span data-content-lang="en" lang="en">Lyophobic Colloids and Gels</span></h1>
+    <p class="chapter-subtitle" lang="en">Pharmaceutics I · Liaw 2024 · PDF pp. 95–109</p>
+    <div class="chapter-meta" data-display-group="source"><span>Pharmaceutics I</span><span>廖嘉鴻 (Liaw)</span><span>pp. 95–109</span></div>
+  </header>
+
+  <section id="preview">
+    <h2><span data-content-lang="zh" lang="zh-TW">本章預覽</span><span data-content-lang="en" lang="en">Chapter preview</span></h2>
+    <div class="chapter-preview" data-display-group="orientation">
+      <h3><span data-content-lang="zh" lang="zh-TW">核心問題</span><span data-content-lang="en" lang="en">Core question</span></h3>
+      <div class="core-question">
+        <span data-content-lang="zh" lang="zh-TW">疏液膠體如何藉由表面電荷與保護膠體維持安定？電解質引發凝聚時遵循什麼規律？親液膠體、乳漿劑與凝膠又具備哪些配方與調製特性？</span>
+        <span data-content-lang="en" lang="en">How do lyophobic colloids maintain stability via surface charge and protective colloids? What rules govern electrolyte-induced coagulation, and what formulation and compounding traits define lyophilic systems, magmas, and gels?</span>
+      </div>
+      <h3><span data-content-lang="zh" lang="zh-TW">學習目標</span><span data-content-lang="en" lang="en">Objectives</span></h3>
+      <ol class="learning-objectives">
+        <li><span data-content-lang="zh" lang="zh-TW">掌握電雙層結構、表面電位 $\psi_0$ 與 Zeta 電位（$\zeta$）的電泳測定原理與計算。</span><span data-content-lang="en" lang="en">Master the electric double layer structure, surface potential $\psi_0$, and electrophoresis calculation of Zeta potential ($\zeta$).</span></li>
+        <li><span data-content-lang="zh" lang="zh-TW">應用 Schultze-Hardy 規則與 DLVO 理論，說明反離子價數對疏液膠體最小凝析濃度的影響（$1/z^6$）。</span><span data-content-lang="en" lang="en">Apply the Schultze-Hardy rule and DLVO theory to explain counter-ion valence effects on critical coagulation concentration ($1/z^6$).</span></li>
+        <li><span data-content-lang="zh" lang="zh-TW">比較保護膠體的種類與金數（Gold number）測定，並闡明非離子界面活性劑與親水高分子的安定化機制。</span><span data-content-lang="en" lang="en">Compare protective colloid types and Gold number determinations, explaining stabilization mechanisms of surfactants and polymers.</span></li>
+        <li><span data-content-lang="zh" lang="zh-TW">區分親液膠體的鹽析作用、單一凝聚與複合凝聚相分離現象。</span><span data-content-lang="en" lang="en">Distinguish salting out, simple coacervation, and complex coacervation in lyophilic colloidal systems.</span></li>
+        <li><span data-content-lang="zh" lang="zh-TW">熟記乳漿劑（鎂乳漿、皂土乳漿）、洗劑（爐甘石洗劑、含酚爐甘石洗劑）與凝膠（氫氧化鋁膠漿）之處方組成、調製步驟及規範。</span><span data-content-lang="en" lang="en">Master formulation components, compounding procedures, and standards for magmas (Milk of Magnesia, Bentonite magma), lotions (Calamine, Phenolated calamine), and gels (Aluminum hydroxide).</span></li>
+      </ol>
+      <div class="callout-warn prerequisite"><strong><span data-content-lang="zh" lang="zh-TW">先備知識</span><span data-content-lang="en" lang="en">Prerequisites</span></strong><br>
+        <span data-content-lang="zh" lang="zh-TW">需要具備膠體分散系統的基本概念（分散相與連續相）、微粒表面電荷直觀以及界面吸附與界面活性劑的基礎知識。</span>
+        <span data-content-lang="en" lang="en">Requires foundational concepts of colloidal dispersion systems (dispersed and continuous phases), surface charge, and basic interfacial adsorption.</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="s7-1">
+    <h2><span data-content-lang="zh" lang="zh-TW">7.1 電雙層與 Zeta 電位</span><span data-content-lang="en" lang="en">7.1 Electric double layer and Zeta potential</span></h2>
+    <div class="section-keypoints" data-display-group="keypoints"><strong><i data-lucide="key-round" class="course-icon" aria-hidden="true"></i> <span data-content-lang="zh" lang="zh-TW">本節重點</span><span data-content-lang="en" lang="en">Key points</span></strong>
+      <span>① <span data-content-lang="zh" lang="zh-TW">疏液微粒表面電荷吸引周圍反離子形成電雙層</span><span data-content-lang="en" lang="en">Lyophobic particle surface charge attracts counter ions to form an electric double layer</span></span>
+      <span>② <span data-content-lang="zh" lang="zh-TW">表面電位 $\psi_0$ 正比於電荷密度 $\sigma_0$ 與反離子距離 $d$</span><span data-content-lang="en" lang="en">Surface potential $\psi_0$ is proportional to charge density $\sigma_0$ and distance $d$</span></span>
+      <span>③ <span data-content-lang="zh" lang="zh-TW">Zeta 電位（$\zeta$）為滑動面電位，藉電泳法測定</span><span data-content-lang="en" lang="en">Zeta potential ($\zeta$) is the shear plane potential, determined by electrophoresis</span></span>
+    </div>
+    <p><span data-content-lang="zh" lang="zh-TW">在<strong>疏液膠體系統（lyophobic colloidal system）</strong>中，分散微粒本身缺乏對溶劑媒質的親和力。分散系能夠維持暫時穩定，主要仰賴微粒表面帶有同種電荷所產生的靜電排斥作用。</span><span data-content-lang="en" lang="en">In a <strong>lyophobic colloidal system</strong>, dispersed particles lack affinity for the dispersion medium. Dispersion stability relies mainly on electrostatic repulsion between like-charged particle surfaces.</span></p>
+    <figure class="figure" data-display-group="visual">
+      <img src="../../pages/slides/fig_ch07-p095-d1_c.png" alt="講義 p.95：電雙層：表面電荷與反離子雲。" width="1390" height="733" loading="eager" decoding="async">
+      <figcaption><span data-content-lang="zh" lang="zh-TW"><strong>圖 7.1</strong>（講義 p.95）電雙層：表面電荷與反離子雲。</span><span data-content-lang="en" lang="en"><strong>Fig. 7.1</strong> (lecture p.95) Electric double layer: surface charge and counter-ion cloud.</span></figcaption>
+    </figure>
+    <figure class="figure" data-display-group="visual">
+      <img src="../../pages/slides/fig_ch07-p096-1_c.png" alt="講義 p.96：電泳測 Zeta 電位。" width="408" height="690" loading="lazy" decoding="async">
+      <figcaption><span data-content-lang="zh" lang="zh-TW"><strong>圖 7.2</strong>（講義 p.96）電泳測 Zeta 電位。</span><span data-content-lang="en" lang="en"><strong>Fig. 7.2</strong> (lecture p.96) Electrophoresis used to measure zeta potential.</span></figcaption>
+    </figure>
+
+    <p><span data-content-lang="zh" lang="zh-TW"><strong>電雙層（electric double layer）</strong>是由帶正（或負）電荷之微粒表面，與周圍介質中帶負（或正）電荷之反離子（counter ions）共同組合而成的結構。</span><span data-content-lang="en" lang="en">An <strong>electric double layer</strong> is the combination of a positively (or negatively) charged surface and the negatively (or positively) charged counter ions surrounding it.</span></p>
+    <div class="formula-card" data-display-group="formula">
+      <div class="formula-label"><span data-content-lang="zh" lang="zh-TW">微粒表面電荷電位式（講義 p.95）</span><span data-content-lang="en" lang="en">Particle surface charge potential equation (lecture p.95)</span></div>
+      <div class="eq">$$\psi_0 = \frac{4\pi \sigma_0}{\varepsilon} d$$</div>
+      <div class="formula-note"><span data-content-lang="zh" lang="zh-TW">$\psi_0$：微粒表面電位（講義印作 $yo$）；$\sigma_0$：表面電荷密度（density of electric charge）；$d$：微粒表面與反離子間之距離（distance between particle and counter ion）；$\varepsilon$：分散介質介電常數（dielectric constant）。</span><span data-content-lang="en" lang="en">$\psi_0$: particle surface potential (printed as $yo$ in slides); $\sigma_0$: electric charge density; $d$: distance between particle and counter ion; $\varepsilon$: dielectric constant of dispersion medium.</span></div>
+    </div>
+    <p><span data-content-lang="zh" lang="zh-TW">電雙層結構可分為緊密結合反離子的固定層（Stern 層）與向外擴散的擴散層。當微粒在液體中移動時，微粒會攜帶緊密結合的溶劑水合層一同運動，該流體力學交界面稱為<strong>滑動面（shear plane）</strong>。</span><span data-content-lang="en" lang="en">The double layer comprises a fixed inner layer (Stern layer) and an outer diffuse layer. When a particle moves, it carries an attached solvent sheath whose boundary is the <strong>shear plane</strong>.</span></p>
+    <p><span data-content-lang="zh" lang="zh-TW"><strong>Zeta 電位（Zeta potential, $\zeta$）</strong>即為滑動面處的電位差。Zeta 電位直接決定了兩微粒接近時所感受到的實際靜電排斥力，是評估膠體物理安定性的關鍵指標。</span><span data-content-lang="en" lang="en"><strong>Zeta potential ($\zeta$)</strong> is the potential at the shear plane. It dictates the effective electrostatic repulsion between approaching particles and is the key parameter for colloidal stability.</span></p>
+    <p><span data-content-lang="zh" lang="zh-TW"><strong>電泳（electrophoresis）</strong>是將電場施加於分散液時，帶電膠體微粒向帶相反電荷電極移動的現象與分析方法。Zeta 電位可藉由電泳直接測定。</span><span data-content-lang="en" lang="en"><strong>Electrophoresis</strong> is an analytical method involving the migration of charged colloidal particles toward the oppositely charged electrode when an electric field is applied. Zeta potential is determined directly by electrophoresis.</span></p>
+    <div class="formula-card" data-display-group="formula">
+      <div class="formula-label"><span data-content-lang="zh" lang="zh-TW">Zeta 電位電泳計算式（講義 p.96）</span><span data-content-lang="en" lang="en">Electrophoretic Zeta potential equation (lecture p.96)</span></div>
+      <div class="eq">$$\zeta = \frac{4\pi \eta V L}{\varepsilon E} = 13\,V\left(\frac{L}{E}\right)$$</div>
+      <div class="formula-note"><span data-content-lang="zh" lang="zh-TW">$\zeta$：Zeta 電位（mV，講義符號 $z$）；$\varepsilon$：介電常數；$E$：施加電壓（voltage, mV）；$\eta$：介質黏度（viscosity, 講義符號 $h$）；$V$：界面移動速度（velocity of interfacial movement, $\mu\text{m/sec}$，講義印作 $\mu\text{sec}$）；$L$：電極間距（distance of electrode, cm）；$13$：水在 25 °C 時之常數。</span><span data-content-lang="en" lang="en">$\zeta$: Zeta potential (mV, slide symbol $z$); $\varepsilon$: dielectric constant; $E$: voltage (mV); $\eta$: medium viscosity (slide symbol $h$); $V$: velocity of interfacial movement ($\mu\text{m/sec}$, slide text $\mu\text{sec}$); $L$: electrode distance (cm); $13$: constant for $\text{H}_2\text{O}$ at 25 °C.</span></div>
+    </div>
+  </section>
+
+  <section id="s7-2">
+    <h2><span data-content-lang="zh" lang="zh-TW">7.2 疏液膠體凝聚與 DLVO 理論</span><span data-content-lang="en" lang="en">7.2 Coagulation and DLVO theory</span></h2>
+    <div class="section-keypoints" data-display-group="keypoints"><strong><i data-lucide="key-round" class="course-icon" aria-hidden="true"></i> <span data-content-lang="zh" lang="zh-TW">本節重點</span><span data-content-lang="en" lang="en">Key points</span></strong>
+      <span>① <span data-content-lang="zh" lang="zh-TW">疏水性分散系熱力學不穩定，僅靠表面電荷排斥維持分散</span><span data-content-lang="en" lang="en">Hydrophobic dispersions are thermodynamically unstable, held apart only by charge repulsion</span></span>
+      <span>② <span data-content-lang="zh" lang="zh-TW">電解質壓縮電雙層引發不可逆的凝聚（coagulation）</span><span data-content-lang="en" lang="en">Electrolytes compress the double layer, causing irreversible coagulation</span></span>
+      <span>③ <span data-content-lang="zh" lang="zh-TW">Schultze-Hardy 規則與 DLVO 證實凝析濃度正比於 $1/z^6$</span><span data-content-lang="en" lang="en">Schultze-Hardy rule and DLVO show coagulation concentration scales as $1/z^6$</span></span>
+    </div>
+    <p><span data-content-lang="zh" lang="zh-TW"><strong>疏水性分散系的凝聚（coagulation of hydrophobic dispersion）</strong>為一<strong>不可逆（irreversible）</strong>過程。講義指出其具備三大基本特性：</span><span data-content-lang="en" lang="en"><strong>Coagulation of hydrophobic dispersions</strong> is an <strong>irreversible</strong> process governed by three fundamental traits:</span></p>
+    <ul class="content">
+      <li><span data-content-lang="zh" lang="zh-TW">疏水性分散系在熱力學上是不穩定的（thermodynamically unstable）。</span><span data-content-lang="en" lang="en">Hydrophobic dispersion is thermodynamically unstable.</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW">微粒在此類分散系中僅靠其微粒表面存在的電荷來維持安定（stabilized only by electric charges on their surfaces）。</span><span data-content-lang="en" lang="en">Particles in such dispersions are stabilized only by the presence of electric charges on their surfaces.</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW">同種電荷產生靜電排斥力，防止微粒發生相互碰撞凝聚（likes-charges produce a repulsion that prevents coagulation of the particles）。</span><span data-content-lang="en" lang="en">Like-charges produce a repulsion that prevents coagulation of the particles.</span></li>
+    </ul>
+    <p><span data-content-lang="zh" lang="zh-TW"><strong>Schultze-Hardy 規則（Schultze-Hardy Rule）</strong>：引起疏水性分散系凝聚所需之最低鹽濃度（最小凝析濃度），取決於與微粒帶相反電荷之<strong>反離子價數（valence of counter ion）</strong>。反離子價數越高，凝聚效力越強，所需之鹽濃度越低。</span><span data-content-lang="en" lang="en">The <strong>Schultze-Hardy Rule</strong> states that the minimum salt concentration required for coagulation depends on the valence of the counter ion. Higher valences provide exponentially greater coagulating power at much lower salt concentrations.</span></p>
+    <p><span data-content-lang="zh" lang="zh-TW"><strong>DLVO 理論（Derjaguin–Landau–Verwey–Overbeek Theory）</strong>：膠體微粒間的淨作用力取決於靜電排斥力與凡得瓦吸引力（van der Waals attraction）之消長。其中凡得瓦吸引力與微粒間距 $R$ 的 6 次方成反比（$1/R^6$）。</span><span data-content-lang="en" lang="en"><strong>DLVO Theory</strong> states that the net force on colloidal particles arises from electrostatic repulsion and van der Waals attraction ($1/R^6$).</span></p>
+    <div class="formula-card" data-display-group="formula">
+      <div class="formula-label"><span data-content-lang="zh" lang="zh-TW">DLVO 最小凝析濃度比值（講義 p.98）</span><span data-content-lang="en" lang="en">DLVO minimum coagulation concentration ratio (lecture p.98)</span></div>
+      <div class="eq">$$C_{\text{coag}} \propto \frac{1}{z^6} \qquad \Longrightarrow \qquad \frac{1}{1^6} : \frac{1}{2^6} : \frac{1}{3^6} = 1 : \frac{1}{64} : \frac{1}{729}$$</div>
+      <div class="formula-note"><span data-content-lang="zh" lang="zh-TW">對一價（mono-）、二價（di-）及三價（trivalent）反離子，給定溶膠之最小凝析濃度比為 $1/1^6 : 1/2^6 : 1/3^6 = 1 : 0.0156 : 0.00137$。</span><span data-content-lang="en" lang="en">For monovalent, divalent, and trivalent counter ions, the minimum coagulation concentrations are in the ratio $1/1^6 : 1/2^6 : 1/3^6 = 1 : 0.0156 : 0.00137$.</span></div>
+    </div>
+    <div class="callout" data-display-group="supplemental"><strong><span data-content-lang="zh" lang="zh-TW">教學補充</span><span data-content-lang="en" lang="en">Teaching note</span></strong><br>
+      <span data-content-lang="zh" lang="zh-TW">三價離子（如 $\mathrm{Al}^{3+}$）的凝析能力是一價離子（如 $\mathrm{Na}^+$）的 729 倍；所需之最小凝析濃度僅為一價離子的 $1/729$。</span>
+      <span data-content-lang="en" lang="en">A trivalent ion (e.g., $\mathrm{Al}^{3+}$) has 729 times the coagulating power of a monovalent ion ($\mathrm{Na}^+$), requiring only $1/729$ of the concentration.</span>
+    </div>
+  </section>
+
+  <section id="s7-3">
+    <h2><span data-content-lang="zh" lang="zh-TW">7.3 安定化與保護膠體</span><span data-content-lang="en" lang="en">7.3 Stabilization and protective colloids</span></h2>
+    <div class="section-keypoints" data-display-group="keypoints"><strong><i data-lucide="key-round" class="course-icon" aria-hidden="true"></i> <span data-content-lang="zh" lang="zh-TW">本節重點</span><span data-content-lang="en" lang="en">Key points</span></strong>
+      <span>① <span data-content-lang="zh" lang="zh-TW">非離子界面活性劑以碳氫鏈吸附並形成深層水合立體阻障</span><span data-content-lang="en" lang="en">Nonionic surfactants adsorb tails and form a steric hydration barrier</span></span>
+      <span>② <span data-content-lang="zh" lang="zh-TW">水溶性高分子吸附於疏水微粒提供保護作用，稱為保護膠體</span><span data-content-lang="en" lang="en">Water-soluble polymers adsorb on hydrophobic particles as protective colloids</span></span>
+      <span>③ <span data-content-lang="zh" lang="zh-TW">金數（Gold number）越小代表保護膠體效力越強</span><span data-content-lang="en" lang="en">A smaller Gold number signifies stronger protective colloid efficiency</span></span>
+    </div>
+    <p><span data-content-lang="zh" lang="zh-TW">講義歸納<strong>膠體系統安定化（stabilization of colloid system）</strong>之兩大核心機制：</span><span data-content-lang="en" lang="en">The lecture outlines two main mechanisms for the <strong>stabilization of colloidal systems</strong>:</span></p>
+    <figure class="figure" data-display-group="visual">
+      <img src="../../pages/slides/fig_ch07-p100-1_c.png" alt="講義 p.100：水溶性高分子作為保護膠體。" width="1151" height="285" loading="lazy" decoding="async">
+      <figcaption><span data-content-lang="zh" lang="zh-TW"><strong>圖 7.3</strong>（講義 p.100）水溶性高分子作為保護膠體。</span><span data-content-lang="en" lang="en"><strong>Fig. 7.3</strong> (lecture p.100) Water-soluble polymers as protective colloids.</span></figcaption>
+    </figure>
+
+    <ul class="content">
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>賦予分散微粒電荷</strong>：藉由同性電荷之靜電排斥維持分散。</span><span data-content-lang="en" lang="en"><strong>Providing the dispersed particle with an electric charge</strong>: maintaining dispersion via electrostatic repulsion.</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>包覆保護性溶劑水合鞘</strong>：在微粒周圍形成水合保護層，防止微粒因布朗運動碰撞時彼此黏附。</span><span data-content-lang="en" lang="en"><strong>Surrounding each particle with a protective solvent sheath</strong>: preventing mutual adherence when particles collide during Brownian movement.</span></li>
+    </ul>
+    <h3><span data-content-lang="zh" lang="zh-TW">非離子界面活性劑之安定化</span><span data-content-lang="en" lang="en">Stabilization by nonionic surfactants</span></h3>
+    <ul class="content">
+      <li><span data-content-lang="zh" lang="zh-TW">非離子界面活性劑之碳氫鏈部分（hydrocarbon moieties）物理吸附於微粒表面，盡可能遠離與水的接觸。</span><span data-content-lang="en" lang="en">Hydrocarbon moieties of nonionic surfactants physically adsorb on particle surfaces, as far from water contact as possible.</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW">親水鏈段在微粒周圍形成深層水合層（deep layer of hydration / steric barrier），藉由空間立體阻障抑制兩微粒間的布朗運動碰撞結合。</span><span data-content-lang="en" lang="en">Forms a deep layer of hydration (a steric barrier) around particles, inhibiting Brownian-driven collision and aggregation.</span></li>
+    </ul>
+    <h3><span data-content-lang="zh" lang="zh-TW">保護膠體之分類與機制</span><span data-content-lang="en" lang="en">Protective colloids and classification</span></h3>
+    <p><span data-content-lang="zh" lang="zh-TW">向疏水性分散系加入大量親水膠體，親水膠體吸附於疏水微粒表面使其安定，此現象稱為<strong>保護作用（protection）</strong>，所加入之親水膠體稱為<strong>保護膠體（protective colloid）</strong>。其機制為提高介質黏度並減緩膠體微粒之布朗運動。</span><span data-content-lang="en" lang="en">Adding hydrophilic colloids that adsorb onto hydrophobic particles to stabilize the dispersion is known as <strong>protection</strong>, and the added colloid is a <strong>protective colloid</strong>. It increases medium viscosity and slows Brownian motion.</span></p>
+    <ul class="content">
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>天然高分子（natural）</strong>：蛋白質（白蛋白 albumin、明膠 gelatin、酪蛋白酸鈉 sodium caseinate）；天然植物膠（阿拉伯膠 acacia / arabic gum、西黃耆膠 tragacanth、洋菜 agar、果膠 pectin、海藻酸鈉 sodium alginate 等）。</span><span data-content-lang="en" lang="en"><strong>Natural polymers</strong>: proteins (albumin, gelatin, sodium caseinate); gums (acacia / arabic gum, tragacanth, agar, pectin, sodium alginate, etc.).</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>可溶性纖維素衍生物（soluble cellulose derivatives）</strong>：羥乙基纖維素（hydroxyethylcellulose, HEC）、甲基纖維素（methylcellulose, MC）、羧甲基纖維素鈉（CMC）。</span><span data-content-lang="en" lang="en"><strong>Soluble cellulose derivatives</strong>: hydroxyethylcellulose (HEC), methylcellulose (MC), sodium carboxymethylcellulose (CMC).</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>合成高分子（synthetic polymer）</strong>：聚乙二醇（PEG）、聚乙烯吡咯烷酮（PVP, povidone）、聚乙烯醇（PVA）、聚丙烯醯胺（polyacrylamide）、聚丙烯酸鹽（polyacrylate）。</span><span data-content-lang="en" lang="en"><strong>Synthetic polymers</strong>: PEG, polyvinylpyrrolidone (PVP, povidone), polyvinyl alcohol (PVA), polyacrylamide, polyacrylate.</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>可溶性澱粉水解物</strong>：糊精（dextrin）。</span><span data-content-lang="en" lang="en"><strong>Soluble starch hydrolysis product</strong>: dextrin.</span></li>
+    </ul>
+    <h3><span data-content-lang="zh" lang="zh-TW">金數（Gold number）</span><span data-content-lang="en" lang="en">Gold number</span></h3>
+    <p><span data-content-lang="zh" lang="zh-TW"><strong>金數（Gold number, Zsigmondy）</strong>定義：在 $10\text{ cm}^3$（$10\text{ mL}$）紅色金溶膠（red gold sol）中，為防止加入 $1\text{ cm}^3$（$1\text{ mL}$）$10\%$ $\mathrm{NaCl}$ 溶液時凝聚轉變為藍色溶膠（blue sol），所需加入乾燥高分子保護膠體的<strong>最小重量（毫克, mg）</strong>。</span><span data-content-lang="en" lang="en"><strong>Gold number (Zsigmondy)</strong>: The minimum weight (mg) of dry polymer that must be added to $10\text{ cm}^3$ of a red gold sol to prevent its flocculation to a blue sol upon adding $1\text{ cm}^3$ of $10\%$ $\mathrm{NaCl}$ solution.</span></p>
+    <ul class="content">
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>明膠（gelatin）</strong>：$0.002 \sim 0.01$（保護力最強）</span><span data-content-lang="en" lang="en"><strong>Gelatin</strong>: $0.002 \sim 0.01$ (strongest protection)</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>卵白蛋白（egg albumin）</strong>：$0.02 \sim 0.5$</span><span data-content-lang="en" lang="en"><strong>Egg albumin</strong>: $0.02 \sim 0.5$</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>阿拉伯膠（acacia）</strong>：$0.1 \sim 0.2$</span><span data-content-lang="en" lang="en"><strong>Acacia</strong>: $0.1 \sim 0.2$</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>油酸鈉（sodium oleate）</strong>：$1 \sim 5$</span><span data-content-lang="en" lang="en"><strong>Sodium oleate</strong>: $1 \sim 5$</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>西黃耆膠（tragacanth）</strong>：$2$</span><span data-content-lang="en" lang="en"><strong>Tragacanth</strong>: $2$</span></li>
+    </ul>
+    <div class="callout" data-display-group="supplemental"><strong><span data-content-lang="zh" lang="zh-TW">教學補充</span><span data-content-lang="en" lang="en">Teaching note</span></strong><br>
+      <span data-content-lang="zh" lang="zh-TW">金數數值越小，代表僅需極少量即可達到防止凝聚之效果，因此<strong>金數越小，保護膠體之保護效能越高</strong>。</span>
+      <span data-content-lang="en" lang="en">A lower Gold number means a smaller quantity is needed to prevent coagulation; thus <strong>a lower Gold number indicates higher protective capacity</strong>.</span>
+    </div>
+  </section>
+
+  <section id="s7-4">
+    <h2><span data-content-lang="zh" lang="zh-TW">7.4 親液膠體與凝聚相分離</span><span data-content-lang="en" lang="en">7.4 Lyophilic colloids and coacervation</span></h2>
+    <div class="section-keypoints" data-display-group="keypoints"><strong><i data-lucide="key-round" class="course-icon" aria-hidden="true"></i> <span data-content-lang="zh" lang="zh-TW">本節重點</span><span data-content-lang="en" lang="en">Key points</span></strong>
+      <span>① <span data-content-lang="zh" lang="zh-TW">親液膠體系統在熱力學上具有固有安定性（intrinsically stable）</span><span data-content-lang="en" lang="en">Lyophilic colloidal systems possess intrinsic thermodynamic stability</span></span>
+      <span>② <span data-content-lang="zh" lang="zh-TW">高濃度鹽類奪取水合水引發親水膠體沉澱，稱為鹽析（salting out）</span><span data-content-lang="en" lang="en">High salt concentration dehydrates colloids to cause salting out</span></span>
+      <span>③ <span data-content-lang="zh" lang="zh-TW">單一凝聚由單一高分子分相；複合凝聚由正負相異電荷膠體混合形成</span><span data-content-lang="en" lang="en">Simple coacervation involves one polymer; complex coacervation mixes opposite charges</span></span>
+    </div>
+    <p><span data-content-lang="zh" lang="zh-TW"><strong>親液膠體系統（lyophilic colloidal system）</strong>在熱力學上具有<strong>固有安定性（intrinsically stable）</strong>。分散質與溶劑之間具備強烈親和力與溶劑合作用。</span><span data-content-lang="en" lang="en"><strong>Lyophilic colloidal systems</strong> are <strong>intrinsically stable</strong> thermodynamically, possessing strong affinity and solvation with the solvent.</span></p>
+    <figure class="figure" data-display-group="visual">
+      <img src="../../pages/slides/fig_ch07-p104-1_c.png" alt="講義 p.104：複合凝聚相分離示意。" width="717" height="1017" loading="lazy" decoding="async">
+      <figcaption><span data-content-lang="zh" lang="zh-TW"><strong>圖 7.4</strong>（講義 p.104）複合凝聚相分離示意。</span><span data-content-lang="en" lang="en"><strong>Fig. 7.4</strong> (lecture p.104) Complex coacervation and phase separation.</span></figcaption>
+    </figure>
+
+    <p><span data-content-lang="zh" lang="zh-TW"><strong>凝膠或凍膠（gels or jellies）</strong>：呈現<strong>假塑性流動（pseudoplastic flow）</strong>之半固體（semisolid）。分散固相之微粒間吸引力在液體中交聯成連續的網狀結構（continuous network）。形成凝膠需符合兩大性質：</span><span data-content-lang="en" lang="en"><strong>Gels or jellies</strong> are semisolids exhibiting <strong>pseudoplastic flow</strong>, forming a continuous network across the liquid. Gelation requires two properties:</span></p>
+    <ul class="content">
+      <li><span data-content-lang="zh" lang="zh-TW">微粒必須具有深度的溶劑合作用（particles must be extensively solvated）。</span><span data-content-lang="en" lang="en">Particles must be extensively solvated.</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW">微粒間必須能夠彼此相互黏附（particles must be able to adhere to one another）。</span><span data-content-lang="en" lang="en">Particles must be able to adhere to one another.</span></li>
+    </ul>
+    <p><span data-content-lang="zh" lang="zh-TW"><strong>鹽析（salting out）</strong>：當向親水性分散系中加入高濃度鹽類時，電解質會與親水膠體競爭溶劑水分子，破壞微粒表面的水合鞘，導致親水膠體脫水沉澱。</span><span data-content-lang="en" lang="en"><strong>Salting out</strong>: Adding high concentrations of salt dehydrates hydrophilic colloids by competing for water molecules, precipitating the colloid.</span></p>
+    <p><span data-content-lang="zh" lang="zh-TW"><strong>凝聚相分離（coacervation）</strong>：高分子溶液分離出富含膠體之濃相液層的現象。</span><span data-content-lang="en" lang="en"><strong>Coacervation</strong> is the phase separation of a macromolecular solution into a colloid-rich liquid layer.</span></p>
+    <ul class="content">
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>單一凝聚（simple coacervation）</strong>：單一大分子溶液在加入脫水劑或非溶劑時，分離成富含膠體與貧膠體兩液層之現象。</span><span data-content-lang="en" lang="en"><strong>Simple coacervation</strong>: The separation of a single macromolecular solution into two liquid layers upon adding dehydrating agents or non-solvents.</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>複合凝聚（complex coacervation）</strong>：當分別帶正、負相反電荷之兩種親水膠體混合時，微粒因靜電吸引而自介質中析離形成富含膠體層。</span><span data-content-lang="en" lang="en"><strong>Complex coacervation</strong>: Mixing oppositely charged hydrophilic colloids causes particles to separate into a colloid-rich layer via electrostatic attraction.</span></li>
+    </ul>
+    <p><span data-content-lang="zh" lang="zh-TW">講義列舉之複合凝聚代表實例：</span><span data-content-lang="en" lang="en">Representative complex coacervation examples in the lecture:</span></p>
+    <ul class="content">
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>在 $\text{pH} &lt; 4.7$ 時：明膠 A（Gelatin A，帶正電荷 $-\mathrm{NH}_3^+$）+ 阿拉伯膠（Acacia，帶負電荷 $-\mathrm{COO}^-$）</strong>。明膠 A 等電點 $\text{pI} = 7 \sim 9$，在 $\text{pH} &lt; 4.7$ 帶正電荷；阿拉伯膠（聚阿拉伯酸 polyarabic acid）帶負電荷，兩者混合產生複合凝聚。</span><span data-content-lang="en" lang="en"><strong>At $\text{pH} &lt; 4.7$: Gelatin A (positive charge $-\mathrm{NH}_3^+$) + Acacia (negative charge $-\mathrm{COO}^-$)</strong>. Gelatin A ($\text{pI} = 7 \sim 9$) is positively charged below pH 4.7, while Acacia (polyarabic acid) is negatively charged.</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>單寧酸（tannic acid，多羥基酚）+ 蛋白質（protein）</strong>之結合凝聚。</span><span data-content-lang="en" lang="en"><strong>Tannic acid (polyhydroxylic phenol) + protein</strong> coacervation.</span></li>
+    </ul>
+  </section>
+
+  <section id="s7-5">
+    <h2><span data-content-lang="zh" lang="zh-TW">7.5 乳漿劑與代表處方</span><span data-content-lang="en" lang="en">7.5 Magmas and representative formulations</span></h2>
+    <div class="section-keypoints" data-display-group="keypoints"><strong><i data-lucide="key-round" class="course-icon" aria-hidden="true"></i> <span data-content-lang="zh" lang="zh-TW">本節重點</span><span data-content-lang="en" lang="en">Key points</span></strong>
+      <span>① <span data-content-lang="zh" lang="zh-TW">乳漿劑（Magma）為不溶性無機藥品水懸液，顆粒大於膠漿劑呈半固體</span><span data-content-lang="en" lang="en">Magmas are aqueous suspensions of insoluble inorganic drugs with larger particles</span></span>
+      <span>② <span data-content-lang="zh" lang="zh-TW">防腐劑與矯味劑總量不得超過 0.5%，標籤須載明「使用前須充分振搖」</span><span data-content-lang="en" lang="en">Preservatives/flavorings must not exceed 0.5%; must label 'Shake Well Before Use'</span></span>
+      <span>③ <span data-content-lang="zh" lang="zh-TW">鎂乳漿含 7–8.5% $\mathrm{Mg(OH)}_2$；皂土乳漿為 5% 鈉皂土，具搖變性且膨脹 12 倍</span><span data-content-lang="en" lang="en">Milk of Magnesia has 7–8.5% $\mathrm{Mg(OH)}_2$; Bentonite magma is 5% with 12x swelling</span></span>
+    </div>
+    <p><span data-content-lang="zh" lang="zh-TW"><strong>乳漿劑（Magma）</strong>為不溶性藥品以水為媒劑所製成之一種半固體懸液。其性質與膠漿劑（mucilage）相同，但其懸浮之膠體質粒較大（例如鎂乳漿）。</span><span data-content-lang="en" lang="en"><strong>Magma</strong> is a semisolid aqueous suspension of insoluble drugs. Its nature resembles mucilage, but with larger suspended colloidal particles (e.g., Milk of Magnesia).</span></p>
+    <ul class="content">
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>矯味劑</strong>：通常可加入薄荷油、甘油、蔗糖或其他適當芳香劑。</span><span data-content-lang="en" lang="en"><strong>Flavoring agents</strong>: Peppermint oil, glycerin, sucrose, or other aromatics.</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>防腐劑</strong>：可加入苯甲酸、苯甲酸鈉等，但<strong>總量不得超過 0.5%</strong>。</span><span data-content-lang="en" lang="en"><strong>Preservatives</strong>: Benzoic acid, sodium benzoate, etc., but <strong>total amount must not exceed 0.5%</strong>.</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>標籤規範</strong>：乳漿劑經久置後可能稍有析離現象，故標籤上<strong>應載明「使用前須充分振搖」</strong>。</span><span data-content-lang="en" lang="en"><strong>Labeling</strong>: Magmas may exhibit slight separation on standing; labels <strong>must state "Shake well before use"</strong>.</span></li>
+    </ul>
+    <h3><span data-content-lang="zh" lang="zh-TW">1. 鎂乳漿（Milk of magnesia, magnesia magma）</span><span data-content-lang="en" lang="en">1. Milk of magnesia (magnesia magma)</span></h3>
+    <p><span data-content-lang="zh" lang="zh-TW">含氫氧化鎂 $\mathrm{Mg(OH)}_2$ 規格為 $7 \sim 8.5\%$；添加檸檬酸（citric acid）$0.1\%$（防止與玻璃容器反應釋出鹼性造成質地硬化）；揮發油（volatile oil）不得超過 $0.05\%$ 作矯味用。</span><span data-content-lang="en" lang="en">Contains $7 \sim 8.5\%$ $\mathrm{Mg(OH)}_2$; citric acid $0.1\%$ (prevents glass alkalinity leaching); volatile oil $\le 0.05\%$ as flavoring.</span></p>
+    <div class="formula-card" data-display-group="formula">
+      <div class="formula-label"><span data-content-lang="zh" lang="zh-TW">鎂乳漿沈澱反應（講義 p.105）</span><span data-content-lang="en" lang="en">Milk of Magnesia precipitation reaction (lecture p.105)</span></div>
+      <div class="eq">$$2\,\mathrm{NaOH} + \mathrm{MgSO}_4 \longrightarrow \mathrm{Mg(OH)}_2\downarrow + \mathrm{Na}_2\mathrm{SO}_4$$</div>
+      <div class="formula-note"><span data-content-lang="zh" lang="zh-TW">化學法：$100\text{ g}\ \mathrm{NaOH} + 300\text{ g}\ \mathrm{MgSO}_4 \longrightarrow 1000\text{ mL}$ 產物，沈澱經水洗除副產物 $\mathrm{Na}_2\mathrm{SO}_4$ 後懸浮。</span><span data-content-lang="en" lang="en">Chemical method: $100\text{ g}\ \mathrm{NaOH} + 300\text{ g}\ \mathrm{MgSO}_4 \longrightarrow 1000\text{ mL}$ product; precipitate is washed to remove $\mathrm{Na}_2\mathrm{SO}_4$.</span></div>
+    </div>
+    <h3><span data-content-lang="zh" lang="zh-TW">2. 鋁鎂矽康懸液／乳漿（Alumina and magnesia simethicone magma）</span><span data-content-lang="en" lang="en">2. Alumina and magnesia simethicone magma</span></h3>
+    <ul class="content">
+      <li><span data-content-lang="zh" lang="zh-TW">$\mathrm{Mg(OH)}_2$ 含量：$1.7 \sim 2.2\%$。</span><span data-content-lang="en" lang="en">$\mathrm{Mg(OH)}_2$ content: $1.7 \sim 2.2\%$.</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW">$\mathrm{Al}_2\mathrm{O}_3$ 含量（$\mathrm{Al(OH)}_3 + \mathrm{Al}_2\mathrm{O}_3\cdot\mathrm{H}_2\mathrm{O}$）：$3.6 \sim 4\%$。</span><span data-content-lang="en" lang="en">$\mathrm{Al}_2\mathrm{O}_3$ content ($\mathrm{Al(OH)}_3 + \mathrm{Al}_2\mathrm{O}_3\cdot\mathrm{H}_2\mathrm{O}$): $3.6 \sim 4\%$.</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW">總活性成分（$\mathrm{Mg(OH)}_2 + \mathrm{Al}_2\mathrm{O}_3$）：$5.3 \sim 6.2\%$。</span><span data-content-lang="en" lang="en">Total actives ($\mathrm{Mg(OH)}_2 + \mathrm{Al}_2\mathrm{O}_3$): $5.3 \sim 6.2\%$.</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW">含矽聚合物（silicone polymers，即 simethicone 消泡劑）；矯味劑與防腐劑總量為 $0.6\%$。</span><span data-content-lang="en" lang="en">Contains silicone polymers (simethicone antifoaming agent); flavoring and antimicrobial agents total $0.6\%$.</span></li>
+    </ul>
+    <h3><span data-content-lang="zh" lang="zh-TW">3. 皂土（Bentonite）與 4. 皂土乳漿（Bentonite magma）</span><span data-content-lang="en" lang="en">3. Bentonite and 4. Bentonite magma</span></h3>
+    <p><span data-content-lang="zh" lang="zh-TW"><strong>皂土（Bentonite）</strong>化學組成為天然含水矽酸鋁（$\mathrm{Al}_2\mathrm{O}_3\cdot 4\mathrm{SiO}_2\cdot\mathrm{H}_2\mathrm{O}$），源自天然膠體火山灰（volcano ash derivatives）。</span><span data-content-lang="en" lang="en"><strong>Bentonite</strong> is a native colloidal hydrated aluminum silicate ($\mathrm{Al}_2\mathrm{O}_3\cdot 4\mathrm{SiO}_2\cdot\mathrm{H}_2\mathrm{O}$), derived from volcanic ash.</span></p>
+    <p><span data-content-lang="zh" lang="zh-TW"><strong>皂土乳漿處方（Rx）</strong>：皂土 $50\text{ g}$，純水加至 $1000\text{ g}$（$5\%\ \text{w/w}$ 水分散液）。其重要特性如下：</span><span data-content-lang="en" lang="en"><strong>Bentonite magma formula (Rx)</strong>: Bentonite $50\text{ g}$, purified $\mathrm{H}_2\mathrm{O}$ ad $1000\text{ g}$ ($5\%\ \text{w/w}$ aqueous dispersion). Key properties:</span></p>
+    <ul class="content">
+      <li><span data-content-lang="zh" lang="zh-TW">為鈉皂土在水中的 $5\%$ 分散液。</span><span data-content-lang="en" lang="en">A $5\%$ dispersion of sodium bentonite in water.</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>配伍禁忌</strong>：與重金屬離子（heavy metal ions）及水溶性陽離子藥物（water-soluble cationic drugs）產生沈澱或去安定化禁忌。</span><span data-content-lang="en" lang="en"><strong>Incompatibility</strong>: Incompatible with heavy metal ions and water-soluble cationic drugs.</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW">呈鹼性，$\mathrm{pH} \approx 9$。</span><span data-content-lang="en" lang="en">Alkaline, $\mathrm{pH} \approx 9$.</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW">具<strong>搖變性凝膠（thixotropy gel）</strong>特性，吸水後可<strong>膨脹達 12 倍體積（swell 12 times volume）</strong>。</span><span data-content-lang="en" lang="en">Forms a <strong>thixotropic gel</strong> that <strong>swells up to 12 times its original volume</strong>.</span></li>
+    </ul>
+  </section>
+
+  <section id="s7-6">
+    <h2><span data-content-lang="zh" lang="zh-TW">7.6 爐甘石洗劑調製</span><span data-content-lang="en" lang="en">7.6 Calamine lotions and compounding</span></h2>
+    <div class="section-keypoints" data-display-group="keypoints"><strong><i data-lucide="key-round" class="course-icon" aria-hidden="true"></i> <span data-content-lang="zh" lang="zh-TW">本節重點</span><span data-content-lang="en" lang="en">Key points</span></strong>
+      <span>① <span data-content-lang="zh" lang="zh-TW">爐甘石洗劑屬懸浮型洗劑，以皂土乳漿作為懸浮與助懸劑</span><span data-content-lang="en" lang="en">Calamine lotion is a suspension-type lotion using bentonite magma as suspending agent</span></span>
+      <span>② <span data-content-lang="zh" lang="zh-TW">傳統處方以氫氧化鈣溶液等量稀釋皂土乳漿後研磨成糊膏調製</span><span data-content-lang="en" lang="en">Traditional lotion dilutes bentonite magma with equal calcium hydroxide before pasting</span></span>
+      <span>③ <span data-content-lang="zh" lang="zh-TW">含酚配方改用皂土粉末與檸檬酸鈉水溶液以保護酚之安定性</span><span data-content-lang="en" lang="en">Phenolated formula uses bentonite powder and sodium citrate solution to protect phenol</span></span>
+    </div>
+    <p><span data-content-lang="zh" lang="zh-TW"><strong>爐甘石洗劑（Calamine lotion）</strong>為外用懸浮型洗劑（suspension type lotion），廣泛用於舒緩皮膚搔癢與紅腫。</span><span data-content-lang="en" lang="en"><strong>Calamine lotion</strong> is a topical suspension-type lotion widely used to relieve itching and skin irritation.</span></p>
+    <h3><span data-content-lang="zh" lang="zh-TW">1. 爐甘石洗劑（Calamine lotion 處方與步驟）</span><span data-content-lang="en" lang="en">1. Calamine lotion (formula and method)</span></h3>
+    <ul class="content">
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>處方（Rx for 1000 mL）</strong>：爐甘石（Calamine, $\mathrm{Fe}_2\mathrm{O}_4\mathrm{Zn}$）$80\text{ g}$、氧化鋅（Zinc oxide, $\mathrm{ZnO}$）$80\text{ g}$、甘油（Glycerin）$20\text{ mL}$、皂土乳漿（Bentonite magma）$250\text{ mL}$、氫氧化鈣溶液（$\mathrm{Ca(OH)}_2\text{ solution}$）適量加至 $1000\text{ mL}$。</span><span data-content-lang="en" lang="en"><strong>Rx for 1000 mL</strong>: Calamine ($\mathrm{Fe}_2\mathrm{O}_4\mathrm{Zn}$) $80\text{ g}$, Zinc oxide ($\mathrm{ZnO}$) $80\text{ g}$, Glycerin $20\text{ mL}$, Bentonite magma $250\text{ mL}$, $\mathrm{Ca(OH)}_2$ solution q.s. $1000\text{ mL}$.</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>調製步驟（Method）</strong>：</span><span data-content-lang="en" lang="en"><strong>Compounding method</strong>:</span>
+        <ol>
+          <li><span data-content-lang="zh" lang="zh-TW">取皂土乳漿 $250\text{ mL}$，加入等體積（$250\text{ mL}$）之氫氧化鈣溶液加以稀釋。</span><span data-content-lang="en" lang="en">Dilute bentonite magma with an equal volume of $\mathrm{Ca(OH)}_2$ solution.</span></li>
+          <li><span data-content-lang="zh" lang="zh-TW">將爐甘石與氧化鋅混合，加入甘油與 $100\text{ mL}$ 稀釋後的皂土乳漿，研磨成均勻糊膏狀（trituration to paste）。</span><span data-content-lang="en" lang="en">Mix calamine and zinc oxide with glycerin and $100\text{ mL}$ of dilute bentonite magma; triturate to a smooth paste.</span></li>
+          <li><span data-content-lang="zh" lang="zh-TW">加入剩餘之稀釋皂土乳漿並充分研磨均勻。</span><span data-content-lang="en" lang="en">Add the remaining dilute bentonite magma and triturate thoroughly.</span></li>
+          <li><span data-content-lang="zh" lang="zh-TW">加入氫氧化鈣溶液至足量 $1000\text{ mL}$。</span><span data-content-lang="en" lang="en">Add $\mathrm{Ca(OH)}_2$ solution to $1000\text{ mL}$.</span></li>
+        </ol>
+      </li>
+    </ul>
+    <h3><span data-content-lang="zh" lang="zh-TW">2. 含酚爐甘石洗劑（Phenolated calamine lotion 處方與步驟）</span><span data-content-lang="en" lang="en">2. Phenolated calamine lotion (formula and method)</span></h3>
+    <ul class="content">
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>處方（Rx for 1000 mL）</strong>：爐甘石 $150\text{ g}$、氧化鋅 $50\text{ g}$、<strong>皂土粉末（Bentonite）$30\text{ g}$</strong>、<strong>檸檬酸鈉（Sodium citrate）$5\text{ g}$</strong>、液化酚（Phenol）$5\text{ mL}$（止癢防腐）、甘油 $50\text{ mL}$、純水適量加至 $1000\text{ mL}$。</span><span data-content-lang="en" lang="en"><strong>Rx for 1000 mL</strong>: Calamine $150\text{ g}$, Zinc oxide $50\text{ g}$, Bentonite powder $30\text{ g}$, Sodium citrate $5\text{ g}$, Liquefied phenol $5\text{ mL}$, Glycerin $50\text{ mL}$, Purified $\mathrm{H}_2\mathrm{O}$ q.s. $1000\text{ mL}$.</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>調製步驟（Method）</strong>：</span><span data-content-lang="en" lang="en"><strong>Compounding method</strong>:</span>
+        <ol>
+          <li><span data-content-lang="zh" lang="zh-TW">將 $5\text{ g}$ 檸檬酸鈉溶解於 $700\text{ mL}$ 純水中。</span><span data-content-lang="en" lang="en">Dissolve $5\text{ g}$ sodium citrate in $700\text{ mL}$ purified water.</span></li>
+          <li><span data-content-lang="zh" lang="zh-TW">取部分溶液與爐甘石共同研磨。</span><span data-content-lang="en" lang="en">Triturate with calamine.</span></li>
+          <li><span data-content-lang="zh" lang="zh-TW">加入氧化鋅與乾燥皂土粉末。</span><span data-content-lang="en" lang="en">Add zinc oxide and bentonite powder.</span></li>
+          <li><span data-content-lang="zh" lang="zh-TW">加入液化酚與甘油。</span><span data-content-lang="en" lang="en">Add phenol and glycerin.</span></li>
+          <li><span data-content-lang="zh" lang="zh-TW">加純水至足量 $1000\text{ mL}$。</span><span data-content-lang="en" lang="en">Add purified water to $1000\text{ mL}$.</span></li>
+        </ol>
+      </li>
+    </ul>
+    <div class="callout" data-display-group="supplemental"><strong><span data-content-lang="zh" lang="zh-TW">教學補充</span><span data-content-lang="en" lang="en">Teaching note</span></strong><br>
+      <span data-content-lang="zh" lang="zh-TW">含酚配方之所以捨棄強鹼性的氫氧化鈣溶液與預製皂土乳漿，改用中性檸檬酸鈉水溶液直接懸浮皂土粉末，是為了避免酚在強鹼環境下生成酚鈣鹽沈澱並發生氧化變色，確保其藥效與外觀安定性。</span>
+      <span data-content-lang="en" lang="en">The phenolated formulation replaces strongly alkaline calcium hydroxide with sodium citrate solution and dry bentonite powder to prevent phenol from reacting into phenolate salts and discoloring.</span>
+    </div>
+  </section>
+
+  <section id="s7-7">
+    <h2><span data-content-lang="zh" lang="zh-TW">7.7 凝膠分類與氫氧化鋁</span><span data-content-lang="en" lang="en">7.7 Gels and aluminum hydroxide</span></h2>
+    <div class="section-keypoints" data-display-group="keypoints"><strong><i data-lucide="key-round" class="course-icon" aria-hidden="true"></i> <span data-content-lang="zh" lang="zh-TW">本節重點</span><span data-content-lang="en" lang="en">Key points</span></strong>
+      <span>① <span data-content-lang="zh" lang="zh-TW">凝膠分共價交聯之化學凝膠與物理網絡之物理凝膠，常具搖變性</span><span data-content-lang="en" lang="en">Gels comprise covalent chemical gels and physical network gels, often thixotropic</span></span>
+      <span>② <span data-content-lang="zh" lang="zh-TW">單相凝膠無相界限；二相凝膠由無機微粒網狀構成（質粒大者為乳漿）</span><span data-content-lang="en" lang="en">Single-phase gels have no phase boundary; two-phase gels are inorganic networks</span></span>
+      <span>③ <span data-content-lang="zh" lang="zh-TW">氫氧化鋁膠漿具便秘副作用，含 5.5–6.7% $\mathrm{Al}_2\mathrm{O}_3$；乾燥膠體含 $\mathrm{Al(OH)}_3 \ge 76.5\%$</span><span data-content-lang="en" lang="en">Aluminum hydroxide gel is constipating (5.5–6.7% $\mathrm{Al}_2\mathrm{O}_3$); dried gel has $\ge 76.5\%$ $\mathrm{Al(OH)}_3$</span></span>
+    </div>
+    <p><span data-content-lang="zh" lang="zh-TW"><strong>凝膠（Gel）</strong>之交聯機制與相結構特性（講義 p.109）：</span><span data-content-lang="en" lang="en">Cross-linking mechanisms and phase characteristics of <strong>Gels</strong> (lecture p.109):</span></p>
+    <ul class="content">
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>化學性凝膠（chemical gels）</strong>：通常由<strong>共價鍵交聯（covalent cross-linking）</strong>所構成。</span><span data-content-lang="en" lang="en"><strong>Chemical gels</strong>: Formed by <strong>covalent cross-linking</strong>.</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>物理性凝膠（physical gels）</strong>：由小分子或分子鏈經物理性交聯，在溶液或膠體分散相中經<strong>膠凝劑（gelling agent）</strong>硬化為三維網絡結構。</span><span data-content-lang="en" lang="en"><strong>Physical gels</strong>: Formed by physical cross-linking of molecules/chains into a network hardened by a <strong>gelling agent</strong>.</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>流變特性</strong>：多數凝膠具<strong>搖變性（thixotropy）</strong>。</span><span data-content-lang="en" lang="en"><strong>Rheology</strong>: Gels frequently exhibit <strong>thixotropy</strong>.</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>單相凝膠（single-phase gels）</strong>：分散之大分子與液體連續相之間無明顯界限（如高分子有機水膠）。</span><span data-content-lang="en" lang="en"><strong>Single-phase gels</strong>: No distinct boundary between dispersed macromolecules and liquid continuous phase.</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>二相凝膠（two-phase gels）</strong>：由不連續之小無機懸浮顆粒形成網狀結構（如氫氧化鋁膠漿、皂土乳漿）。當不連續顆粒較大時稱為<strong>乳漿（magma）</strong>。</span><span data-content-lang="en" lang="en"><strong>Two-phase gels</strong>: Network formed by discontinuous small inorganic suspended particles (e.g., aluminum hydroxide gel, bentonite magma). When particles are larger, they are termed <strong>magma</strong>.</span></li>
+    </ul>
+    <p><span data-content-lang="zh" lang="zh-TW">凝膠中通常可加入薄荷油、甘油、蔗糖等芳香矯味劑，並可加入苯甲酸、苯甲酸鈉等防腐劑（總量不得超過 $0.5\%$），標籤應載明<strong>使用前須充分振搖</strong>。</span><span data-content-lang="en" lang="en">Gels may contain peppermint oil, glycerin, or sucrose for flavoring, and benzoic acid/sodium benzoate for preservation ($\le 0.5\%$), labeled <strong>Shake well before use</strong>.</span></p>
+    <h3><span data-content-lang="zh" lang="zh-TW">官方代表性氫氧化鋁製劑</span><span data-content-lang="en" lang="en">Official aluminum hydroxide preparations</span></h3>
+    <ul class="content">
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>1. 氫氧化鋁膠漿（Aluminum hydroxide gel）</strong>：
+        <br>臨床上作為制酸劑，具有<strong>致便秘作用（constipating effect）</strong>（常與具致瀉作用之鎂鹽制酸劑合用以抵消副作用）。
+        <br>含氧化鋁 $\mathrm{Al}_2\mathrm{O}_3$（代表 $\mathrm{Al(OH)}_3 + \mathrm{Al}_2\mathrm{O}_3\cdot\mathrm{H}_2\mathrm{O}$）規格為 $5.5 \sim 6.7\%$。矯味劑與防腐劑總量為 $0.5\%$。
+      </span><span data-content-lang="en" lang="en"><strong>1. Aluminum hydroxide gel</strong>:
+        <br>Antacid known for its <strong>constipating effect</strong> (frequently combined with laxative magnesium antacids).
+        <br>Assay: $5.5 \sim 6.7\%$ $\mathrm{Al}_2\mathrm{O}_3$ ($\mathrm{Al(OH)}_3 + \mathrm{Al}_2\mathrm{O}_3\cdot\mathrm{H}_2\mathrm{O}$). Flavoring and antimicrobial additives total $0.5\%$.
+      </span></li>
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>2. 乾燥膠體氫氧化鋁（Dried aluminum hydroxide gel）</strong>：
+        <br>性狀為乾燥無定形白色粉末，含氫氧化鋁 $\mathrm{Al(OH)}_3$ <strong>不得少於 76.5%（not less than 76.5%）</strong>。
+      </span><span data-content-lang="en" lang="en"><strong>2. Dried aluminum hydroxide gel</strong>:
+        <br>Dry amorphous white powder containing <strong>not less than 76.5%</strong> $\mathrm{Al(OH)}_3$.
+      </span></li>
+    </ul>
+  </section>
+
+  <section id="summary" data-display-group="keypoints">
+    <h2><span data-content-lang="zh" lang="zh-TW">本章摘要</span><span data-content-lang="en" lang="en">Summary</span></h2>
+    <div class="chapter-summary">
+      <ul class="content">
+        <li><span data-content-lang="zh" lang="zh-TW">疏液膠體依賴表面同性電荷排斥（Zeta 電位）與非離子界面活性劑／保護膠體形成之水合立體阻障維持分散。</span><span data-content-lang="en" lang="en">Lyophobic colloids rely on surface charge repulsion (Zeta potential) and steric hydration barriers from surfactants or protective colloids.</span></li>
+        <li><span data-content-lang="zh" lang="zh-TW">DLVO 理論與 Schultze-Hardy 規則：電解質引發不可逆凝聚，最小凝析濃度與反離子價數 6 次方成反比（$1/z^6$）。</span><span data-content-lang="en" lang="en">DLVO and Schultze-Hardy: Electrolyte-induced irreversible coagulation concentration is inversely proportional to the 6th power of counter-ion valence ($1/z^6$).</span></li>
+        <li><span data-content-lang="zh" lang="zh-TW">金數（Gold number）越小，代表保護膠體之保護效能越高（明膠最強）。</span><span data-content-lang="en" lang="en">A lower Gold number indicates higher protective capacity (gelatin is strongest).</span></li>
+        <li><span data-content-lang="zh" lang="zh-TW">親液膠體系統熱力學固有穩定；高濃度鹽類引起鹽析；正負相反電荷親水膠體混合（如明膠 A + 阿拉伯膠於 $\text{pH}&lt;4.7$）引發複合凝聚。</span><span data-content-lang="en" lang="en">Lyophilic colloids are intrinsically stable; high salts cause salting out; mixing opposite charges causes complex coacervation.</span></li>
+        <li><span data-content-lang="zh" lang="zh-TW">乳漿劑與二相凝膠為無機顆粒網狀懸浮體系，防腐劑限 $\le 0.5\%$，久置易析離須標示「使用前充分振搖」；氫氧化鋁膠漿具致便秘作用。</span><span data-content-lang="en" lang="en">Magmas and two-phase gels are inorganic network suspensions; preservatives $\le 0.5\%$, labeled 'Shake Well Before Use'; aluminum hydroxide is constipating.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="common-mistakes" data-display-group="keypoints">
+    <h2><span data-content-lang="zh" lang="zh-TW">常見錯誤</span><span data-content-lang="en" lang="en">Common mistakes</span></h2>
+    <div class="callout-warn"><strong><i data-lucide="zap" class="course-icon" aria-hidden="true"></i> <span data-content-lang="zh" lang="zh-TW">觀念辨析與高頻考點</span><span data-content-lang="en" lang="en">Concept distinctions and high-frequency exam points</span></strong><br>
+      <span data-content-lang="zh" lang="zh-TW">① <strong>金數（Gold number）大小與保護力</strong>：金數是「防止凝聚所需之最小毫克數」，數值<strong>越小保護力越強</strong>，不可誤記為數值越大越強。
+      <br>② <strong>凝聚（Coagulation）vs 鹽析（Salting out）</strong>：疏液膠體加少量高價離子即發生不可逆凝聚；親液膠體需加入高濃度鹽類脫水才發生鹽析。
+      <br>③ <strong>含酚爐甘石洗劑調製</strong>：不可使用一般爐甘石洗劑之氫氧化鈣溶液與皂土乳漿，須改用乾燥皂土粉末與檸檬酸鈉水溶液，防止酚與強鹼反應生成酚鹽與氧化變色。</span>
+      <span data-content-lang="en" lang="en">① <strong>Gold number vs protection</strong>: Gold number is the minimum mg required; <strong>lower values mean stronger protection</strong>.
+      <br>② <strong>Coagulation vs salting out</strong>: Lyophobic sols undergo irreversible coagulation at low counter-ion concentrations; lyophilic systems require high salt concentrations to dehydrate.
+      <br>③ <strong>Phenolated calamine lotion</strong>: Uses dry bentonite powder and sodium citrate solution instead of calcium hydroxide and bentonite magma to prevent phenol degradation.</span>
+    </div>
+  </section>
+
+  <section id="self-check" data-display-group="practice">
+    <h2><span data-content-lang="zh" lang="zh-TW">自我檢測</span><span data-content-lang="en" lang="en">Self-check</span></h2>
+    <details class="self-check-item">
+      <summary><span data-content-lang="zh" lang="zh-TW">為什麼 Zeta 電位絕對值越大，疏液膠體分散系統通常越安定？</span><span data-content-lang="en" lang="en">Why does a higher absolute Zeta potential generally indicate greater stability in lyophobic colloids?</span></summary>
+      <div class="self-check-answer"><span data-content-lang="zh" lang="zh-TW">Zeta 電位為微粒滑動面處的有效電位差。較大的絕對值代表微粒表面帶有較高同性淨電荷，微粒相互靠近時能產生足夠強大的靜電排斥力，克服微粒間的凡得瓦吸引力（$1/R^6$），從而阻止微粒碰撞凝聚。</span><span data-content-lang="en" lang="en">Zeta potential reflects the net effective charge at the shear plane. A higher magnitude provides sufficient electrostatic repulsion to overcome van der Waals attraction ($1/R^6$), preventing Brownian collision and coagulation.</span></div>
+    </details>
+    <details class="self-check-item">
+      <summary><span data-content-lang="zh" lang="zh-TW">若對帶負電荷之硫化砷溶膠分別加入 $\mathrm{NaCl}$、$\mathrm{MgCl}_2$ 與 $\mathrm{AlCl}_3$，其最小凝析濃度比值約為何？</span><span data-content-lang="en" lang="en">If $\mathrm{NaCl}$, $\mathrm{MgCl}_2$, and $\mathrm{AlCl}_3$ are added to a negative sol, what is the ratio of their critical coagulation concentrations?</span></summary>
+      <div class="self-check-answer"><span data-content-lang="zh" lang="zh-TW">帶負電荷溶膠之凝聚取決於正價反離子（$\mathrm{Na}^+, \mathrm{Mg}^{2+}, \mathrm{Al}^{3+}$），其價數分別為 $z = 1, 2, 3$。依據 Schultze-Hardy 規則與 DLVO 理論，最小凝析濃度與 $1/z^6$ 成正比，比值為 $1/1^6 : 1/2^6 : 1/3^6 = 1 : \frac{1}{64} : \frac{1}{729} \approx 1 : 0.0156 : 0.00137$。</span><span data-content-lang="en" lang="en">For a negative sol, coagulation depends on counter-ion valences $z = 1, 2, 3$. By the Schultze-Hardy rule and DLVO theory, coagulation concentration scales as $1/z^6$, giving $1/1^6 : 1/2^6 : 1/3^6 = 1 : 1/64 : 1/729 \approx 1 : 0.0156 : 0.00137$.</span></div>
+    </details>
+    <details class="self-check-item">
+      <summary><span data-content-lang="zh" lang="zh-TW">比較明膠（金數 0.002–0.01）與西黃耆膠（金數 2）之保護效能，何者較高？為什麼？</span><span data-content-lang="en" lang="en">Comparing gelatin (gold number 0.002–0.01) and tragacanth (gold number 2), which has higher protective efficiency and why?</span></summary>
+      <div class="self-check-answer"><span data-content-lang="zh" lang="zh-TW">明膠的保護效能遠高於西黃耆膠。金數定義為防止 $10\text{ mL}$ 紅色金溶膠加 $1\text{ mL}$ $10\%\ \mathrm{NaCl}$ 轉變為藍色溶膠所需保護膠體的最小毫克數（mg）。明膠只需極微量（$0.002 \sim 0.01\text{ mg}$）即可防止凝聚，因此金數越小保護力越強。</span><span data-content-lang="en" lang="en">Gelatin has far higher protective efficiency. The Gold number is the minimum mg required to prevent red gold sol flocculation. Gelatin requires very little ($0.002 \sim 0.01\text{ mg}$); hence lower Gold numbers denote higher protective power.</span></div>
+    </details>
+    <details class="self-check-item">
+      <summary><span data-content-lang="zh" lang="zh-TW">為什麼調製含酚爐甘石洗劑時直接使用皂土粉末與檸檬酸鈉水溶液，而非使用一般爐甘石洗劑之皂土乳漿加氫氧化鈣溶液？</span><span data-content-lang="en" lang="en">Why does phenolated calamine lotion use bentonite powder and sodium citrate solution rather than bentonite magma and calcium hydroxide?</span></summary>
+      <div class="self-check-answer"><span data-content-lang="zh" lang="zh-TW">一般爐甘石洗劑以飽和氫氧化鈣溶液為介質（呈強鹼性）。酚（phenol）具弱酸性，在強鹼環境下會與鈣離子形成酚鈣鹽並容易氧化變色降解。含酚配方改用檸檬酸鈉水溶液作為微酸／中性緩衝介質，並直接分散乾燥皂土粉末，以保護酚的化學安定性與止癢藥效。</span><span data-content-lang="en" lang="en">Traditional calamine lotion uses strongly alkaline calcium hydroxide solution. Phenol is weakly acidic and reacts in alkaline media to form phenolate salts and oxidize/discolor. Sodium citrate solution provides a suitable pH environment to preserve phenol stability.</span></div>
+    </details>
+  </section>
+
+  <section id="extras" data-display-group="resource">
+    <h2><span data-content-lang="zh" lang="zh-TW">延伸閱讀</span><span data-content-lang="en" lang="en">Further reading</span></h2>
+    <div class="further-reading">
+      <p><span data-content-lang="zh" lang="zh-TW">來源：2024 Liaw《Pharmaceutics I》講義，PDF 第 95–109 頁。涵蓋疏液膠體電雙層、Zeta 電位電泳測定、DLVO 理論、保護膠體、金數、親液膠體凝膠化、鹽析、單一與複合凝聚、乳漿劑（鎂乳漿、皂土乳漿）、爐甘石洗劑及凝膠（氫氧化鋁膠漿）。</span><span data-content-lang="en" lang="en">Source: 2024 Liaw Pharmaceutics I lecture slides, PDF pp. 95–109. Covers lyophobic electric double layer, electrophoretic Zeta potential, DLVO theory, protective colloids, Gold number, lyophilic gelation, salting out, coacervation, magmas, calamine lotions, and gels.</span></p>
+    </div>
+  </section>
+</main>
+</body>
+</html>

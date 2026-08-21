@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="zh-TW" data-theme="light" data-font="medium" data-width="wide" data-bilingual="true">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="藥劑學 I 微粉學：粒徑分布、顯微鏡 Feret/Martin、AFM、過篩分析、沉降法 Stokes 定律、Coulter 計數、比表面積 BET/空氣滲透法與孔隙密度。">
+  <title>第 5 章 微粉學｜藥劑學 I</title>
+  <script>window.MathJax={loader:{load:["[tex]/boldsymbol"]},tex:{packages:{"[+]":["boldsymbol"]},inlineMath:[["$","$"]],displayMath:[["$$","$$"]],tags:"ams"},startup:{typeset:false}};</script>
+  <script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+  <link rel="stylesheet" href="../../../../shared/core.css">
+  <link rel="stylesheet" href="../../../../shared/navigation.css" data-shared-navigation>
+  <script src="../../../../shared/core.js" defer></script>
+</head>
+<body>
+<a class="portal-home-link" href="../../index.html">← 返回學習中心</a>
+<nav class="sidebar" aria-label="本章目錄">
+  <div class="sidebar-header">
+    <div class="sidebar-subtitle"><span data-content-lang="zh" lang="zh-TW">藥劑學 I</span><span data-content-lang="en" lang="en">Pharmaceutics I</span></div>
+    <h2 class="sidebar-title"><span data-content-lang="zh" lang="zh-TW">微粉學</span><span data-content-lang="en" lang="en">Micromeritics</span></h2>
+  </div>
+  <ul class="toc">
+    <li class="ns"><span data-content-lang="zh" lang="zh-TW">本章預覽</span><span data-content-lang="en" lang="en">Overview</span></li>
+    <li class="nsub"><a href="#preview"><span data-content-lang="zh" lang="zh-TW">核心問題與學習目標</span><span data-content-lang="en" lang="en">Question and objectives</span></a></li>
+    <li class="ns"><span data-content-lang="zh" lang="zh-TW">核心內容</span><span data-content-lang="en" lang="en">Core content</span></li>
+    <li class="nsub"><a href="#s5-1"><span data-content-lang="zh" lang="zh-TW">5.1 粒徑與分布</span><span data-content-lang="en" lang="en">5.1 Size and distribution</span></a></li>
+    <li class="nsub"><a href="#s5-2"><span data-content-lang="zh" lang="zh-TW">5.2 光學顯微鏡與 Feret/Martin</span><span data-content-lang="en" lang="en">5.2 Microscopy and Feret/Martin</span></a></li>
+    <li class="nsub"><a href="#s5-3"><span data-content-lang="zh" lang="zh-TW">5.3 AFM 與過篩分析</span><span data-content-lang="en" lang="en">5.3 AFM and sieving</span></a></li>
+    <li class="nsub"><a href="#s5-4"><span data-content-lang="zh" lang="zh-TW">5.4 沉降法與 Coulter 計數</span><span data-content-lang="en" lang="en">5.4 Sedimentation and Coulter</span></a></li>
+    <li class="nsub"><a href="#s5-5"><span data-content-lang="zh" lang="zh-TW">5.5 比表面積、孔隙與密度</span><span data-content-lang="en" lang="en">5.5 Surface area and pores</span></a></li>
+    <li class="ns"><span data-content-lang="zh" lang="zh-TW">章末整理</span><span data-content-lang="en" lang="en">Wrap-up</span></li>
+    <li><a href="#summary"><span data-content-lang="zh" lang="zh-TW">本章摘要</span><span data-content-lang="en" lang="en">Summary</span></a></li>
+    <li><a href="#common-mistakes"><span data-content-lang="zh" lang="zh-TW">常見錯誤</span><span data-content-lang="en" lang="en">Common mistakes</span></a></li>
+    <li><a href="#self-check"><span data-content-lang="zh" lang="zh-TW">自我檢測</span><span data-content-lang="en" lang="en">Self-check</span></a></li>
+    <li><a href="#extras"><span data-content-lang="zh" lang="zh-TW">延伸閱讀</span><span data-content-lang="en" lang="en">Further reading</span></a></li>
+  </ul>
+  <div class="sidebar-tools"><button type="button" data-action="toggle-theme" aria-label="切換深色或淺色模式">切換顯示主題</button></div>
+</nav>
+
+<main class="chapter-page" data-chapter-title="微粉學" data-prev-href="ch04_adsorption_zh.html" data-prev-label="吸附" data-next-href="ch06_surfactant_zh.html" data-next-label="界面活性劑">
+  <header class="chapter-header">
+    <div class="tag">Ch 5 · lecture Ch 4</div>
+    <h1><span data-content-lang="zh" lang="zh-TW">微粉學</span><span data-content-lang="en" lang="en">Micromeritics</span></h1>
+    <p class="chapter-subtitle" lang="en">Pharmaceutics I · Liaw 2024 · PDF pp. 49–60</p>
+    <div class="chapter-meta" data-display-group="source"><span>Pharmaceutics I</span><span>廖嘉鴻 (Liaw)</span><span>pp. 49–60</span></div>
+  </header>
+
+  <section id="preview">
+    <h2><span data-content-lang="zh" lang="zh-TW">本章預覽</span><span data-content-lang="en" lang="en">Chapter preview</span></h2>
+    <div class="chapter-preview" data-display-group="orientation">
+      <h3><span data-content-lang="zh" lang="zh-TW">核心問題</span><span data-content-lang="en" lang="en">Core question</span></h3>
+      <div class="core-question">
+        <span data-content-lang="zh" lang="zh-TW">微小顆粒的粒徑與分布如何量化？顯微鏡、過篩、沉降與庫爾特計數各適用於何種尺度？粉末比表面積與孔隙度又該如何測量？</span>
+        <span data-content-lang="en" lang="en">How are particle size and size distribution quantified, which sizing methods apply across different scales, and how are specific surface area and porosity determined?</span>
+      </div>
+      <h3><span data-content-lang="zh" lang="zh-TW">學習目標</span><span data-content-lang="en" lang="en">Objectives</span></h3>
+      <ol class="learning-objectives">
+        <li><span data-content-lang="zh" lang="zh-TW">掌握常態分布的百分位區間，以及算術平均徑 $d_m$ 與體積表面平均徑 $d_{vs}$ 的定義。</span><span data-content-lang="en" lang="en">Master normal distribution percentiles and definitions of arithmetic mean $d_m$ and volume-surface diameter $d_{vs}$.</span></li>
+        <li><span data-content-lang="zh" lang="zh-TW">比較光學顯微鏡（Feret/Martin 徑）、AFM、過篩分析、沉降法（Stokes 定律）與 Coulter 計數器的原理與適用範圍。</span><span data-content-lang="en" lang="en">Compare principles and measurement ranges of optical microscopy (Feret/Martin diameters), AFM, sieving, sedimentation (Stokes' law), and Coulter counting.</span></li>
+        <li><span data-content-lang="zh" lang="zh-TW">理解比表面積 $S_w$（BET 吸附法與 Fisher 空氣滲透法），並區分真密度、顆粒密度、堆密度與孔隙度。</span><span data-content-lang="en" lang="en">Understand specific surface area $S_w$ (BET adsorption vs Fisher air permeability) and distinguish true, granule, and bulk densities along with porosity.</span></li>
+      </ol>
+      <div class="callout-warn prerequisite"><strong><span data-content-lang="zh" lang="zh-TW">先備知識</span><span data-content-lang="en" lang="en">Prerequisites</span></strong><br>
+        <span data-content-lang="zh" lang="zh-TW">需要具備分散相系統概念與基礎統計常識：平均值、標準差、常態分布曲線的鐘形特徵與面積佔比。</span>
+        <span data-content-lang="en" lang="en">Familiarity with dispersed systems and basic statistics: mean, standard deviation, and normal bell curve area fractions.</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="s5-1">
+    <h2><span data-content-lang="zh" lang="zh-TW">5.1 粒徑與分布</span><span data-content-lang="en" lang="en">5.1 Particle size and size distribution</span></h2>
+    <div class="section-keypoints" data-display-group="keypoints"><strong><i data-lucide="key-round" class="course-icon" aria-hidden="true"></i> <span data-content-lang="zh" lang="zh-TW">本節重點</span><span data-content-lang="en" lang="en">Key points</span></strong>
+      <span>① <span data-content-lang="zh" lang="zh-TW">微粉學是研究小顆粒的科學與技術</span><span data-content-lang="en" lang="en">Micromeritics is the science and technology of small particles</span></span>
+      <span>② <span data-content-lang="zh" lang="zh-TW">平均值 $\pm$ SD 涵蓋常態分布特定比例之粒子</span><span data-content-lang="en" lang="en">Mean $\pm$ SD intervals encompass fixed particle fractions under normal distribution</span></span>
+      <span>③ <span data-content-lang="zh" lang="zh-TW">$d_m$ 與 $d_{vs}$ 為不同統計權重的平均徑</span><span data-content-lang="en" lang="en">$d_m$ and $d_{vs}$ represent distinct statistically weighted mean diameters</span></span>
+    </div>
+    <p><span data-content-lang="zh" lang="zh-TW"><strong>微粉學（micromeritics）</strong>被定義為研究微小顆粒（small particles）的科學與技術。在藥劑學中，粉末與顆粒的<strong>粒徑（particle size）</strong>與<strong>粒徑分布（size distribution）</strong>直接決定了製劑的流動性、填充均一性、溶出速率與生物利用度。</span><span data-content-lang="en" lang="en"><strong>Micromeritics</strong> is defined as the science and technology of small particles. In pharmaceutics, powder <strong>particle size</strong> and <strong>size distribution</strong> govern flowability, weight uniformity, dissolution rate, and bioavailability.</span></p>
+    <figure class="figure" data-display-group="visual">
+      <img src="../../pages/slides/fig_ch05-p050-1_c.png" alt="講義 p.50：粒徑常態分布與 $\pm$SD 區間。" width="698" height="755" loading="eager" decoding="async">
+      <figcaption><span data-content-lang="zh" lang="zh-TW"><strong>圖 5.1</strong>（講義 p.50）粒徑常態分布與 $\pm$SD 區間。</span><span data-content-lang="en" lang="en"><strong>Fig. 5.1</strong> (lecture p.50) Particle-size normal distribution and $\pm$SD intervals.</span></figcaption>
+    </figure>
+
+    <p><span data-content-lang="zh" lang="zh-TW">在常態分布（normal distribution）假設下，粒子數量在平均值周圍的標準差（$\text{SD}$）區間分佈規律如下：</span><span data-content-lang="en" lang="en">Under a normal distribution, the percentage of particles encompassed by intervals around the mean with standard deviation ($\text{SD}$) is:</span></p>
+    <ul class="content">
+      <li><span data-content-lang="zh" lang="zh-TW">$\text{Mean} \pm 1.00\,\text{SD}$：涵蓋 68.3% 的粒子。</span><span data-content-lang="en" lang="en">$\text{Mean} \pm 1.00\,\text{SD}$: covers 68.3% of particles.</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW">$\text{Mean} \pm 1.65\,\text{SD}$：涵蓋 90.0% 的粒子。</span><span data-content-lang="en" lang="en">$\text{Mean} \pm 1.65\,\text{SD}$: covers 90.0% of particles.</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW">$\text{Mean} \pm 1.96\,\text{SD}$：涵蓋 95.0% 的粒子。</span><span data-content-lang="en" lang="en">$\text{Mean} \pm 1.96\,\text{SD}$: covers 95.0% of particles.</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW">$\text{Mean} \pm 2.00\,\text{SD}$：涵蓋 95.5% 的粒子。</span><span data-content-lang="en" lang="en">$\text{Mean} \pm 2.00\,\text{SD}$: covers 95.5% of particles.</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW">$\text{Mean} \pm 3.00\,\text{SD}$：涵蓋 99.7% 的粒子。</span><span data-content-lang="en" lang="en">$\text{Mean} \pm 3.00\,\text{SD}$: covers 99.7% of particles.</span></li>
+    </ul>
+    <p><span data-content-lang="zh" lang="zh-TW">為了以單一數值代表整群粒子，講義定義了不同統計意義的平均粒徑：</span><span data-content-lang="en" lang="en">To represent a particle population by a single parameter, the lecture defines various mean diameters:</span></p>
+    <div class="formula-card" data-display-group="formula">
+      <div class="formula-label"><span data-content-lang="zh" lang="zh-TW">平均粒徑統計定義（講義 p.50）</span><span data-content-lang="en" lang="en">Statistical definitions of mean particle diameter (lecture p.50)</span></div>
+      <div class="eq">$$d_m = \frac{\sum n d}{\sum n}, \qquad d_{vs} = \frac{\sum n d^3}{\sum n d^2}$$</div>
+      <div class="formula-note"><span data-content-lang="zh" lang="zh-TW">符號說明：$d_m$ 為<strong>算術平均徑（arithmetic mean diameter）</strong>；$d_{vs}$ 為<strong>體積表面平均徑（mean volume-surface diameter）</strong>；$n$ 為該級距內的粒子頻率或數量（frequency or number of particles in each class）；$d$ 為各級距的中點粒徑（mean of the size range）。</span><span data-content-lang="en" lang="en">Symbols: $d_m$ is the <strong>arithmetic mean diameter</strong>; $d_{vs}$ is the <strong>mean volume-surface diameter</strong>; $n$ is the frequency or number of particles in each size class; $d$ is the mean diameter of the size range in each class.</span></div>
+    </div>
+    <details class="example">
+      <summary><span data-content-lang="zh" lang="zh-TW">範例：常態分佈百分比區間解讀</span><span data-content-lang="en" lang="en">Example: Interpreting normal distribution intervals</span></summary>
+      <p><span data-content-lang="zh" lang="zh-TW">若測得某批藥物粉末之算術平均徑為 $20\,\mu\text{m}$，標準差 $\text{SD} = 3\,\mu\text{m}$。則約 68.3% 的粒子落在 $17\text{–}23\,\mu\text{m}$ 區間（$\pm 1\,\text{SD}$）；若要囊括 95% 的粒子，則應取 $20 \pm 1.96 \times 3\,\mu\text{m}$ 即 $14.12\text{–}25.88\,\mu\text{m}$。</span><span data-content-lang="en" lang="en">If a drug powder has an arithmetic mean diameter of $20\,\mu\text{m}$ and $\text{SD} = 3\,\mu\text{m}$, approximately 68.3% of particles fall between $17\text{–}23\,\mu\text{m}$ ($\pm 1\,\text{SD}$). To include 95% of particles, the range is $20 \pm 1.96 \times 3\,\mu\text{m}$, or $14.12\text{–}25.88\,\mu\text{m}$.</span></p>
+    </details>
+  </section>
+
+  <section id="s5-2">
+    <h2><span data-content-lang="zh" lang="zh-TW">5.2 光學顯微鏡與 Feret/Martin 徑</span><span data-content-lang="en" lang="en">5.2 Optical microscopy and Feret/Martin diameters</span></h2>
+    <div class="section-keypoints" data-display-group="keypoints"><strong><i data-lucide="key-round" class="course-icon" aria-hidden="true"></i> <span data-content-lang="zh" lang="zh-TW">本節重點</span><span data-content-lang="en" lang="en">Key points</span></strong>
+      <span>① <span data-content-lang="zh" lang="zh-TW">光學顯微鏡適用範圍約 0.5–100 μm，計數需達 500–1000 顆</span><span data-content-lang="en" lang="en">Optical microscopy covers 0.5–100 μm; counting 500–1000 particles is required</span></span>
+      <span>② <span data-content-lang="zh" lang="zh-TW">缺點為二維觀察（長與寬），無法直接呈現三維厚度</span><span data-content-lang="en" lang="en">Disadvantage is two-dimensional observation (length and width), missing thickness</span></span>
+      <span>③ <span data-content-lang="zh" lang="zh-TW">顯微測量直徑常用 Feret 徑、Martin 徑與投影面積</span><span data-content-lang="en" lang="en">Microscopic sizing uses Feret diameter, Martin diameter, and projected area</span></span>
+      <span>④ <span data-content-lang="zh" lang="zh-TW">不同量測技術橫跨 1 Å 至 10,000 μm 尺度</span><span data-content-lang="en" lang="en">Different sizing techniques span across the 1 Å to 10,000 μm spectrum</span></span>
+    </div>
+    <p><span data-content-lang="zh" lang="zh-TW">講義彙整了各類<strong>粒徑量測方法（methods for determining particle size）</strong>及其對應之尺度光譜（$1\,\text{Å} \sim 10{,}000\,\mu\text{m}$）：</span><span data-content-lang="en" lang="en">The lecture summarizes <strong>methods for determining particle size</strong> and their applicable scale spectrum ($1\,\text{Å} \sim 10{,}000\,\mu\text{m}$):</span></p>
+    <figure class="figure" data-display-group="visual">
+      <img src="../../pages/slides/fig_ch05-p051-1_c.png" alt="講義 p.51：粒徑測定方法的尺度範圍。" width="1307" height="624" loading="lazy" decoding="async">
+      <figcaption><span data-content-lang="zh" lang="zh-TW"><strong>圖 5.2</strong>（講義 p.51）粒徑測定方法的尺度範圍。</span><span data-content-lang="en" lang="en"><strong>Fig. 5.2</strong> (lecture p.51) Size ranges of particle-sizing methods.</span></figcaption>
+    </figure>
+    <figure class="figure" data-display-group="visual">
+      <img src="../../pages/slides/fig_ch05-p052-1_c.png" alt="講義 p.52：Feret 徑、Martin 徑與投影面積徑。" width="708" height="534" loading="lazy" decoding="async">
+      <figcaption><span data-content-lang="zh" lang="zh-TW"><strong>圖 5.3</strong>（講義 p.52）Feret 徑、Martin 徑與投影面積徑。</span><span data-content-lang="en" lang="en"><strong>Fig. 5.3</strong> (lecture p.52) Feret, Martin, and projected-area diameters.</span></figcaption>
+    </figure>
+    <figure class="figure" data-display-group="visual">
+      <img src="../../pages/slides/fig_ch05-p052-2_c.png" alt="講義 p.52：Feret 徑、Martin 徑與投影面積徑。" width="884" height="564" loading="lazy" decoding="async">
+      <figcaption><span data-content-lang="zh" lang="zh-TW"><strong>圖 5.4</strong>（講義 p.52）Feret 徑、Martin 徑與投影面積徑。</span><span data-content-lang="en" lang="en"><strong>Fig. 5.4</strong> (lecture p.52) Feret, Martin, and projected-area diameters.</span></figcaption>
+    </figure>
+
+    <ul class="content">
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>原子力顯微鏡（Atomic Force Microscope, AFM）</strong>：原子級解析度，可量測次奈米至微米尺度。</span><span data-content-lang="en" lang="en"><strong>Atomic Force Microscope (AFM)</strong>: atomic resolution, measuring from sub-nanometer to micrometer scales.</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>電子顯微鏡（Electron microscope, EM）</strong>：約 $0.001\text{–}1\,\mu\text{m}$（$10\,\text{Å}\text{–}1\,\mu\text{m}$）。</span><span data-content-lang="en" lang="en"><strong>Electron microscope</strong>: approx. $0.001\text{–}1\,\mu\text{m}$ ($10\,\text{Å}\text{–}1\,\mu\text{m}$).</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>光學顯微鏡（Optical microscope）</strong>：約 $0.5\text{–}100\,\mu\text{m}$。</span><span data-content-lang="en" lang="en"><strong>Optical microscope</strong>: approx. $0.5\text{–}100\,\mu\text{m}$.</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>超離心與沉降法（Ultracentrifuge / Sedimentation）</strong>：沉降法約 $0.5\text{–}100\,\mu\text{m}$，超離心可用於更微細之膠體粒子。</span><span data-content-lang="en" lang="en"><strong>Ultracentrifuge / Sedimentation</strong>: sedimentation covers $0.5\text{–}100\,\mu\text{m}$; ultracentrifugation reaches finer colloidal sizes.</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>庫爾特計數器（Coulter counter）</strong>：約 $1\text{–}100\,\mu\text{m}$。</span><span data-content-lang="en" lang="en"><strong>Coulter counter</strong>: approx. $1\text{–}100\,\mu\text{m}$.</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>過篩分析（Sieving）</strong>：約 $50\text{–}5000\,\mu\text{m}$。</span><span data-content-lang="en" lang="en"><strong>Sieving</strong>: approx. $50\text{–}5000\,\mu\text{m}$.</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>氣體吸附與空氣滲透法（Adsorption / Air permeability）</strong>：主要用於比表面積測定，並換算當量粒徑。</span><span data-content-lang="en" lang="en"><strong>Adsorption / Air permeability</strong>: primary for specific surface area determination and equivalent diameter conversion.</span></li>
+    </ul>
+    <h3><span data-content-lang="zh" lang="zh-TW">光學顯微鏡法（Optical microscopy）之特點與統計要求</span><span data-content-lang="en" lang="en">Optical microscopy characteristics and statistical requirements</span></h3>
+    <ul class="content">
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>適用粒徑範圍</strong>：$0.5\text{–}100\,\mu\text{m}$。</span><span data-content-lang="en" lang="en"><strong>Applicable range</strong>: $0.5\text{–}100\,\mu\text{m}$.</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>樣品計數要求</strong>：為獲得具統計代表性之分布，至少需計數 <strong>500–1000 顆粒子</strong>。</span><span data-content-lang="en" lang="en"><strong>Sampling requirement</strong>: at least <strong>500–1000 particles</strong> should be measured for statistical validity.</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>主要限制與缺點（Disadvantage）</strong>：顯微鏡僅能提供二維影像（長度與寬度，two-D: length &amp; width），缺乏厚度資訊。</span><span data-content-lang="en" lang="en"><strong>Main disadvantage</strong>: provides only two-dimensional views (length &amp; width), lacking depth/thickness information.</span></li>
+    </ul>
+    <h3><span data-content-lang="zh" lang="zh-TW">顯微測量直徑定義</span><span data-content-lang="en" lang="en">Microscopic diameter definitions</span></h3>
+    <p><span data-content-lang="zh" lang="zh-TW">由於實際粒子多為非球形（asymmetric），顯微鏡下常採用以下幾種定向或面積當量直徑：</span><span data-content-lang="en" lang="en">Since practical particles are often asymmetric, several directional or area-equivalent diameters are defined in microscopy:</span></p>
+    <ul class="content">
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>費雷特徑（Feret diameter）</strong>：在特定方向上，兩條與粒子投影外邊緣相切之平行線間的距離。</span><span data-content-lang="en" lang="en"><strong>Feret diameter</strong>: the distance between two parallel tangents on opposite sides of the particle profile in a fixed direction.</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>馬丁徑（Martin diameter）</strong>：沿固定方向將粒子投影面積等分為兩半之弦長（二等分線）。</span><span data-content-lang="en" lang="en"><strong>Martin diameter</strong>: the length of the line (chord) bisecting the projected area of the particle along a specified direction.</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>投影面積徑（Projected area diameter）</strong>：與粒子投影面積相等之圓的直徑。</span><span data-content-lang="en" lang="en"><strong>Projected area diameter</strong>: the diameter of a circle having the same area as the projected particle profile.</span></li>
+    </ul>
+    <div class="callout" data-display-group="supplemental"><strong><span data-content-lang="zh" lang="zh-TW">教學補充</span><span data-content-lang="en" lang="en">Teaching note</span></strong><br>
+      <span data-content-lang="zh" lang="zh-TW">對於非球形粒子，同一顆粒的 Feret 徑通常大於 Martin 徑。在統計整批粉末時，必須統一採用同一種直徑定義與測量方向，才能維持數據的一致性。</span>
+      <span data-content-lang="en" lang="en">For irregular particles, Feret diameter is generally larger than Martin diameter for a given particle. A consistent diameter definition and measurement orientation must be maintained across the sample.</span>
+    </div>
+  </section>
+
+  <section id="s5-3">
+    <h2><span data-content-lang="zh" lang="zh-TW">5.3 AFM 與過篩分析</span><span data-content-lang="en" lang="en">5.3 AFM and sieve analysis</span></h2>
+    <div class="section-keypoints" data-display-group="keypoints"><strong><i data-lucide="key-round" class="course-icon" aria-hidden="true"></i> <span data-content-lang="zh" lang="zh-TW">本節重點</span><span data-content-lang="en" lang="en">Key points</span></strong>
+      <span>① <span data-content-lang="zh" lang="zh-TW">AFM 具備原子級解析度，以懸臂感測原子間吸引與排斥力</span><span data-content-lang="en" lang="en">AFM achieves atomic resolution via cantilever sensing of atomic forces</span></span>
+      <span>② <span data-content-lang="zh" lang="zh-TW">AFM 製樣簡單、無需化學固定、可在空氣或水溶液中進行</span><span data-content-lang="en" lang="en">AFM requires simple prep without chemical fixation, usable in air or liquid</span></span>
+      <span>③ <span data-content-lang="zh" lang="zh-TW">過篩分析適用於 50–5000 μm 粗粉，依各篩網殘留質量稱重分級</span><span data-content-lang="en" lang="en">Sieve analysis fits 50–5000 μm powders, grading by mass retained on nested sieves</span></span>
+    </div>
+    <h3><span data-content-lang="zh" lang="zh-TW">原子力顯微鏡（Atomic Force Microscopy, AFM）</span><span data-content-lang="en" lang="en">Atomic Force Microscopy (AFM)</span></h3>
+    <ul class="content">
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>極高解析度</strong>：可達到<strong>原子級解析度（atom resolution）</strong>。</span><span data-content-lang="en" lang="en"><strong>Ultra-high resolution</strong>: capable of reaching <strong>atom resolution</strong>.</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>運作機制</strong>：微懸臂（cantilever）在樣品表面掃描，利用探針與樣品表面原子間的<strong>斥力或引力（atomic repulsion / attraction force）</strong>維持恆定力（constant force）模式以獲取形貌。</span><span data-content-lang="en" lang="en"><strong>Mechanism</strong>: a cantilever scans the surface, sensing <strong>atomic repulsion/attraction forces</strong> under constant force mode to map topography.</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>樣品製備簡單（Simple preparation）</strong>：可在空氣（air）或水中（water）直接測量，<strong>不需化學固定（no fixation）</strong>，且可精確控制環境溫度（temperature）。</span><span data-content-lang="en" lang="en"><strong>Simple sample preparation</strong>: operable in air or aqueous media, <strong>requires no chemical fixation</strong>, and allows temperature control.</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>成本效益</strong>：相較於高階真空穿透式電鏡，具有相對低成本（low cost）與環境友善之優勢。</span><span data-content-lang="en" lang="en"><strong>Cost efficiency</strong>: offers relatively low cost and operational flexibility compared with ultra-high vacuum electron microscopes.</span></li>
+    </ul>
+    <h3><span data-content-lang="zh" lang="zh-TW">過篩分析法（Sieve analysis）</span><span data-content-lang="en" lang="en">Sieve analysis</span></h3>
+    <ul class="content">
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>適用粒徑範圍</strong>：$50\text{–}5000\,\mu\text{m}$，為藥劑學中評估粗粉與顆粒（granules）最普及之標準方法。</span><span data-content-lang="en" lang="en"><strong>Applicable range</strong>: $50\text{–}5000\,\mu\text{m}$; the standard method for coarse powders and granules in pharmacy.</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>標準篩網組</strong>：使用一套開孔大小由上而下遞減的標準篩網（series of standard sieves）。</span><span data-content-lang="en" lang="en"><strong>Standard sieve stack</strong>: uses a nested series of calibrated standard sieves with decreasing mesh apertures.</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>操作程序</strong>：將已知重量之粉末樣品置於最上層篩網，經機械震盪搖篩已知時間後，分別收集並精確稱量殘留在各層篩網上的粉末質量（mass retained on each sieve is collected and weighed）。</span><span data-content-lang="en" lang="en"><strong>Procedure</strong>: a definite mass of powder is placed on the top sieve, shaken for a specified time, and the mass retained on each sieve is collected and weighed.</span></li>
+    </ul>
+    <details class="example">
+      <summary><span data-content-lang="zh" lang="zh-TW">範例：過篩與顯微鏡的粒徑範圍分工</span><span data-content-lang="en" lang="en">Example: Division of labor between sieving and microscopy</span></summary>
+      <p><span data-content-lang="zh" lang="zh-TW">大於 $50\,\mu\text{m}$ 的粉末顆粒（如打錠顆粒、填充膠囊粉末）常優先使用過篩法進行快速質量級配分析；而 $0.5\text{–}50\,\mu\text{m}$ 的微細粉末（如吸入劑、懸浮劑主成分）則超出一般標準篩網效率極限，必須改用光學顯微鏡或沉降法測定。</span><span data-content-lang="en" lang="en">Powders coarser than $50\,\mu\text{m}$ (e.g. tablet granules, capsule fills) are rapidly graded by sieve mass distribution. Finer powders at $0.5\text{–}50\,\mu\text{m}$ (e.g. inhalables, suspensions) exceed routine sieving efficiency and require optical microscopy or sedimentation.</span></p>
+    <figure class="figure" data-display-group="visual">
+      <img src="../../pages/slides/fig_ch05-p053-1_c.png" alt="講義 p.53：原子力顯微鏡懸臂與原子級解析。" width="636" height="576" loading="lazy" decoding="async">
+      <figcaption><span data-content-lang="zh" lang="zh-TW"><strong>圖 5.5</strong>（講義 p.53）原子力顯微鏡懸臂與原子級解析。</span><span data-content-lang="en" lang="en"><strong>Fig. 5.5</strong> (lecture p.53) AFM cantilever and atomic-scale resolution.</span></figcaption>
+    </figure>
+    <figure class="figure" data-display-group="visual">
+      <img src="../../pages/slides/fig_ch05-p053-2_c.png" alt="講義 p.53：原子力顯微鏡懸臂與原子級解析。" width="621" height="954" loading="lazy" decoding="async">
+      <figcaption><span data-content-lang="zh" lang="zh-TW"><strong>圖 5.6</strong>（講義 p.53）原子力顯微鏡懸臂與原子級解析。</span><span data-content-lang="en" lang="en"><strong>Fig. 5.6</strong> (lecture p.53) AFM cantilever and atomic-scale resolution.</span></figcaption>
+    </figure>
+    <figure class="figure" data-display-group="visual">
+      <img src="../../pages/slides/fig_ch05-p054-1_c.png" alt="講義 p.54：標準篩網組與過篩分析。" width="257" height="425" loading="lazy" decoding="async">
+      <figcaption><span data-content-lang="zh" lang="zh-TW"><strong>圖 5.7</strong>（講義 p.54）標準篩網組與過篩分析。</span><span data-content-lang="en" lang="en"><strong>Fig. 5.7</strong> (lecture p.54) Nested standard sieves for sieve analysis.</span></figcaption>
+    </figure>
+    <figure class="figure" data-display-group="visual">
+      <img src="../../pages/slides/fig_ch05-p054-2_c.png" alt="講義 p.54：標準篩網組與過篩分析。" width="323" height="393" loading="lazy" decoding="async">
+      <figcaption><span data-content-lang="zh" lang="zh-TW"><strong>圖 5.8</strong>（講義 p.54）標準篩網組與過篩分析。</span><span data-content-lang="en" lang="en"><strong>Fig. 5.8</strong> (lecture p.54) Nested standard sieves for sieve analysis.</span></figcaption>
+    </figure>
+    <figure class="figure" data-display-group="visual">
+      <img src="../../pages/slides/fig_ch05-p054-3_c.png" alt="講義 p.54：標準篩網組與過篩分析。" width="809" height="549" loading="lazy" decoding="async">
+      <figcaption><span data-content-lang="zh" lang="zh-TW"><strong>圖 5.9</strong>（講義 p.54）標準篩網組與過篩分析。</span><span data-content-lang="en" lang="en"><strong>Fig. 5.9</strong> (lecture p.54) Nested standard sieves for sieve analysis.</span></figcaption>
+    </figure>
+    <figure class="figure" data-display-group="visual">
+      <img src="../../pages/slides/fig_ch05-p054-4_c.png" alt="講義 p.54：標準篩網組與過篩分析。" width="159" height="346" loading="lazy" decoding="async">
+      <figcaption><span data-content-lang="zh" lang="zh-TW"><strong>圖 5.10</strong>（講義 p.54）標準篩網組與過篩分析。</span><span data-content-lang="en" lang="en"><strong>Fig. 5.10</strong> (lecture p.54) Nested standard sieves for sieve analysis.</span></figcaption>
+    </figure>
+
+    </details>
+  </section>
+
+  <section id="s5-4">
+    <h2><span data-content-lang="zh" lang="zh-TW">5.4 沉降法與 Coulter 計數</span><span data-content-lang="en" lang="en">5.4 Sedimentation and Coulter counter</span></h2>
+    <div class="section-keypoints" data-display-group="keypoints"><strong><i data-lucide="key-round" class="course-icon" aria-hidden="true"></i> <span data-content-lang="zh" lang="zh-TW">本節重點</span><span data-content-lang="en" lang="en">Key points</span></strong>
+      <span>① <span data-content-lang="zh" lang="zh-TW">沉降法適用 0.5–100 μm，基於 Stokes 定律計算沉降速率</span><span data-content-lang="en" lang="en">Sedimentation covers 0.5–100 μm, utilizing Stokes' law for settling velocity</span></span>
+      <span>② <span data-content-lang="zh" lang="zh-TW">Stokes 定律嚴格要求球形、等速且無阻礙自由沉降（1–2% 稀薄分散液）</span><span data-content-lang="en" lang="en">Stokes' law strictly requires unhindered free settling of spheres in dilute (1–2%) dispersions</span></span>
+      <span>③ <span data-content-lang="zh" lang="zh-TW">Coulter 計數適用 1–100 μm，粒子通過小孔產生正比於體積之電阻脈衝</span><span data-content-lang="en" lang="en">Coulter counter covers 1–100 μm; resistance pulse is directly proportional to particle volume</span></span>
+    </div>
+    <h3><span data-content-lang="zh" lang="zh-TW">沉降分析法（Sedimentation analysis）與 Stokes 定律</span><span data-content-lang="en" lang="en">Sedimentation analysis and Stokes' Law</span></h3>
+    <p><span data-content-lang="zh" lang="zh-TW">沉降法適用於 $0.5\text{–}100\,\mu\text{m}$ 粒徑範圍。粒子在液體介質中受重力沉降，沉降速率遵循<strong>斯托克斯定律（Stokes' Law）</strong>，實驗常用<strong>安德森吸管（Andreasen / Andersen pipette）</strong>在不同時間取樣定量。</span><span data-content-lang="en" lang="en">Sedimentation applies to $0.5\text{–}100\,\mu\text{m}$. Gravitational settling in a liquid medium follows <strong>Stokes' Law</strong>, and the <strong>Andreasen / Andersen pipette</strong> is used to sample at specified depths over time.</span></p>
+    <figure class="figure" data-display-group="visual">
+      <img src="../../pages/slides/fig_ch05-p055-1_c.png" alt="講義 p.55：Stokes 沉降與 Andreasen 吸管示意。" width="353" height="694" loading="lazy" decoding="async">
+      <figcaption><span data-content-lang="zh" lang="zh-TW"><strong>圖 5.11</strong>（講義 p.55）Stokes 沉降與 Andreasen 吸管示意。</span><span data-content-lang="en" lang="en"><strong>Fig. 5.11</strong> (lecture p.55) Stokes sedimentation and Andreasen pipette.</span></figcaption>
+    </figure>
+    <figure class="figure" data-display-group="visual">
+      <img src="../../pages/slides/fig_ch05-p056-1_c.png" alt="講義 p.56：Coulter 計數：小孔電阻脈衝與體積。" width="835" height="653" loading="lazy" decoding="async">
+      <figcaption><span data-content-lang="zh" lang="zh-TW"><strong>圖 5.12</strong>（講義 p.56）Coulter 計數：小孔電阻脈衝與體積。</span><span data-content-lang="en" lang="en"><strong>Fig. 5.12</strong> (lecture p.56) Coulter counter: orifice resistance pulse versus volume.</span></figcaption>
+    </figure>
+
+    <div class="formula-card" data-display-group="formula">
+      <div class="formula-label"><span data-content-lang="zh" lang="zh-TW">Stokes 沉降公式（講義 p.55）</span><span data-content-lang="en" lang="en">Stokes' Law of sedimentation (lecture p.55)</span></div>
+      <div class="eq">$$V = \frac{h}{t} = \frac{d^2 (\rho - \rho_0) g}{18 \eta} = \frac{2 r^2 (\rho - \rho_0) g}{9 \eta}$$</div>
+      <div class="formula-note"><span data-content-lang="zh" lang="zh-TW">符號說明：$V$ 為沉降速率（rate of settling, $\text{cm/s}$）；$h$ 為沉降距離（distance of fall, $\text{cm}$）；$t$ 為沉降時間（time, $\text{s}$）；$\eta$ 為介質黏度（viscosity，講義文字以 $h$ 標示）；$\rho$ 為粒子密度（particle density，講義標 $r$）；$\rho_0$ 為介質密度（medium density，講義標 $r0$）；$g$ 為重力加速度（acceleration of gravity，講義標 $G$）；$d$ 或 $r$ 為粒子直徑或半徑（radius / diameter）。</span><span data-content-lang="en" lang="en">Symbols: $V$ is settling rate ($\text{cm/s}$); $h$ is distance of fall ($\text{cm}$); $t$ is time ($\text{s}$); $\eta$ is medium viscosity (noted as $h$ in slide text); $\rho$ is particle density (noted as $r$); $\rho_0$ is medium density (noted as $r0$); $g$ is gravitational acceleration (noted as $G$); $d$ or $r$ is particle diameter or radius.</span></div>
+    </div>
+    <ul class="content">
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>適用前提條件</strong>：該公式嚴格僅適用於在無相互干擾（without hindrance）下、維持等速自由沉降之剛性球體（spheres falling freely at constant rate）。</span><span data-content-lang="en" lang="en"><strong>Assumptions</strong>: the equation holds strictly only for rigid spheres falling freely without hindrance at a constant terminal velocity.</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>分散液濃度限制</strong>：為避免粒子間碰撞或干擾沉降，實驗通常採用 <strong>1–2% 稀薄懸浮液（1~2% dispersion）</strong>。</span><span data-content-lang="en" lang="en"><strong>Concentration limit</strong>: to prevent particle interactions and hindered settling, a dilute <strong>1–2% particle dispersion</strong> is standard.</span></li>
+    </ul>
+    <h3><span data-content-lang="zh" lang="zh-TW">庫爾特計數器（Coulter counter / 粒子體積量測）</span><span data-content-lang="en" lang="en">Coulter counter (particle volume measurement)</span></h3>
+    <p><span data-content-lang="zh" lang="zh-TW">庫爾特計數器適用粒徑範圍為 $1\text{–}100\,\mu\text{m}$，其原理是透過電阻感應進行逐顆粒子體積的直接量測：</span><span data-content-lang="en" lang="en">The Coulter counter covers $1\text{–}100\,\mu\text{m}$, measuring individual particle volume directly via electrical resistance changes:</span></p>
+    <ul class="content">
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>懸浮液原理</strong>：微粒均勻分散於導電電解質介質中。當粒子通過微小孔道（orifice）時，會置換出等體積之導電介質（$\text{particle vol} = \text{dispersion vol}$）。</span><span data-content-lang="en" lang="en"><strong>Suspension principle</strong>: particles are dispersed in an electrically conductive medium. Passing through an orifice, a particle displaces an equivalent volume of electrolyte.</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>電阻與脈衝</strong>：小孔兩側設有電極（two electrodes）。當非導電微粒通過時，孔道電阻瞬間上升，產生電壓脈衝（pulse）。</span><span data-content-lang="en" lang="en"><strong>Resistance and pulses</strong>: electrodes on both sides of the orifice detect a transient resistance spike as a non-conducting particle passes, generating a voltage pulse.</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>線性關係</strong>：電阻變化量與粒子體積成正比（<strong>resistance $\propto$ volume</strong>）。</span><span data-content-lang="en" lang="en"><strong>Linearity</strong>: the magnitude of the resistance pulse is directly proportional to particle volume (<strong>resistance $\propto$ volume</strong>).</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>訊號處理架構</strong>：電壓訊號依序經放大器（amplifier）放大、設定閾值（threshold discriminator）排除背景雜訊，再由脈衝計數器（pulse counter）轉為數位計數輸出（digital output）。</span><span data-content-lang="en" lang="en"><strong>Signal processing</strong>: pulses are amplified, screened through a threshold discriminator to eliminate noise, and recorded by a digital pulse counter.</span></li>
+    </ul>
+    <details class="example">
+      <summary><span data-content-lang="zh" lang="zh-TW">範例：沉降法與 Coulter 計數之原理差異</span><span data-content-lang="en" lang="en">Example: Mechanistic contrast between sedimentation and Coulter counting</span></summary>
+      <p><span data-content-lang="zh" lang="zh-TW">雖然兩者均適用於約 $1\text{–}100\,\mu\text{m}$ 區間，但沉降法依賴重力與流體阻力，測得的是「水力學等效球徑」（Stokes 直徑）；Coulter 計數器則依賴排開液體體積產生的電阻，測得的是「體積等效球徑」。若粒子為片狀或針狀，兩者數值會有顯著差異。</span><span data-content-lang="en" lang="en">While both techniques cover $1\text{–}100\,\mu\text{m}$, sedimentation yields an equivalent hydrodynamic Stokes diameter based on gravity and drag, whereas the Coulter counter yields an equivalent volume diameter based on displaced electrolyte volume. For needle- or plate-shaped particles, the two values diverge significantly.</span></p>
+    </details>
+  </section>
+
+  <section id="s5-5">
+    <h2><span data-content-lang="zh" lang="zh-TW">5.5 比表面積、孔隙與密度</span><span data-content-lang="en" lang="en">5.5 Specific surface area, pores, and density</span></h2>
+    <div class="section-keypoints" data-display-group="keypoints"><strong><i data-lucide="key-round" class="course-icon" aria-hidden="true"></i> <span data-content-lang="zh" lang="zh-TW">本節重點</span><span data-content-lang="en" lang="en">Key points</span></strong>
+      <span>① <span data-content-lang="zh" lang="zh-TW">球體單位體積表面積最小；粒子越不對稱，$S/V$ 越大</span><span data-content-lang="en" lang="en">A sphere minimizes surface area per unit volume; asymmetry increases $S/V$</span></span>
+      <span>② <span data-content-lang="zh" lang="zh-TW">比表面積 $S_w$（cm²/g）可由 BET 氣體吸附或 Fisher 空氣滲透法測得</span><span data-content-lang="en" lang="en">Specific surface area $S_w$ (cm²/g) is measured by BET gas adsorption or Fisher air permeability</span></span>
+      <span>③ <span data-content-lang="zh" lang="zh-TW">真密度、顆粒密度與堆密度界定不同之孔隙與空隙範疇</span><span data-content-lang="en" lang="en">True, granule, and bulk densities incorporate different pore and void volumes</span></span>
+      <span>④ <span data-content-lang="zh" lang="zh-TW">空隙體積等於堆積體積減去真實體積與顆粒孔隙體積</span><span data-content-lang="en" lang="en">Void volume equals bulk volume minus true volume and granule pore volume</span></span>
+    </div>
+    <h3><span data-content-lang="zh" lang="zh-TW">微粒幾何形狀與比表面積（Particle surface area）</span><span data-content-lang="en" lang="en">Particle geometry and specific surface area</span></h3>
+    <ul class="content">
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>球體極小特性</strong>：在相同體積下，正球形粒子具有最小的單位體積表面積（$S/V$）。</span><span data-content-lang="en" lang="en"><strong>Spherical minimum</strong>: a sphere has the minimum surface area per unit volume ($S/V$).</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>不對稱性影響</strong>：粒子越不對稱（more asymmetric），其 $S/V$ 比值越大；同時也越難以單一直徑完整描述其大小（difficult to assign diameter）。</span><span data-content-lang="en" lang="en"><strong>Asymmetry effect</strong>: the more asymmetric a particle, the greater its $S/V$, and the more difficult it is to assign a single diameter.</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>比表面積定義</strong>：單位重量粉末所具有的表面積，記為 <strong>$S_w = S/W$</strong>，單位通常為 $\text{cm}^2/\text{g}$ 或 $\text{m}^2/\text{g}$。</span><span data-content-lang="en" lang="en"><strong>Specific surface area</strong>: surface area per unit mass, expressed as <strong>$S_w = S/W$</strong> ($\text{cm}^2/\text{g}$ or $\text{m}^2/\text{g}$).</span></li>
+    </ul>
+    <h3><span data-content-lang="zh" lang="zh-TW">比表面積之測定方法</span><span data-content-lang="en" lang="en">Methods for determining surface area</span></h3>
+    <p><span data-content-lang="zh" lang="zh-TW"><strong>1. 氣體吸附法（Adsorption method / BET）</strong>：比表面積大的微粒具有優異的吸附能力，可吸附氣體分子或溶液中的溶質。講義採用 <strong>Brunauer–Emmett–Teller（BET）</strong>多層吸附理論測定單層飽和吸附容量 $V_m$：</span><span data-content-lang="en" lang="en"><strong>1. Adsorption method (BET)</strong>: high surface-area particles act as effective adsorbents for gases and solutes. The lecture utilizes the <strong>Brunauer–Emmett–Teller (BET)</strong> multilayer adsorption theory to determine monolayer capacity $V_m$:</span></p>
+    <figure class="figure" data-display-group="visual">
+      <img src="../../pages/slides/fig_ch05-p057-1_c.png" alt="講義 p.57：不對稱粒子的 $S/V$ 與比表面。" width="1278" height="673" loading="lazy" decoding="async">
+      <figcaption><span data-content-lang="zh" lang="zh-TW"><strong>圖 5.13</strong>（講義 p.57）不對稱粒子的 $S/V$ 與比表面。</span><span data-content-lang="en" lang="en"><strong>Fig. 5.13</strong> (lecture p.57) Asymmetry, $S/V$, and specific surface.</span></figcaption>
+    </figure>
+    <figure class="figure" data-display-group="visual">
+      <img src="../../pages/slides/fig_ch05-p059-1_c.png" alt="講義 p.59：Fisher 空氣滲透法測比表面。" width="565" height="475" loading="lazy" decoding="async">
+      <figcaption><span data-content-lang="zh" lang="zh-TW"><strong>圖 5.14</strong>（講義 p.59）Fisher 空氣滲透法測比表面。</span><span data-content-lang="en" lang="en"><strong>Fig. 5.14</strong> (lecture p.59) Fisher air-permeability specific-surface method.</span></figcaption>
+    </figure>
+    <figure class="figure" data-display-group="visual">
+      <img src="../../pages/slides/fig_ch05-p060-1_c.png" alt="講義 p.60：真密度、顆粒密度與堆密度。" width="607" height="545" loading="lazy" decoding="async">
+      <figcaption><span data-content-lang="zh" lang="zh-TW"><strong>圖 5.15</strong>（講義 p.60）真密度、顆粒密度與堆密度。</span><span data-content-lang="en" lang="en"><strong>Fig. 5.15</strong> (lecture p.60) True, granule, and bulk density.</span></figcaption>
+    </figure>
+
+    <div class="formula-card" data-display-group="formula">
+      <div class="formula-label"><span data-content-lang="zh" lang="zh-TW">BET 比表面積關係式（講義 p.58）</span><span data-content-lang="en" lang="en">BET surface area equation (lecture p.58)</span></div>
+      <div class="eq">$$\frac{P}{V(P_0 - P)} = \frac{1}{V_m b} + \frac{b - 1}{V_m b}\frac{P}{P_0}$$</div>
+      <div class="formula-note"><span data-content-lang="zh" lang="zh-TW">符號說明：$V$ 為在壓力 $P$ 下被吸附的氣體體積（volume of gas）；$V_m$ 為每克粉末吸附單層氣體分子所需的體積（$\text{cm}^3\text{ of adsorbed molecules/g}$）；$P_0$ 為飽和蒸氣壓；$b$ 為與第一層吸附熱及後續多層冷凝潛熱差值相關之常數。由 $V_m$ 結合單一氣體分子之截面積即可精確計算比表面積 $S_w$。</span><span data-content-lang="en" lang="en">Symbols: $V$ is volume of gas adsorbed at pressure $P$; $V_m$ is volume of gas needed to complete a monolayer per gram of powder ($\text{cm}^3/\text{g}$); $P_0$ is saturation vapor pressure; $b$ is a constant proportional to the difference between heat of adsorption of the first layer and latent heat of condensation of subsequent layers. $S_w$ is calculated from $V_m$ and the molecular cross-sectional area.</span></div>
+    </div>
+    <p><span data-content-lang="zh" lang="zh-TW"><strong>2. 空氣滲透法（Air permeability method / Fisher subsieve sizer）</strong>：</span><span data-content-lang="en" lang="en"><strong>2. Air permeability method (Fisher subsieve sizer)</strong>:</span></p>
+    <ul class="content">
+      <li><span data-content-lang="zh" lang="zh-TW">氣體（air）流經緊密填充的粉末床（packed powder bed）。</span><span data-content-lang="en" lang="en">Gas flows through a packed powder bed.</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW">量測氣體通過粉末床前後之<strong>壓力降（pressure drop）</strong>以計算表面積。</span><span data-content-lang="en" lang="en">Measures the <strong>pressure drop</strong> across the bed to compute specific surface area.</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>阻力原理</strong>：比表面積越大，氣體流動所遭遇的摩擦阻力越大（greater surface area $\rightarrow$ greater resistance）。</span><span data-content-lang="en" lang="en"><strong>Resistance principle</strong>: greater specific surface area results in higher frictional resistance to airflow.</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>毛細管模型</strong>：粉末床被視為由一系列細微毛細管構成（series of capillaries），毛細管等效孔徑直接對應微粒粒徑大小。</span><span data-content-lang="en" lang="en"><strong>Capillary model</strong>: the powder bed is treated as a series of capillaries whose effective diameter corresponds to particle size.</span></li>
+    </ul>
+    <h3><span data-content-lang="zh" lang="zh-TW">孔隙尺寸與三種密度定義（Pore size and density）</span><span data-content-lang="en" lang="en">Pore size and three density definitions</span></h3>
+    <p><span data-content-lang="zh" lang="zh-TW">粉末系統中包含固體本身、顆粒內部細孔（pores）以及顆粒間堆疊空隙（voids），因此嚴格區分三種密度：</span><span data-content-lang="en" lang="en">A powder system consists of solid material, intraparticle pores, and interparticle voids, leading to three distinct density definitions:</span></p>
+    <ul class="content">
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>真密度（True density, $\rho_t$）</strong>：固體材料本體之實際密度，排除所有顆粒內孔隙與顆粒間空隙（density of the actual solid material）。</span><span data-content-lang="en" lang="en"><strong>True density ($\rho_t$)</strong>: density of the actual solid material excluding all pores and voids.</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>顆粒密度（Granule density, $\rho_g$）</strong>：顆粒固體材料之密度，體積計入顆粒內部細孔（includes intraparticle pore volume）。</span><span data-content-lang="en" lang="en"><strong>Granule density ($\rho_g$)</strong>: density of granule material including intraparticle pores.</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>堆密度 / 假密度（Bulk density, $\rho_b$）</strong>：粉末總質量除以堆積體積（bulk volume），體積同時計入顆粒內孔隙與顆粒間空隙（includes void volume and bulk porosity）。</span><span data-content-lang="en" lang="en"><strong>Bulk density ($\rho_b$)</strong>: powder mass divided by bulk volume, including intraparticle pores and interparticle voids.</span></li>
+    </ul>
+    <div class="formula-card" data-display-group="formula">
+      <div class="formula-label"><span data-content-lang="zh" lang="zh-TW">粉末體積與孔隙度關係（講義 p.60）</span><span data-content-lang="en" lang="en">Powder volume and porosity relations (lecture p.60)</span></div>
+      <div class="eq">$$\text{Void volume} = \text{Bulk volume} - \text{True volume} - \text{Pore volume}$$</div>
+      <div class="formula-note"><span data-content-lang="zh" lang="zh-TW">中文關係式：$\text{顆粒間空隙體積} = \text{整體堆積體積} - \text{固體真實體積} - \text{顆粒內細孔體積}$。孔隙度測定常使用<strong>氦氣比重計（helium densitometer）</strong>，因氦氣分子微小且惰性，能迅速滲入最細微之微孔以精準測定真體積。</span><span data-content-lang="en" lang="en">Interparticle void volume = bulk volume − true volume − intraparticle pore volume. Porosity is routinely evaluated using a <strong>helium densitometer</strong>, as inert helium rapidly penetrates the smallest pores to measure true volume accurately.</span></div>
+    </div>
+    <div class="callout" data-display-group="supplemental"><strong><span data-content-lang="zh" lang="zh-TW">教學補充</span><span data-content-lang="en" lang="en">Teaching note</span></strong><br>
+      <span data-content-lang="zh" lang="zh-TW">在數值大小上，同一粉末必滿足：$\text{真密度} > \text{顆粒密度} > \text{堆密度}$。在膠囊填充與壓錠製程中，堆密度與空隙率是決定粉末充填量與流動性的核心指標。</span>
+      <span data-content-lang="en" lang="en">For any porous powder: $\text{True density} > \text{Granule density} > \text{Bulk density}$. Bulk density and void porosity are key determinants of capsule fill weight and tablet compression flowability.</span>
+    </div>
+  </section>
+
+  <section id="summary" data-display-group="keypoints">
+    <h2><span data-content-lang="zh" lang="zh-TW">本章摘要</span><span data-content-lang="en" lang="en">Summary</span></h2>
+    <div class="chapter-summary">
+      <ul class="content">
+        <li><span data-content-lang="zh" lang="zh-TW"><strong>微粉學與分布</strong>：微粉學探討小顆粒科學；常態分布下 $\pm 1\,\text{SD}$、$\pm 1.96\,\text{SD}$、$\pm 3\,\text{SD}$ 分別涵蓋 68.3%、95%、99.7% 粒子；平均徑有 $d_m$ 與 $d_{vs}$ 等統計權重。</span><span data-content-lang="en" lang="en"><strong>Micromeritics and distribution</strong>: studies small particles; normal $\pm 1\,\text{SD}$, $\pm 1.96\,\text{SD}$, and $\pm 3\,\text{SD}$ encompass 68.3%, 95%, and 99.7% of particles; mean diameters include $d_m$ and $d_{vs}$.</span></li>
+        <li><span data-content-lang="zh" lang="zh-TW"><strong>量測尺度光譜</strong>：AFM（原子級）$\rightarrow$ EM（$0.001\text{–}1\,\mu\text{m}$）$\rightarrow$ 光學顯微鏡（$0.5\text{–}100\,\mu\text{m}$，Feret/Martin 徑，需計數 500–1000 顆）$\rightarrow$ 沉降法（$0.5\text{–}100\,\mu\text{m}$，Stokes 定律）與 Coulter 計數（$1\text{–}100\,\mu\text{m}$，電阻脈衝）$\rightarrow$ 過篩分析（$50\text{–}5000\,\mu\text{m}$）。</span><span data-content-lang="en" lang="en"><strong>Measurement scale spectrum</strong>: AFM (atomic) $\rightarrow$ EM ($0.001\text{–}1\,\mu\text{m}$) $\rightarrow$ Optical microscopy ($0.5\text{–}100\,\mu\text{m}$, Feret/Martin, 500–1000 particles) $\rightarrow$ Sedimentation ($0.5\text{–}100\,\mu\text{m}$, Stokes' law) and Coulter ($1\text{–}100\,\mu\text{m}$, resistance pulse) $\rightarrow$ Sieving ($50\text{–}5000\,\mu\text{m}$).</span></li>
+        <li><span data-content-lang="zh" lang="zh-TW"><strong>比表面積</strong>：球體 $S/V$ 最小；測定法含 BET 氣體吸附法（求 $V_m$）與 Fisher 空氣滲透法（粉末床毛細管壓降阻力）。</span><span data-content-lang="en" lang="en"><strong>Specific surface area</strong>: spheres minimize $S/V$; determined by BET gas adsorption ($V_m$) and Fisher air permeability (powder bed capillary resistance).</span></li>
+        <li><span data-content-lang="zh" lang="zh-TW"><strong>密度與孔隙</strong>：嚴格區分真密度（固體骨架）、顆粒密度（含顆粒內孔）與堆密度（含孔隙與空隙）；空隙體積可由氦氣比重計測定推算。</span><span data-content-lang="en" lang="en"><strong>Density and porosity</strong>: distinguish true (solid only), granule (internal pores), and bulk densities (pores + voids); void volumes evaluated via helium densitometry.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="common-mistakes" data-display-group="keypoints">
+    <h2><span data-content-lang="zh" lang="zh-TW">常見錯誤</span><span data-content-lang="en" lang="en">Common mistakes</span></h2>
+    <div class="callout-warn"><strong><i data-lucide="zap" class="course-icon" aria-hidden="true"></i> <span data-content-lang="zh" lang="zh-TW">不可跨方法混用不同當量直徑</span><span data-content-lang="en" lang="en">Do not mix equivalent diameters across different sizing methods</span></strong><br>
+      <span data-content-lang="zh" lang="zh-TW">光學顯微鏡測量的是二維投影幾何徑（Feret/Martin），沉降法測量的是水力學 Stokes 等效球徑，Coulter 計數器測量的是等效體積徑，過篩法則是篩孔限制徑。非球形粒子的各方法測值必然不同，報告時必須明確註明量測方法與條件。</span>
+      <span data-content-lang="en" lang="en">Optical microscopy measures 2D projected geometric diameters (Feret/Martin), sedimentation measures hydrodynamic Stokes diameters, Coulter counters measure equivalent volume diameters, and sieving measures mesh aperture pass-through. For irregular particles, these values inevitably differ and must be reported with the exact method.</span>
+    </div>
+    <div class="callout-warn"><strong><i data-lucide="zap" class="course-icon" aria-hidden="true"></i> <span data-content-lang="zh" lang="zh-TW">不可混淆真密度、顆粒密度與堆密度</span><span data-content-lang="en" lang="en">Do not confuse true, granule, and bulk densities</span></strong><br>
+      <span data-content-lang="zh" lang="zh-TW">真密度不包含任何孔隙；顆粒密度包含顆粒內部細孔（pores）；堆密度則同時包含顆粒內孔隙與顆粒間堆疊空隙（voids）。三者數值關係必為：$\rho_{\text{true}} > \rho_{\text{granule}} > \rho_{\text{bulk}}$。</span>
+      <span data-content-lang="en" lang="en">True density excludes all pores; granule density includes intraparticle pores; bulk density includes both intraparticle pores and interparticle voids. The strict numerical order is always: $\rho_{\text{true}} > \rho_{\text{granule}} > \rho_{\text{bulk}}$.</span>
+    </div>
+    <div class="callout-warn"><strong><i data-lucide="zap" class="course-icon" aria-hidden="true"></i> <span data-content-lang="zh" lang="zh-TW">Stokes 定律適用範圍與高濃度偏差</span><span data-content-lang="en" lang="en">Stokes' law limits and high concentration deviations</span></strong><br>
+      <span data-content-lang="zh" lang="zh-TW">Stokes 定律嚴格假設球形且無干擾自由沉降。當懸浮液濃度過高（大於 2%）時，粒子間會產生嚴重的流體力學干擾與阻礙沉降（hindered settling），導致計算所得粒徑嚴重失真。</span>
+      <span data-content-lang="en" lang="en">Stokes' law strictly assumes unhindered free settling of spherical particles. When suspension concentration exceeds 2%, hydrodynamic interactions cause hindered settling, leading to severe sizing errors.</span>
+    </div>
+  </section>
+
+  <section id="self-check" data-display-group="practice">
+    <h2><span data-content-lang="zh" lang="zh-TW">自我檢測</span><span data-content-lang="en" lang="en">Self-check</span></h2>
+    <details class="self-check-item">
+      <summary><span data-content-lang="zh" lang="zh-TW">在常態分布下，若要涵蓋 95% 的粒子數量，粒徑區間應取多少個標準差？</span><span data-content-lang="en" lang="en">In a normal distribution, how many standard deviations encompass 95% of the particles?</span></summary>
+      <div class="self-check-answer"><span data-content-lang="zh" lang="zh-TW">$\pm 1.96\,\text{SD}$（若取 $\pm 2.00\,\text{SD}$ 則涵蓋 95.5%，取 $\pm 1.00\,\text{SD}$ 涵蓋 68.3%）。</span><span data-content-lang="en" lang="en">$\pm 1.96\,\text{SD}$ (whereas $\pm 2.00\,\text{SD}$ covers 95.5%, and $\pm 1.00\,\text{SD}$ covers 68.3%).</span></div>
+    </details>
+    <details class="self-check-item">
+      <summary><span data-content-lang="zh" lang="zh-TW">光學顯微鏡進行粒徑分析時，為確保統計代表性，規範建議至少需計數多少顆粒子？</span><span data-content-lang="en" lang="en">When performing optical microscopy sizing, at least how many particles should be counted for statistical validity?</span></summary>
+      <div class="self-check-answer"><span data-content-lang="zh" lang="zh-TW">至少 500 到 1000 顆粒子（at least 500~1000 particles）。</span><span data-content-lang="en" lang="en">At least 500 to 1000 particles.</span></div>
+    </details>
+    <details class="self-check-item">
+      <summary><span data-content-lang="zh" lang="zh-TW">如何區分費雷特徑（Feret diameter）與馬丁徑（Martin diameter）？</span><span data-content-lang="en" lang="en">How do you distinguish Feret diameter from Martin diameter?</span></summary>
+      <div class="self-check-answer"><span data-content-lang="zh" lang="zh-TW">Feret 徑為固定方向上兩平行外切線間的距離；Martin 徑為固定方向上將粒子投影面積等分為二的二等分弦長。</span><span data-content-lang="en" lang="en">Feret diameter is the distance between two parallel tangents along a fixed direction; Martin diameter is the length of the chord bisecting the projected particle area.</span></div>
+    </details>
+    <details class="self-check-item">
+      <summary><span data-content-lang="zh" lang="zh-TW">庫爾特計數器（Coulter counter）量測粒徑的基本物理訊號與原理為何？</span><span data-content-lang="en" lang="en">What is the fundamental physical signal and operating principle of a Coulter counter?</span></summary>
+      <div class="self-check-answer"><span data-content-lang="zh" lang="zh-TW">粒子懸浮於導電液中通過微小孔道時置換等體積電解質，產生瞬間電阻增加脈衝，電阻脈衝幅度與粒子體積成正比（$\Delta R \propto \text{Volume}$）。</span><span data-content-lang="en" lang="en">As a particle passes through an orifice in a conductive medium, it displaces an equal volume of electrolyte, producing a transient resistance pulse directly proportional to particle volume ($\Delta R \propto \text{Volume}$).</span></div>
+    </details>
+    <details class="self-check-item">
+      <summary><span data-content-lang="zh" lang="zh-TW">Fisher subsieve sizer 空氣滲透法是如何測定粉末比表面積的？</span><span data-content-lang="en" lang="en">How does the Fisher subsieve sizer air permeability method determine specific surface area?</span></summary>
+      <div class="self-check-answer"><span data-content-lang="zh" lang="zh-TW">氣體流經填充粉末床時，粉末表面產生毛細管阻力，透過量測氣流產生的壓力降（pressure drop）計算比表面積；比表面積越大，氣流阻力與壓降越大。</span><span data-content-lang="en" lang="en">Gas flowing through a packed powder bed experiences frictional capillary drag; measuring the resulting pressure drop enables surface area calculation (greater specific surface area yields greater resistance and pressure drop).</span></div>
+    </details>
+    <details class="self-check-item">
+      <summary><span data-content-lang="zh" lang="zh-TW">真密度、顆粒密度與堆密度之大小順序為何？顆粒間空隙體積（void volume）如何計算？</span><span data-content-lang="en" lang="en">What is the magnitude order of the three densities, and how is interparticle void volume calculated?</span></summary>
+      <div class="self-check-answer"><span data-content-lang="zh" lang="zh-TW">$\text{真密度} > \text{顆粒密度} > \text{堆密度}$。空隙體積 = 堆積體積 − 真實體積 − 顆粒孔隙體積（$\text{Void volume} = V_{\text{bulk}} - V_{\text{true}} - V_{\text{pores}}$）。</span><span data-content-lang="en" lang="en">$\text{True density} > \text{Granule density} > \text{Bulk density}$. $\text{Void volume} = \text{Bulk volume} - \text{True volume} - \text{Pore volume}$.</span></div>
+    </details>
+  </section>
+
+  <section id="extras" data-display-group="resource">
+    <h2><span data-content-lang="zh" lang="zh-TW">延伸閱讀</span><span data-content-lang="en" lang="en">Further reading</span></h2>
+    <div class="further-reading">
+      <p><span data-content-lang="zh" lang="zh-TW">來源：2024 Liaw《Pharmaceutics I》講義 Chapter 4（Micromeritics），PDF 第 49–60 頁。涵蓋粒徑分佈統計、微觀測徑技術光譜、Stokes 沉降定律、Coulter 體積計數、BET 氣體吸附與 Fisher 空氣滲透法比表面積分析，以及多孔粉體之密度體系。相關氣體吸附理論可參照第 4 章《吸附》。</span><span data-content-lang="en" lang="en">Source: 2024 Liaw Pharmaceutics I lecture, Chapter 4 (Micromeritics), PDF pp. 49–60. Covers particle size distribution statistics, sizing technology spectrum, Stokes' sedimentation law, Coulter volume counting, BET gas adsorption and Fisher air permeability specific surface area analysis, and porous powder density systems. Related gas adsorption theory cross-references Chapter 4 (Adsorption).</span></p>
+    </div>
+  </section>
+</main>
+</body>
+</html>

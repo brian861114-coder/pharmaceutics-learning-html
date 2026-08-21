@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="zh-TW" data-theme="light" data-font="medium" data-width="wide" data-bilingual="true">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="藥劑學 I 界面活性劑：界面張力、潤濕、Young–Dupré、Gibbs 吸附、Traube 規則、分類系統、微胞與 CMC、微脂體及 HLB 計算與應用。">
+  <title>第 6 章 界面活性劑｜藥劑學 I</title>
+  <script>window.MathJax={loader:{load:["[tex]/boldsymbol"]},tex:{packages:{"[+]":["boldsymbol"]},inlineMath:[["$","$"]],displayMath:[["$$","$$"]],tags:"ams"},startup:{typeset:false}};</script>
+  <script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+  <link rel="stylesheet" href="../../../../shared/core.css">
+  <link rel="stylesheet" href="../../../../shared/navigation.css" data-shared-navigation>
+  <script src="../../../../shared/core.js" defer></script>
+</head>
+<body>
+<a class="portal-home-link" href="../../index.html">← 返回學習中心</a>
+<nav class="sidebar" aria-label="本章目錄">
+  <div class="sidebar-header">
+    <div class="sidebar-subtitle"><span data-content-lang="zh" lang="zh-TW">藥劑學 I</span><span data-content-lang="en" lang="en">Pharmaceutics I</span></div>
+    <h2 class="sidebar-title"><span data-content-lang="zh" lang="zh-TW">界面活性劑</span><span data-content-lang="en" lang="en">Surfactants</span></h2>
+  </div>
+  <ul class="toc">
+    <li class="ns"><span data-content-lang="zh" lang="zh-TW">本章預覽</span><span data-content-lang="en" lang="en">Overview</span></li>
+    <li class="nsub"><a href="#preview"><span data-content-lang="zh" lang="zh-TW">核心問題與學習目標</span><span data-content-lang="en" lang="en">Question and objectives</span></a></li>
+    <li class="ns"><span data-content-lang="zh" lang="zh-TW">核心內容</span><span data-content-lang="en" lang="en">Core content</span></li>
+    <li class="nsub"><a href="#s6-1"><span data-content-lang="zh" lang="zh-TW">6.1 表面張力與潤濕</span><span data-content-lang="en" lang="en">6.1 Surface tension and wetting</span></a></li>
+    <li class="nsub"><a href="#s6-2"><span data-content-lang="zh" lang="zh-TW">6.2 Gibbs 吸附式與 Traube 規則</span><span data-content-lang="en" lang="en">6.2 Gibbs equation and Traube's rule</span></a></li>
+    <li class="nsub"><a href="#s6-3"><span data-content-lang="zh" lang="zh-TW">6.3 界面活性劑分類</span><span data-content-lang="en" lang="en">6.3 Surfactant classification</span></a></li>
+    <li class="nsub"><a href="#s6-4"><span data-content-lang="zh" lang="zh-TW">6.4 微胞、CMC 與相轉移溫度</span><span data-content-lang="en" lang="en">6.4 Micelles, CMC, and phase transitions</span></a></li>
+    <li class="nsub"><a href="#s6-5"><span data-content-lang="zh" lang="zh-TW">6.5 微胞助溶與微脂體</span><span data-content-lang="en" lang="en">6.5 Micellar solubilization and liposomes</span></a></li>
+    <li class="nsub"><a href="#s6-6"><span data-content-lang="zh" lang="zh-TW">6.6 親水親油平衡（HLB）</span><span data-content-lang="en" lang="en">6.6 Hydrophilic-lipophilic balance (HLB)</span></a></li>
+    <li class="ns"><span data-content-lang="zh" lang="zh-TW">章末整理</span><span data-content-lang="en" lang="en">Wrap-up</span></li>
+    <li><a href="#summary"><span data-content-lang="zh" lang="zh-TW">本章摘要</span><span data-content-lang="en" lang="en">Summary</span></a></li>
+    <li><a href="#common-mistakes"><span data-content-lang="zh" lang="zh-TW">常見錯誤</span><span data-content-lang="en" lang="en">Common mistakes</span></a></li>
+    <li><a href="#self-check"><span data-content-lang="zh" lang="zh-TW">自我檢測</span><span data-content-lang="en" lang="en">Self-check</span></a></li>
+    <li><a href="#extras"><span data-content-lang="zh" lang="zh-TW">延伸閱讀</span><span data-content-lang="en" lang="en">Further reading</span></a></li>
+  </ul>
+  <div class="sidebar-tools"><button type="button" data-action="toggle-theme" aria-label="切換深色或淺色模式">切換顯示主題</button></div>
+</nav>
+
+<main class="chapter-page" data-chapter-title="界面活性劑" data-prev-href="ch05_micromeritics_zh.html" data-prev-label="微粉學" data-next-href="ch07_lyophobic_colloids_zh.html" data-next-label="疏液膠體與凝膠">
+  <header class="chapter-header">
+    <div class="tag">Ch 6 · lecture Ch 5</div>
+    <h1><span data-content-lang="zh" lang="zh-TW">界面活性劑</span><span data-content-lang="en" lang="en">Surfactants</span></h1>
+    <p class="chapter-subtitle" lang="en">Pharmaceutics I · Liaw 2024 · PDF pp. 61–93</p>
+    <div class="chapter-meta" data-display-group="source"><span>Pharmaceutics I</span><span>廖嘉鴻 (Liaw)</span><span>pp. 61–93</span></div>
+  </header>
+
+  <section id="preview">
+    <h2><span data-content-lang="zh" lang="zh-TW">本章預覽</span><span data-content-lang="en" lang="en">Chapter preview</span></h2>
+    <div class="chapter-preview" data-display-group="orientation">
+      <h3><span data-content-lang="zh" lang="zh-TW">核心問題</span><span data-content-lang="en" lang="en">Core question</span></h3>
+      <div class="core-question">
+        <span data-content-lang="zh" lang="zh-TW">低濃度溶質如何改變液體表面張力？界面活性劑如何分類、聚集形成微胞，並透過 HLB 指導乳化與助溶配方？</span>
+        <span data-content-lang="en" lang="en">How do solutes change surface tension at low concentrations, how are surfactants classified and assembled into micelles, and how does HLB guide emulsification and solubilization?</span>
+      </div>
+      <h3><span data-content-lang="zh" lang="zh-TW">學習目標</span><span data-content-lang="en" lang="en">Objectives</span></h3>
+      <ol class="learning-objectives">
+        <li><span data-content-lang="zh" lang="zh-TW">理解表面張力成因、潤濕角、Young–Dupré 式及臨界表面張力 $\gamma_c$ 的物理意義。</span><span data-content-lang="en" lang="en">Understand the origins of surface tension, contact angle, the Young–Dupré equation, and critical surface tension $\gamma_c$.</span></li>
+        <li><span data-content-lang="zh" lang="zh-TW">運用 Gibbs 吸附式判定正負吸附，並說明同系物鏈長之 Traube 規則。</span><span data-content-lang="en" lang="en">Apply the Gibbs adsorption equation for positive/negative adsorption and explain Traube's rule across homologs.</span></li>
+        <li><span data-content-lang="zh" lang="zh-TW">掌握界面活性劑的功能與結構分類，辨析陰離子、陽離子、兩性與非離子（含 Span/Tween）系統。</span><span data-content-lang="en" lang="en">Master functional and structural surfactant classifications: anionic, cationic, ampholytic, and nonionic (including Span/Tween).</span></li>
+        <li><span data-content-lang="zh" lang="zh-TW">解析微胞形成、CMC 點物性突變、Krafft 點、濁點及微胞助溶與微脂體載藥機制。</span><span data-content-lang="en" lang="en">Analyze micelle formation, abrupt property transitions at CMC, Krafft point, cloud point, micellar solubilization, and liposomes.</span></li>
+        <li><span data-content-lang="zh" lang="zh-TW">熟練三種 HLB 計算方法（皂化值法、基團加和法、混合加權法），並對應藥學用途區間。</span><span data-content-lang="en" lang="en">Perform three HLB calculations (saponification, group numbers, blend weighting) and map them to pharmaceutical applications.</span></li>
+      </ol>
+      <div class="callout-warn prerequisite"><strong><span data-content-lang="zh" lang="zh-TW">先備知識</span><span data-content-lang="en" lang="en">Prerequisites</span></strong><br>
+        <span data-content-lang="zh" lang="zh-TW">需具備溶液濃度、相界面與熱力學基本概念；第 4 章固體表面吸附概念有助於理解 Gibbs 界面過量。</span>
+        <span data-content-lang="en" lang="en">Basic knowledge of solution concentration, phase interfaces, and thermodynamics is required; Chapter 4 adsorption helps understand Gibbs surface excess.</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="s6-1">
+    <h2><span data-content-lang="zh" lang="zh-TW">6.1 表面張力與潤濕</span><span data-content-lang="en" lang="en">6.1 Surface tension and wetting</span></h2>
+    <div class="section-keypoints" data-display-group="keypoints"><strong><i data-lucide="key-round" class="course-icon" aria-hidden="true"></i> <span data-content-lang="zh" lang="zh-TW">本節重點</span><span data-content-lang="en" lang="en">Key points</span></strong>
+      <span>① <span data-content-lang="zh" lang="zh-TW">液體界面分子受力不平衡，產生表面張力</span><span data-content-lang="en" lang="en">Unbalanced forces on surface molecules generate surface tension</span></span>
+      <span>② <span data-content-lang="zh" lang="zh-TW">接觸角 $\theta$ 與 Young–Dupré 式定量描述固體潤濕</span><span data-content-lang="en" lang="en">Contact angle $\theta$ and Young–Dupré equation quantify solid wetting</span></span>
+      <span>③ <span data-content-lang="zh" lang="zh-TW">臨界表面張力 $\gamma_c$ 愈高表示固體極性愈強</span><span data-content-lang="en" lang="en">Higher critical surface tension $\gamma_c$ indicates a more polar solid</span></span>
+    </div>
+    <p><span data-content-lang="zh" lang="zh-TW">液體內部分子受各方向均勻吸引，而表面附近的分子受到朝向液相內部的淨吸引力，此受力不平衡是<strong>表面張力（surface tension）</strong>與<strong>界面張力（interfacial tension）</strong>的根本成因。</span><span data-content-lang="en" lang="en">Molecules in bulk liquid experience uniform attraction, whereas surface molecules experience a net inward pull—this unbalanced force is the fundamental origin of <strong>surface tension</strong> and <strong>interfacial tension</strong>.</span></p>
+    <figure class="figure" data-display-group="visual">
+      <img src="../../pages/slides/fig_ch06-p062-1_c.png" alt="講義 p.62：液面分子受力不平衡與表面張力。" width="646" height="936" loading="eager" decoding="async">
+      <figcaption><span data-content-lang="zh" lang="zh-TW"><strong>圖 6.1</strong>（講義 p.62）液面分子受力不平衡與表面張力。</span><span data-content-lang="en" lang="en"><strong>Fig. 6.1</strong> (lecture p.62) Unbalanced surface forces and surface tension.</span></figcaption>
+    </figure>
+    <figure class="figure" data-display-group="visual">
+      <img src="../../pages/slides/fig_ch06-p063-d1_c.png" alt="講義 p.63：Young–Dupré 潤濕與接觸角。" width="1584" height="537" loading="lazy" decoding="async">
+      <figcaption><span data-content-lang="zh" lang="zh-TW"><strong>圖 6.2</strong>（講義 p.63）Young–Dupré 潤濕與接觸角。</span><span data-content-lang="en" lang="en"><strong>Fig. 6.2</strong> (lecture p.63) Young–Dupré wetting and contact angle.</span></figcaption>
+    </figure>
+    <figure class="figure" data-display-group="visual">
+      <img src="../../pages/slides/fig_ch06-p064-1_c.png" alt="講義 p.64：臨界表面張力 $\gamma_c$ 與完全鋪展。" width="806" height="865" loading="lazy" decoding="async">
+      <figcaption><span data-content-lang="zh" lang="zh-TW"><strong>圖 6.3</strong>（講義 p.64）臨界表面張力 $\gamma_c$ 與完全鋪展。</span><span data-content-lang="en" lang="en"><strong>Fig. 6.3</strong> (lecture p.64) Critical surface tension $\gamma_c$ and complete spreading.</span></figcaption>
+    </figure>
+    <figure class="figure" data-display-group="visual">
+      <img src="../../pages/slides/fig_ch06-p064-2_c.png" alt="講義 p.64：臨界表面張力 $\gamma_c$ 與完全鋪展。" width="716" height="531" loading="lazy" decoding="async">
+      <figcaption><span data-content-lang="zh" lang="zh-TW"><strong>圖 6.4</strong>（講義 p.64）臨界表面張力 $\gamma_c$ 與完全鋪展。</span><span data-content-lang="en" lang="en"><strong>Fig. 6.4</strong> (lecture p.64) Critical surface tension $\gamma_c$ and complete spreading.</span></figcaption>
+    </figure>
+
+    <ul class="content">
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>表面張力定義</strong>：破壞液體表面所需的單位長度力（$\mathrm{dyne/cm}$）；或每擴展一單位表面積所需的能量（$\mathrm{erg/cm^2}$）。兩單位等價：$\mathrm{erg/cm^2 = dyne\cdot cm/cm^2 = dyne/cm}$。</span><span data-content-lang="en" lang="en"><strong>Surface tension definition</strong>: force per unit length required to break a surface ($\mathrm{dyne/cm}$); or energy required to expand a surface by one area unit ($\mathrm{erg/cm^2}$). Equivalently: $\mathrm{erg/cm^2 = dyne\cdot cm/cm^2 = dyne/cm}$.</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>界面張力</strong>：通常表面張力指空氣與液體間的張力；兩互不相溶相（如油與水）之間的張力則稱為界面張力。</span><span data-content-lang="en" lang="en"><strong>Interfacial tension</strong>: surface tension typically denotes air–liquid tension; tension between two immiscible phases (e.g. oil–water) is called interfacial tension.</span></li>
+    </ul>
+    <p><span data-content-lang="zh" lang="zh-TW"><strong>潤濕（wetting）</strong>是液體物質覆蓋或鋪展在固體可用表面上的現象。三相平衡時的潤濕關係由 <strong>Young–Dupré 方程式</strong>描述。</span><span data-content-lang="en" lang="en"><strong>Wetting</strong> is the phenomenon of a liquid covering or spreading on the available surface of a solid. The three-phase equilibrium is described by the <strong>Young–Dupré equation</strong>.</span></p>
+    <div class="formula-card" data-display-group="formula">
+      <div class="formula-label"><span data-content-lang="zh" lang="zh-TW">Young–Dupré 方程式（講義 p.63）</span><span data-content-lang="en" lang="en">Young–Dupré equation (lecture p.63)</span></div>
+      <div class="eq">$$\gamma_{\mathrm{LA}}\cos\theta = \gamma_{\mathrm{SA}} - \gamma_{\mathrm{SL}}$$</div>
+      <div class="formula-note"><span data-content-lang="zh" lang="zh-TW">$\gamma_{\mathrm{LA}}$：液–氣界面張力；$\gamma_{\mathrm{SA}}$：固–氣界面張力；$\gamma_{\mathrm{SL}}$：固–液界面張力；$\theta$：接觸角（contact angle）。</span><span data-content-lang="en" lang="en">$\gamma_{\mathrm{LA}}$: liquid–air tension; $\gamma_{\mathrm{SA}}$: solid–air tension; $\gamma_{\mathrm{SL}}$: solid–liquid tension; $\theta$: contact angle.</span></div>
+    </div>
+    <ul class="content">
+      <li><span data-content-lang="zh" lang="zh-TW">$\theta = 0^\circ$（$\cos\theta = 1$）：完全潤濕（complete wetting / spread completely）。</span><span data-content-lang="en" lang="en">$\theta = 0^\circ$ ($\cos\theta = 1$): complete wetting / complete spreading.</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW">$\theta < 90^\circ$（$\cos\theta > 0$）：良好潤濕（good wetting）。</span><span data-content-lang="en" lang="en">$\theta < 90^\circ$ ($\cos\theta > 0$): good wetting.</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW">$\theta = 180^\circ$（$\cos\theta = -1$）：幾乎不潤濕（insignificant wetting）。</span><span data-content-lang="en" lang="en">$\theta = 180^\circ$ ($\cos\theta = -1$): insignificant wetting.</span></li>
+    </ul>
+    <p><span data-content-lang="zh" lang="zh-TW"><strong>臨界表面張力（critical surface tension, $\gamma_c$）</strong>是固體的固有表面特徵。當液體表面張力小於等於 $\gamma_c$ 時，接觸角 $\theta = 0^\circ$，液體可完全鋪展。</span><span data-content-lang="en" lang="en">The <strong>critical surface tension ($\gamma_c$)</strong> is a characteristic solid property. When liquid surface tension is $\le \gamma_c$, $\theta = 0^\circ$, producing complete spreading.</span></p>
+    <div class="formula-card" data-display-group="formula">
+      <div class="formula-label"><span data-content-lang="zh" lang="zh-TW">臨界表面張力經驗關係（講義 p.64）</span><span data-content-lang="en" lang="en">Critical surface tension empirical relation (lecture p.64)</span></div>
+      <div class="eq">$$\cos\theta = a - b\gamma_{\mathrm{LA}}$$</div>
+      <div class="formula-note"><span data-content-lang="zh" lang="zh-TW">外推至 $\cos\theta = 1$ 所對應的張力即為 $\gamma_c$。固體的 $\gamma_c$ 愈大，代表固體表面極性愈強（more polar）。</span><span data-content-lang="en" lang="en">Extrapolating to $\cos\theta = 1$ yields $\gamma_c$. A higher $\gamma_c$ value signifies a more polar solid surface.</span></div>
+    </div>
+  </section>
+
+  <section id="s6-2">
+    <h2><span data-content-lang="zh" lang="zh-TW">6.2 Gibbs 吸附式與 Traube 規則</span><span data-content-lang="en" lang="en">6.2 Gibbs equation and Traube's rule</span></h2>
+    <div class="section-keypoints" data-display-group="keypoints"><strong><i data-lucide="key-round" class="course-icon" aria-hidden="true"></i> <span data-content-lang="zh" lang="zh-TW">本節重點</span><span data-content-lang="en" lang="en">Key points</span></strong>
+      <span>① <span data-content-lang="zh" lang="zh-TW">Gibbs 式連結表面張力斜率 $d\gamma/dc$ 與界面過量 $\Gamma$</span><span data-content-lang="en" lang="en">Gibbs equation links surface tension slope $d\gamma/dc$ to surface excess $\Gamma$</span></span>
+      <span>② <span data-content-lang="zh" lang="zh-TW">$d\gamma/dc < 0$ 為正吸附，界面活性劑在表面富集</span><span data-content-lang="en" lang="en">$d\gamma/dc < 0$ denotes positive adsorption, accumulating solute at the surface</span></span>
+      <span>③ <span data-content-lang="zh" lang="zh-TW">Traube 規則：同系物每增一 $-\mathrm{CH}_2-$，降張力所需濃度降為約三分之一</span><span data-content-lang="en" lang="en">Traube's rule: each added $-\mathrm{CH}_2-$ in a homologous series lowers the required concentration threefold</span></span>
+    </div>
+    <p><span data-content-lang="zh" lang="zh-TW"><strong>Gibbs 吸附方程式（Gibbs adsorption equation）</strong>定量描述溶質在界面或表面處相對於體相濃度的過量累積量，即<strong>界面過量濃度（surface excess concentration, $\Gamma$）</strong>。</span><span data-content-lang="en" lang="en">The <strong>Gibbs adsorption equation</strong> quantitatively expresses the excess solute concentration at an interface relative to the bulk solution, known as <strong>surface excess concentration ($\Gamma$)</strong>.</span></p>
+    <div class="formula-card" data-display-group="formula">
+      <div class="formula-label"><span data-content-lang="zh" lang="zh-TW">Gibbs 吸附方程式（講義 p.65）</span><span data-content-lang="en" lang="en">Gibbs adsorption equation (lecture p.65)</span></div>
+      <div class="eq">$$\Gamma = -\frac{c}{RT}\frac{d\gamma}{dc} = -\frac{1}{RT}\frac{d\gamma}{d\ln c}$$</div>
+      <div class="formula-note"><span data-content-lang="zh" lang="zh-TW">$\Gamma$：溶質界面過量濃度（$\mathrm{mol/cm^2}$）；$c$：溶質體相濃度（$\mathrm{mol/cm^3}$）；$R = 8.314\times 10^7\ \mathrm{erg/(mol\cdot K)}$；$T$：絕對溫度（$\mathrm{K}$）；$\gamma$：表面張力（$\mathrm{dyne/cm}$）；$d\gamma/dc$：表面張力隨體相濃度變化率。</span><span data-content-lang="en" lang="en">$\Gamma$: surface excess concentration of solute ($\mathrm{mol/cm^2}$); $c$: bulk concentration ($\mathrm{mol/cm^3}$); $R = 8.314\times 10^7\ \mathrm{erg/(mol\cdot K)}$; $T$: absolute temperature ($\mathrm{K}$); $\gamma$: surface tension ($\mathrm{dyne/cm}$); $d\gamma/dc$: rate of surface tension change with bulk concentration.</span></div>
+    </div>
+    <p><span data-content-lang="zh" lang="zh-TW">依據 $\gamma$ 對 $\ln c$ 的曲線關係，講義將溶質分為三類行為：</span><span data-content-lang="en" lang="en">Based on $\gamma$ versus $\ln c$ curves, the lecture categorizes solute behaviors into three types:</span></p>
+    <ul class="content">
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>Type I（無機鹽類, inorganic salts）</strong>：$d\gamma/dc > 0 \Rightarrow \Gamma < 0$，發生<strong>負吸附（negative adsorption / desorption）</strong>，表面張力隨濃度微幅上升，溶質在界面濃度低於內部。</span><span data-content-lang="en" lang="en"><strong>Type I (inorganic salts)</strong>: $d\gamma/dc > 0 \Rightarrow \Gamma < 0$, giving <strong>negative adsorption (desorption)</strong>; surface tension rises slightly, and interface concentration is lower than bulk.</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>Type II（醇類, alcohols）</strong>：$d\gamma/dc < 0 \Rightarrow \Gamma > 0$，發生<strong>正吸附（positive adsorption）</strong>，表面張力隨濃度平緩持續下降。</span><span data-content-lang="en" lang="en"><strong>Type II (alcohols)</strong>: $d\gamma/dc < 0 \Rightarrow \Gamma > 0$, giving <strong>positive adsorption</strong>; surface tension decreases moderately and continuously with concentration.</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>Type III（界面活性劑, surfactants）</strong>：$d\gamma/dc < 0 \Rightarrow \Gamma > 0$，在極低濃度下表面張力即劇烈陡降，達到臨界膠束濃度（CMC）後曲線轉為平坦恆定。</span><span data-content-lang="en" lang="en"><strong>Type III (surfactants)</strong>: $d\gamma/dc < 0 \Rightarrow \Gamma > 0$, causing a steep drop in surface tension at very low concentrations, leveling off into a plateau at the CMC.</span></li>
+    </ul>
+    <p><span data-content-lang="zh" lang="zh-TW"><strong>Traube 規則（Traube's rule）</strong>指出：在稀水溶液中，同系物分子每增加一個 $-\mathrm{CH}_2-$ 碳氫基團，使水溶液表面張力降低相同程度所需的莫耳濃度約降低 3 倍（降為原本的 $1/3$）。</span><span data-content-lang="en" lang="en"><strong>Traube's rule</strong> states that in dilute aqueous solutions of a homologous series, each additional $-\mathrm{CH}_2-$ group lowers the molar concentration required to produce an equal decrease in water surface tension by approximately threefold (to $1/3$).</span></p>
+    <ul class="content">
+      <li><span data-content-lang="zh" lang="zh-TW">乙醇（$\mathrm{CH_3CH_2OH}$）：$2.03\ \mathrm{mol/L}$（使 $20^\circ\mathrm{C}$ 水表面張力自 73 降至 $50\ \mathrm{dyne/cm}$）</span><span data-content-lang="en" lang="en">Ethanol ($\mathrm{CH_3CH_2OH}$): $2.03\ \mathrm{mol/L}$ (lowering water $\gamma$ at $20^\circ\mathrm{C}$ from 73 to $50\ \mathrm{dyne/cm}$)</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW">正丙醇（$\mathrm{CH_3CH_2CH_2OH}$）：$0.60\ \mathrm{mol/L}$（約為乙醇的 $1/3$）</span><span data-content-lang="en" lang="en">1-Propanol ($\mathrm{CH_3CH_2CH_2OH}$): $0.60\ \mathrm{mol/L}$ (~$1/3$ of ethanol)</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW">正丁醇（$\mathrm{CH_3(CH_2)_2CH_2OH}$）：$0.18\ \mathrm{mol/L}$（約為丙醇的 $1/3$）</span><span data-content-lang="en" lang="en">1-Butanol ($\mathrm{CH_3(CH_2)_2CH_2OH}$): $0.18\ \mathrm{mol/L}$ (~$1/3$ of propanol)</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW">正戊醇（$\mathrm{CH_3(CH_2)_3CH_2OH}$）：$0.06\ \mathrm{mol/L}$（約為丁醇的 $1/3$）</span><span data-content-lang="en" lang="en">1-Pentanol ($\mathrm{CH_3(CH_2)_3CH_2OH}$): $0.06\ \mathrm{mol/L}$ (~$1/3$ of butanol)</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW">正己醇（$\mathrm{CH_3(CH_2)_4CH_2OH}$）：$0.02\ \mathrm{mol/L}$（約為戊醇的 $1/3$）</span><span data-content-lang="en" lang="en">1-Hexanol ($\mathrm{CH_3(CH_2)_4CH_2OH}$): $0.02\ \mathrm{mol/L}$ (~$1/3$ of pentanol)</span></li>
+    </ul>
+    <details class="example">
+      <summary><span data-content-lang="zh" lang="zh-TW">例：Traube 規則數列驗證</span><span data-content-lang="en" lang="en">Example: Traube rule series verification</span></summary>
+      <p><span data-content-lang="zh" lang="zh-TW">數列 $2.03 \to 0.60 \to 0.18 \to 0.06 \to 0.02$ 中，相鄰濃度比值分別為 $3.38$、$3.33$、$3.00$、$3.00$，平均約為 3 倍，驗證了疏水碳鏈增長顯著提升界面吸附能力的規律。</span><span data-content-lang="en" lang="en">In the series $2.03 \to 0.60 \to 0.18 \to 0.06 \to 0.02$, consecutive concentration ratios are $3.38$, $3.33$, $3.00$, and $3.00$ (average ~3), confirming that hydrophobic chain extension enhances surface activity.</span></p>
+    </details>
+  </section>
+
+  <section id="s6-3">
+    <h2><span data-content-lang="zh" lang="zh-TW">6.3 界面活性劑分類</span><span data-content-lang="en" lang="en">6.3 Surfactant classification</span></h2>
+    <div class="section-keypoints" data-display-group="keypoints"><strong><i data-lucide="key-round" class="course-icon" aria-hidden="true"></i> <span data-content-lang="zh" lang="zh-TW">本節重點</span><span data-content-lang="en" lang="en">Key points</span></strong>
+      <span>① <span data-content-lang="zh" lang="zh-TW">界面活性劑具疏水碳氫鏈與親水極性基之兩親結構</span><span data-content-lang="en" lang="en">Surfactants possess amphiphilic structures with hydrophobic tails and polar heads</span></span>
+      <span>② <span data-content-lang="zh" lang="zh-TW">功能涵蓋潤濕、清潔、乳化、助溶、分散與消泡等八大類</span><span data-content-lang="en" lang="en">Eight functional categories include wetting, detergent, emulsifier, solubilizer, and antifoam</span></span>
+      <span>③ <span data-content-lang="zh" lang="zh-TW">結構分為陰離子、陽離子、兩性與非離子四大系統</span><span data-content-lang="en" lang="en">Four structural systems: anionic, cationic, ampholytic, and nonionic</span></span>
+    </div>
+    <p><span data-content-lang="zh" lang="zh-TW"><strong>界面活性劑（surfactant / surface active agent）</strong>是指在微量濃度下即可顯著改變（降低）表面與界面張力的物質。</span><span data-content-lang="en" lang="en">A <strong>surfactant (surface active agent)</strong> is a substance that markedly modifies (reduces) surface and interfacial tensions at very low concentrations.</span></p>
+    <figure class="figure" data-display-group="visual">
+      <img src="../../pages/slides/fig_ch06-p072-1_c.png" alt="講義 p.72：陰離子磺醯化物結構。" width="971" height="588" loading="lazy" decoding="async">
+      <figcaption><span data-content-lang="zh" lang="zh-TW"><strong>圖 6.5</strong>（講義 p.72）陰離子磺醯化物結構。</span><span data-content-lang="en" lang="en"><strong>Fig. 6.5</strong> (lecture p.72) Anionic sulfonyl surfactant structure.</span></figcaption>
+    </figure>
+    <figure class="figure" data-display-group="visual">
+      <img src="../../pages/slides/fig_ch06-p073-1_c.png" alt="講義 p.73：陽離子界面活性劑（invert soap）結構。" width="674" height="384" loading="lazy" decoding="async">
+      <figcaption><span data-content-lang="zh" lang="zh-TW"><strong>圖 6.6</strong>（講義 p.73）陽離子界面活性劑（invert soap）結構。</span><span data-content-lang="en" lang="en"><strong>Fig. 6.6</strong> (lecture p.73) Cationic surfactant (invert soap) structure.</span></figcaption>
+    </figure>
+    <figure class="figure" data-display-group="visual">
+      <img src="../../pages/slides/fig_ch06-p074-d1_c.png" alt="講義 p.74：兩性 dodecyl-$\beta$-alanine 與非離子骨架。" width="1536" height="366" loading="lazy" decoding="async">
+      <figcaption><span data-content-lang="zh" lang="zh-TW"><strong>圖 6.7</strong>（講義 p.74）兩性 dodecyl-$\beta$-alanine 與非離子骨架。</span><span data-content-lang="en" lang="en"><strong>Fig. 6.7</strong> (lecture p.74) Ampholytic dodecyl-$\beta$-alanine and nonionic backbone.</span></figcaption>
+    </figure>
+    <figure class="figure" data-display-group="visual">
+      <img src="../../pages/slides/fig_ch06-p075-1_c.png" alt="講義 p.75：脂肪酸與醇形成非離子酯。" width="1221" height="254" loading="lazy" decoding="async">
+      <figcaption><span data-content-lang="zh" lang="zh-TW"><strong>圖 6.8</strong>（講義 p.75）脂肪酸與醇形成非離子酯。</span><span data-content-lang="en" lang="en"><strong>Fig. 6.8</strong> (lecture p.75) Nonionic ester from fatty acid and alcohol.</span></figcaption>
+    </figure>
+    <figure class="figure" data-display-group="visual">
+      <img src="../../pages/slides/fig_ch06-p077-d1_c.png" alt="講義 p.77：失水山梨醇脂肪酸酯（Span 骨架）。" width="1574" height="548" loading="lazy" decoding="async">
+      <figcaption><span data-content-lang="zh" lang="zh-TW"><strong>圖 6.9</strong>（講義 p.77）失水山梨醇脂肪酸酯（Span 骨架）。</span><span data-content-lang="en" lang="en"><strong>Fig. 6.9</strong> (lecture p.77) Sorbitan fatty-acid ester (Span backbone).</span></figcaption>
+    </figure>
+    <figure class="figure" data-display-group="visual">
+      <img src="../../pages/slides/fig_ch06-p078-d1_c.png" alt="講義 p.78：Span 系列結構。" width="1505" height="312" loading="lazy" decoding="async">
+      <figcaption><span data-content-lang="zh" lang="zh-TW"><strong>圖 6.10</strong>（講義 p.78）Span 系列結構。</span><span data-content-lang="en" lang="en"><strong>Fig. 6.10</strong> (lecture p.78) Span series structures.</span></figcaption>
+    </figure>
+
+    <h3><span data-content-lang="zh" lang="zh-TW">功能分類（8 大藥學功能）</span><span data-content-lang="en" lang="en">Functional classification (8 pharmaceutical functions)</span></h3>
+    <ul class="content">
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>潤濕劑（wetting agent）</strong>：降低接觸角，促進液體在固體表面鋪展。</span><span data-content-lang="en" lang="en"><strong>Wetting agent</strong>: lowers contact angle, promoting liquid spreading on solids.</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>清潔劑（detergent）</strong>：去污、洗滌與界面去垢。</span><span data-content-lang="en" lang="en"><strong>Detergent</strong>: cleansing, washing, and surface dirt removal.</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>乳化劑（emulsifying agent）</strong>：穩定互不相溶相形成乳劑（O/W 或 W/O）。</span><span data-content-lang="en" lang="en"><strong>Emulsifying agent</strong>: stabilizes immiscible phases to form emulsions (O/W or W/O).</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>破乳劑（demulsifying agent）</strong>：破壞乳劑穩定性促使分相。</span><span data-content-lang="en" lang="en"><strong>Demulsifying agent</strong>: breaks emulsion stability to promote phase separation.</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>助溶劑／可溶化劑（solubilizing agent）</strong>：形成微胞增進難溶性藥物溶解度。</span><span data-content-lang="en" lang="en"><strong>Solubilizing agent</strong>: forms micelles to enhance poorly soluble drug solubility.</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>分散、懸浮、抗絮凝、膠溶劑（dispersing, suspending, deflocculating, peptizing agent）</strong>：維持顆粒分散與懸浮穩定。</span><span data-content-lang="en" lang="en"><strong>Dispersing, suspending, deflocculating, peptizing agent</strong>: maintains particle dispersion and suspension stability.</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>起泡劑（foaming agent）</strong>：促進氣–液界面泡沫生成與穩定。</span><span data-content-lang="en" lang="en"><strong>Foaming agent</strong>: promotes foam formation and stability at air–liquid interfaces.</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>消泡劑（antifoaming agent）</strong>：破壞泡沫薄膜抑制或消除泡沫。</span><span data-content-lang="en" lang="en"><strong>Antifoaming agent</strong>: ruptures foam lamellae to suppress or eliminate foaming.</span></li>
+    </ul>
+    <h3><span data-content-lang="zh" lang="zh-TW">結構分類（依親水基電荷）</span><span data-content-lang="en" lang="en">Structural classification (by hydrophilic headgroup charge)</span></h3>
+    <p><span data-content-lang="zh" lang="zh-TW">界面活性劑分子由<strong>疏水基團（hydrophobic portion）</strong>（碳氫長鏈）與<strong>親水基團（hydrophilic portion）</strong>（離子基或具強偶極矩的極性基團，如 $-\mathrm{OH}$、$-\mathrm{C=O}$、$-\mathrm{COOH}$ 等）兩部分組成。</span><span data-content-lang="en" lang="en">Surfactant molecules consist of a <strong>hydrophobic portion</strong> (hydrocarbon tail) and a <strong>hydrophilic portion</strong> (ionic groups or polar functional groups with strong dipoles such as $-\mathrm{OH}$, $-\mathrm{C=O}$, $-\mathrm{COOH}$).</span></p>
+    <ul class="content">
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>1. 陰離子型界面活性劑（Anionic surfactants）</strong>：親水頭基解離帶負電荷。
+        <ul style="margin-top:0.4rem;">
+          <li><strong>肥皂類（Soaps, $\mathrm{R-COO^- M^+}$）</strong>：
+            <ul style="margin-top:0.2rem;">
+              <li><em>可溶性鹼金屬皂（Soluble / alkali soap, O/W 型）</em>：脂肪酸與鹼金屬鹽（$\mathrm{CH_3(CH_2)_nCOO^-M^+}$）。脂肪酸含月桂酸（lauric acid, $n=10$）、肉豆蔻酸（myristic acid, $n=12$）、棕櫚酸（palmitic acid, $n=14$）、硬脂酸（stearic acid, $n=16$）、油酸（oleic acid, $n=16$ 不飽和）。鈉鹽形成<strong>硬皂（hard soap）</strong>，用於瀉劑（laxative）或衛浴皂（toilet soap）；鉀鹽形成<strong>軟皂（soft soap）</strong>。</li>
+              <li><em>不溶性金屬皂（Insoluble / metal soap, W/O 型）</em>：$\mathrm{C}_{12}\sim\mathrm{C}_{18}$ 脂肪酸結合多價金屬（$\mathrm{Ca, Mg, Al, Zn}$）。</li>
+              <li><em>有機胺皂（Organic amine soap, O/W 型）</em>：脂肪酸（硬脂酸、油酸）與有機胺（三乙醇胺 triethanolamine）反應生成，如油酸三乙醇胺（triethanolamine oleate），常用於洗髮精（shampoo）與化粧品（cosmetics）。</li>
+            </ul>
+          </li>
+          <li><strong>磺醯化物（Sulfonyl compounds, $\mathrm{R-SO}_3^-\mathrm{M}^+$）</strong>：脂肪酸或脂肪醇經磺醯化（sulfonylation）與鹼中和製得。例如：二辛基磺基琥珀酸鈉（dioctyl sodium sulfosuccinate / docusate sodium，作為軟便劑 fecal softener）、十二烷基苯磺酸鈉（sodium dodecylbenzene sulfonate，作為清潔皂 detergent soap）。</li>
+          <li><strong>硫酸鹽化合物（Sulfate compounds, $\mathrm{R-OSO}_3^-\mathrm{M}^+$）</strong>：如十二烷基硫酸鈉（sodium lauryl sulfate, SLS）。</li>
+        </ul>
+      </span><span data-content-lang="en" lang="en"><strong>1. Anionic surfactants</strong>: hydrophilic head dissociates into anions.
+        <ul style="margin-top:0.4rem;">
+          <li><strong>Soaps ($\mathrm{R-COO^- M^+}$)</strong>:
+            <ul style="margin-top:0.2rem;">
+              <li><em>Soluble / alkali soaps (O/W type)</em>: fatty acids with alkali salts ($\mathrm{CH_3(CH_2)_nCOO^-M^+}$). Fatty acids include lauric ($n=10$), myristic ($n=12$), palmitic ($n=14$), stearic ($n=16$), oleic ($n=16$). Sodium yields <strong>hard soap</strong> (laxative, toilet soap); potassium yields <strong>soft soap</strong>.</li>
+              <li><em>Insoluble / metal soaps (W/O type)</em>: $\mathrm{C}_{12}\sim\mathrm{C}_{18}$ fatty acids with polyvalent metals ($\mathrm{Ca, Mg, Al, Zn}$).</li>
+              <li><em>Organic amine soaps (O/W type)</em>: fatty acid + triethanolamine (e.g. triethanolamine oleate) used in shampoos and cosmetics.</li>
+            </ul>
+          </li>
+          <li><strong>Sulfonyl compounds ($\mathrm{R-SO}_3^-\mathrm{M}^+$)</strong>: derived from fatty acid/alcohol via sulfonylation and alkali neutralization. E.g., dioctyl sodium sulfosuccinate (fecal softener) and sodium dodecylbenzene sulfonate (detergent soap).</li>
+          <li><strong>Sulfate compounds ($\mathrm{R-OSO}_3^-\mathrm{M}^+$)</strong>: e.g. sodium lauryl sulfate (SLS).</li>
+        </ul>
+      </span></li>
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>2. 陽離子型界面活性劑（Cationic surfactants / Invert soap, O/W 型）</strong>：親水頭基帶正電荷。
+        <ul style="margin-top:0.4rem;">
+          <li><strong>抑菌／殺菌機制</strong>：透過陽離子交換與微生物細胞壁及細胞膜上的 $-\mathrm{COOH}$ 結合，破壞細胞膜導致溶菌（lysis），具抑菌活性（bacteriostatic activity）。</li>
+          <li><strong>季銨鹽化合物（Quaternary ammonium compounds）</strong>：如氯化鯨蠟基吡啶（cetylpyridinium chloride, CPC）、氯化苯甲烴銨（benzalkonium chloride, BAC）。</li>
+        </ul>
+      </span><span data-content-lang="en" lang="en"><strong>2. Cationic surfactants (invert soap, O/W type)</strong>: hydrophilic head bears a positive charge.
+        <ul style="margin-top:0.4rem;">
+          <li><strong>Antimicrobial mechanism</strong>: binds via cation exchange to $-\mathrm{COOH}$ groups on microbial cell walls and membranes, causing lysis and bacteriostatic activity.</li>
+          <li><strong>Quaternary ammonium compounds</strong>: e.g. cetylpyridinium chloride (CPC) and benzalkonium chloride (BAC).</li>
+        </ul>
+      </span></li>
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>3. 兩性型界面活性劑（Ampholytic / amphoteric surfactants）</strong>：分子同時具有正負電荷基團。講義代表例：十二烷基-$\beta$-丙胺酸（dodecyl-$\beta$-alanine, $\mathrm{CH_3(CH_2)_{11}N^+H_2CH_2CH_2COO^-}$）。</span><span data-content-lang="en" lang="en"><strong>3. Ampholytic surfactants</strong>: contain both positive and negative functional groups. Lecture representative example: dodecyl-$\beta$-alanine ($\mathrm{CH_3(CH_2)_{11}N^+H_2CH_2CH_2COO^-}$).</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>4. 非離子型界面活性劑（Nonionic surfactants）</strong>：在水中不解離成離子，親水基為 $-\mathrm{OH}$、$-\mathrm{CH_2-O-CH_2-}$、$-\mathrm{CH_2CH_2O-}$。
+        <ul style="margin-top:0.4rem;">
+          <li><strong>高級醇類（Alcohols, $\mathrm{R-OH}$）</strong>：膽固醇（cholesterol）、鯨蠟醇（cetanol / cetyl alcohol, $\mathrm{CH_3(CH_2)_{14}CH_2OH}$）、硬脂醇（stearyl alcohol, $\mathrm{CH_3(CH_2)_{16}CH_2OH}$）。</li>
+          <li><strong>脂肪酸酯類（Fatty acid + alcohol $\to$ ester）</strong>：
+            <ul style="margin-top:0.2rem;">
+              <li><em>單元醇酯</em>：蠟酸（cerotic acid）+ 膽固醇 $\to$ 羊毛脂（lanolin，可用於 O/W 與 W/O 系統）。</li>
+              <li><em>多元醇酯</em>：乙二醇脂肪酸酯、丙二醇脂肪酸酯、硬脂酸甘油單酯（glycerol monostearate）、Linoleamide DEA。</li>
+              <li><em>聚氧乙烯烷基酯</em>：如聚氧乙烯40硬脂酸酯（polyoxyl 40 stearate）。</li>
+              <li><em>聚氧乙烯烷基醚</em>：$\mathrm{R-(OCH_2CH_2)}_N\mathrm{-OH}$，當 $N < 10$ 偏親油（W/O），$N = 10\sim 20$ 偏親水（O/W）。</li>
+            </ul>
+          </li>
+          <li><strong>脫水山梨醇脂肪酸酯類（Span 與 Tween 系統）</strong>：山梨醇（sorbitol）分子內脫水（$1,4$ 或 $3,6$ 脫水得 sorbitan；$1,5$ 脫水得 anhydrosorbitol；脫去二分子水得 sorbide）：
+            <ul style="margin-top:0.2rem;">
+              <li><strong>Span（司盤）</strong>：脫水山梨醇的 $-\mathrm{OH}$ 與長鏈脂肪酸酯化，水不溶性，為 <strong>W/O 型界面活性劑</strong>。例：Span 20（sorbitan monolaurate, 單月桂酸酯）、Span 40（sorbitan monopalmitate, 單棕櫚酸酯）、Span 60（sorbitan monostearate, 單硬脂酸酯）、Span 80（sorbitan monooleate, 單油酸酯）。</li>
+              <li><strong>Tween / Polysorbate（吐溫／聚山梨酯）</strong>：將 Span 分子中剩餘的 $-\mathrm{OH}$ 進行聚氧乙烯化修飾（總環氧乙烷單元數 $x+y+z=20$），水溶性，為 <strong>O/W 型界面活性劑</strong>。例：Tween 20（polyoxyethylene sorbitan monolaurate）、Tween 40（polyoxyethylene sorbitan monopalmitate）、Tween 60（polyoxyethylene sorbitan monostearate）、Tween 80（polyoxyethylene sorbitan monooleate）。</li>
+            </ul>
+          </li>
+        </ul>
+      </span><span data-content-lang="en" lang="en"><strong>4. Nonionic surfactants</strong>: do not ionize in water; hydrophilic groups include $-\mathrm{OH}$, $-\mathrm{CH_2-O-CH_2-}$, $-\mathrm{CH_2CH_2O-}$.
+        <ul style="margin-top:0.4rem;">
+          <li><strong>Alcohols ($\mathrm{R-OH}$)</strong>: cholesterol, cetanol (cetyl alcohol, $\mathrm{C}_{16}$), stearyl alcohol ($\mathrm{C}_{18}$).</li>
+          <li><strong>Fatty acid esters</strong>:
+            <ul style="margin-top:0.2rem;">
+              <li><em>Monohydroxyl esters</em>: cerotic acid + cholesterol $\to$ lanolin (O/W, W/O).</li>
+              <li><em>Polyhydroxyl esters</em>: ethylene glycol esters, propylene glycol esters, glycerol monostearate, Linoleamide DEA.</li>
+              <li><em>Polyoxyethylene alkyl esters</em>: e.g. polyoxyl 40 stearate.</li>
+              <li><em>Polyoxyethylene alkyl ethers</em>: $\mathrm{R-(OCH_2CH_2)}_N\mathrm{-OH}$ ($N < 10$ lipophilic/W/O, $N = 10\sim 20$ hydrophilic/O/W).</li>
+            </ul>
+          </li>
+          <li><strong>Anhydrosorbitol fatty acid esters (Span and Tween series)</strong>: from sorbitol dehydration ($1,4$/$3,6$ to sorbitan; $1,5$ to anhydrosorbitol; $-2\mathrm{H_2O}$ to sorbide):
+            <ul style="margin-top:0.2rem;">
+              <li><strong>Span</strong>: anhydrosorbitol $-\mathrm{OH}$ esterified with long-chain fatty acids; water-insoluble, <strong>W/O type surfactant</strong>. Examples: Span 20 (monolaurate), Span 40 (monopalmitate), Span 60 (monostearate), Span 80 (monooleate).</li>
+              <li><strong>Tween / Polysorbate</strong>: Span reacted with polyoxyethylene chains ($x+y+z=20$); water-soluble, <strong>O/W type surfactant</strong>. Examples: Tween 20 (polyoxyethylene sorbitan monolaurate), Tween 40 (monopalmitate), Tween 60 (monostearate), Tween 80 (monooleate).</li>
+            </ul>
+          </li>
+        </ul>
+      </span></li>
+    </ul>
+  </section>
+
+  <section id="s6-4">
+    <h2><span data-content-lang="zh" lang="zh-TW">6.4 微胞、CMC 與相轉移溫度</span><span data-content-lang="en" lang="en">6.4 Micelles, CMC, and phase transitions</span></h2>
+    <div class="section-keypoints" data-display-group="keypoints"><strong><i data-lucide="key-round" class="course-icon" aria-hidden="true"></i> <span data-content-lang="zh" lang="zh-TW">本節重點</span><span data-content-lang="en" lang="en">Key points</span></strong>
+      <span>① <span data-content-lang="zh" lang="zh-TW">界面活性劑在界面定向吸附，濃度達 CMC 時開始形成微胞</span><span data-content-lang="en" lang="en">Surfactants adsorb orientedly at interfaces and assemble into micelles at CMC</span></span>
+      <span>② <span data-content-lang="zh" lang="zh-TW">CMC 點表面張力、電導度、滲透壓與難溶物溶解度發生突變</span><span data-content-lang="en" lang="en">Surface tension, conductivity, osmotic pressure, and solubility break sharply at CMC</span></span>
+      <span>③ <span data-content-lang="zh" lang="zh-TW">Krafft 點是離子型溶解度急增溫度，濁點是非離子型加熱混濁溫度</span><span data-content-lang="en" lang="en">Krafft point marks ionic solubility surge; cloud point marks nonionic thermal turbidity</span></span>
+    </div>
+    <p><span data-content-lang="zh" lang="zh-TW"><strong>定向吸附（oriented adsorption）</strong>：兩親分子在油–水界面吸附時，疏水碳氫部分朝向油相，親水極性部分朝向水相，藉此降低體系自由能。</span><span data-content-lang="en" lang="en"><strong>Oriented adsorption</strong>: amphiphilic molecules align at oil–water interfaces with hydrophobic tails extending into oil and hydrophilic heads into water, minimizing system free energy.</span></p>
+    <figure class="figure" data-display-group="visual">
+      <img src="../../pages/slides/fig_ch06-p080-d1_c.png" alt="講義 p.80：界面定向吸附與膠束形成。" width="1394" height="843" loading="lazy" decoding="async">
+      <figcaption><span data-content-lang="zh" lang="zh-TW"><strong>圖 6.11</strong>（講義 p.80）界面定向吸附與膠束形成。</span><span data-content-lang="en" lang="en"><strong>Fig. 6.11</strong> (lecture p.80) Oriented interfacial adsorption and micelle formation.</span></figcaption>
+    </figure>
+    <figure class="figure" data-display-group="visual">
+      <img src="../../pages/slides/fig_ch06-p081-1_c.png" alt="講義 p.81：CMC 處物性突變。" width="627" height="576" loading="lazy" decoding="async">
+      <figcaption><span data-content-lang="zh" lang="zh-TW"><strong>圖 6.12</strong>（講義 p.81）CMC 處物性突變。</span><span data-content-lang="en" lang="en"><strong>Fig. 6.12</strong> (lecture p.81) Abrupt property change at the CMC.</span></figcaption>
+    </figure>
+    <figure class="figure" data-display-group="visual">
+      <img src="../../pages/slides/fig_ch06-p082-1_c.png" alt="講義 p.82：膠束數目、直徑與形狀。" width="572" height="475" loading="lazy" decoding="async">
+      <figcaption><span data-content-lang="zh" lang="zh-TW"><strong>圖 6.13</strong>（講義 p.82）膠束數目、直徑與形狀。</span><span data-content-lang="en" lang="en"><strong>Fig. 6.13</strong> (lecture p.82) Micelle aggregation number, diameter, and shape.</span></figcaption>
+    </figure>
+    <figure class="figure" data-display-group="visual">
+      <img src="../../pages/slides/fig_ch06-p082-2_c.png" alt="講義 p.82：膠束數目、直徑與形狀。" width="819" height="481" loading="lazy" decoding="async">
+      <figcaption><span data-content-lang="zh" lang="zh-TW"><strong>圖 6.14</strong>（講義 p.82）膠束數目、直徑與形狀。</span><span data-content-lang="en" lang="en"><strong>Fig. 6.14</strong> (lecture p.82) Micelle aggregation number, diameter, and shape.</span></figcaption>
+    </figure>
+
+    <p><span data-content-lang="zh" lang="zh-TW">隨水溶液中界面活性劑濃度增加，界面吸附分子逐漸緊密排列形成單分子層。當界面達到飽和密堆積後，額外加入的分子在溶液內部自組裝成聚集體，稱為<strong>微胞（micelles）</strong>。開始生成微胞的最低濃度稱為<strong>臨界微胞濃度（critical micelle concentration, CMC）</strong>。</span><span data-content-lang="en" lang="en">As surfactant concentration increases, molecules densely pack as a monolayer at the interface. Once saturated, excess molecules self-assemble in bulk solution into aggregates termed <strong>micelles</strong>. The lowest concentration at which micelles first appear is the <strong>critical micelle concentration (CMC)</strong>.</span></p>
+    <ul class="content">
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>CMC 點物理性質突變</strong>：
+        <ul style="margin-top:0.3rem;">
+          <li><strong>A. 表面張力（Surface tension）</strong>：隨濃度劇降，達到 CMC 後趨於平緩恆定。</li>
+          <li><strong>B. 界面張力（Interfacial tension）</strong>：隨濃度急劇下降，達到 CMC 後保持恆定。</li>
+          <li><strong>C. 滲透壓（Osmotic pressure）</strong>：CMC 前隨溶質濃度線性上升；CMC 後因單體組裝成顆粒數較少的微胞，斜率驟降。</li>
+          <li><strong>D. 當量電導度（Equivalent conductivity）</strong>：離子型界面活性劑在 CMC 處因微胞束縛反離子與流體阻力增加而急劇下降。</li>
+          <li><strong>E. 水難溶性化合物溶解度（Solubility of poorly soluble compounds）</strong>：CMC 前溶解度接近零；CMC 後隨微胞內部疏水核心形成而呈線性急增。</li>
+        </ul>
+      </span><span data-content-lang="en" lang="en"><strong>Abrupt physical property changes at CMC</strong>:
+        <ul style="margin-top:0.3rem;">
+          <li><strong>A. Surface tension</strong>: drops sharply, then reaches a plateau at CMC.</li>
+          <li><strong>B. Interfacial tension</strong>: drops sharply, remaining constant above CMC.</li>
+          <li><strong>C. Osmotic pressure</strong>: rises linearly below CMC; slope flattens above CMC as particles aggregate into fewer micelles.</li>
+          <li><strong>D. Equivalent conductivity</strong>: drops abruptly at CMC for ionic surfactants due to counterion binding and larger aggregate drag.</li>
+          <li><strong>E. Solubility of poorly water-soluble compounds</strong>: near zero below CMC; rises steeply and linearly above CMC due to micellar incorporation.</li>
+        </ul>
+      </span></li>
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>微胞特性</strong>：聚集分子數約 25–100 個；直徑約 $30\sim 80\ \text{Å}$（$3\sim 8\ \mathrm{nm}$）；形狀可為球形（spherical）、層狀（lamellar）或圓柱形（cylindrical）；微胞為動態平衡聚集體，非永久固定結構。</span><span data-content-lang="en" lang="en"><strong>Micelle characteristics</strong>: aggregation number ~25–100 molecules; diameter ~30–80 Å ($3\sim 8\ \mathrm{nm}$); spherical, lamellar, or cylindrical shapes; dynamic equilibrium structures rather than permanent aggregates.</span></li>
+    </ul>
+    <p><span data-content-lang="zh" lang="zh-TW"><strong>Krafft 點（Krafft point）</strong>：離子型界面活性劑溶解度隨溫度升高而發生急劇躍升的特定溫度。在 Krafft 點，界面活性劑的溶解度剛好等於 CMC。低於此溫度時，溶解度極低，不足以形成微胞（多以固體水合物沉澱存在）。</span><span data-content-lang="en" lang="en"><strong>Krafft point</strong>: the definite temperature at which the solubility of an ionic surfactant increases rapidly. At the Krafft point, surfactant solubility equals the CMC. Below this temperature, solubility is insufficient for micellization.</span></p>
+    <p><span data-content-lang="zh" lang="zh-TW"><strong>濁點（Cloud point）</strong>：非離子型聚氧乙烯界面活性劑水溶液加熱時由澄清變為混濁的溫度。升溫使聚氧乙烯鏈的水合氫鍵減弱脫水，溶解度下降而析出相分離。</span><span data-content-lang="en" lang="en"><strong>Cloud point</strong>: the temperature at which nonionic polyoxyethylated surfactant solutions turn turbid upon heating due to dehydration of ethylene oxide chains and phase separation.</span></p>
+    <ul class="content">
+      <li><span data-content-lang="zh" lang="zh-TW">濁點大小大致與界面活性劑濃度無關，主要取決於其化學組成與分子結構。</span><span data-content-lang="en" lang="en">Cloud point is largely independent of surfactant concentration and depends primarily on chemical structure.</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW">在碳氫疏水鏈長度固定時，環氧乙烷（EO）單元數愈多，親水性愈強，濁點愈高。</span><span data-content-lang="en" lang="en">For a given hydrocarbon moiety, more ethylene oxide (EO) units increase hydrophilicity and raise the cloud point.</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW">在 EO 含量固定時，碳氫疏水鏈愈長，疏水性愈強，濁點愈低。</span><span data-content-lang="en" lang="en">At constant EO content, a longer hydrocarbon chain increases hydrophobicity and lowers the cloud point.</span></li>
+    </ul>
+  </section>
+
+  <section id="s6-5">
+    <h2><span data-content-lang="zh" lang="zh-TW">6.5 微胞助溶與微脂體</span><span data-content-lang="en" lang="en">6.5 Micellar solubilization and liposomes</span></h2>
+    <div class="section-keypoints" data-display-group="keypoints"><strong><i data-lucide="key-round" class="course-icon" aria-hidden="true"></i> <span data-content-lang="zh" lang="zh-TW">本節重點</span><span data-content-lang="en" lang="en">Key points</span></strong>
+      <span>① <span data-content-lang="zh" lang="zh-TW">微胞內部疏水核心可增溶水難溶性藥物</span><span data-content-lang="en" lang="en">Micellar hydrophobic cores dissolve water-insoluble drugs via solubilization</span></span>
+      <span>② <span data-content-lang="zh" lang="zh-TW">煤餾油酚肥皂溶液以肥皂微胞助溶甲酚</span><span data-content-lang="en" lang="en">Saponated cresol solution utilizes soap micelles to solubilize cresol</span></span>
+      <span>③ <span data-content-lang="zh" lang="zh-TW">微脂體囊泡與 PEG 化隱形修飾可延長循環並靶向腫瘤</span><span data-content-lang="en" lang="en">Liposomes and PEGylated stealth modifications prolong circulation and target tumors</span></span>
+    </div>
+    <p><span data-content-lang="zh" lang="zh-TW"><strong>微胞助溶（micellar solubilization）</strong>是指水不溶性或油溶性的化合物分子進入微胞內部的疏水核心區域，使其在整體水性介質中達到穩定溶解的現象。</span><span data-content-lang="en" lang="en"><strong>Micellar solubilization</strong> is the phenomenon wherein water-insoluble or lipophilic molecules dissolve into the hydrophobic core of micelles, remaining in stable solution within an overall aqueous medium.</span></p>
+    <figure class="figure" data-display-group="visual">
+      <img src="../../pages/slides/fig_ch06-p083-1_c.png" alt="講義 p.83：單層與多層微脂粒。" width="771" height="721" loading="lazy" decoding="async">
+      <figcaption><span data-content-lang="zh" lang="zh-TW"><strong>圖 6.15</strong>（講義 p.83）單層與多層微脂粒。</span><span data-content-lang="en" lang="en"><strong>Fig. 6.15</strong> (lecture p.83) Unilamellar and multilamellar liposomes.</span></figcaption>
+    </figure>
+    <figure class="figure" data-display-group="visual">
+      <img src="../../pages/slides/fig_ch06-p083-2_c.png" alt="講義 p.83：單層與多層微脂粒。" width="749" height="921" loading="lazy" decoding="async">
+      <figcaption><span data-content-lang="zh" lang="zh-TW"><strong>圖 6.16</strong>（講義 p.83）單層與多層微脂粒。</span><span data-content-lang="en" lang="en"><strong>Fig. 6.16</strong> (lecture p.83) Unilamellar and multilamellar liposomes.</span></figcaption>
+    </figure>
+    <figure class="figure" data-display-group="visual">
+      <img src="../../pages/slides/fig_ch06-p084-1_c.png" alt="講義 p.84：微脂粒剖面與雙層。" width="1518" height="1141" loading="lazy" decoding="async">
+      <figcaption><span data-content-lang="zh" lang="zh-TW"><strong>圖 6.17</strong>（講義 p.84）微脂粒剖面與雙層。</span><span data-content-lang="en" lang="en"><strong>Fig. 6.17</strong> (lecture p.84) Liposome cross-section and bilayer.</span></figcaption>
+    </figure>
+    <figure class="figure" data-display-group="visual">
+      <img src="../../pages/slides/fig_ch06-p087-1_c.png" alt="講義 p.87：膠束增溶：疏水核溶解油溶性分子。" width="269" height="307" loading="lazy" decoding="async">
+      <figcaption><span data-content-lang="zh" lang="zh-TW"><strong>圖 6.18</strong>（講義 p.87）膠束增溶：疏水核溶解油溶性分子。</span><span data-content-lang="en" lang="en"><strong>Fig. 6.18</strong> (lecture p.87) Micellar solubilization in the hydrophobic core.</span></figcaption>
+    </figure>
+
+    <p><span data-content-lang="zh" lang="zh-TW">講義製劑實例：<strong>煤餾油酚肥皂溶液（Saponated cresol solution / 甲酚皂溶液）</strong>，含 $46\%\sim 52\%$ 甲酚（cresol），作為防腐劑（preservative）與殺菌消毒劑（bactericide）。</span><span data-content-lang="en" lang="en">Lecture formulation example: <strong>Saponated cresol solution</strong> containing 46–52% cresol, used as a preservative and bactericide/disinfectant.</span></p>
+    <ul class="content">
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>處方組成</strong>：甲酚（cresol）$500\ \mathrm{mL}$、植物油（vegetable oil）$350\ \mathrm{mL}$、氫氧化鉀（$\mathrm{KOH}$）$73\ \mathrm{g}$、乙醇（ethanol）$55\ \mathrm{mL}$、蒸餾水加至 $1000\ \mathrm{mL}$。</span><span data-content-lang="en" lang="en"><strong>Formulation</strong>: cresol $500\ \mathrm{mL}$, vegetable oil $350\ \mathrm{mL}$, $\mathrm{KOH}\ 73\ \mathrm{g}$, ethanol $55\ \mathrm{mL}$, distilled water q.s. to $1000\ \mathrm{mL}$.</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>製備原理</strong>：植物油與 $\mathrm{KOH}$ 在乙醇助溶下皂化形成鉀皂（軟皂）；生成的鉀皂形成大量微胞，將高濃度不溶於水的甲酚包載於微胞內部，攪拌至澄清後加水定容。</span><span data-content-lang="en" lang="en"><strong>Preparation principle</strong>: vegetable oil is saponified with $\mathrm{KOH}$ in the presence of ethanol to form potassium soap; the soap micelles solubilize the hydrophobic cresol, stirred until clear and diluted with water.</span></li>
+    </ul>
+    <p><span data-content-lang="zh" lang="zh-TW"><strong>微脂體（Liposomes / 脂質體）</strong>是由磷脂雙分子層（lipid bilayers）自我組裝包裹內部水相所形成的球形微型囊泡。</span><span data-content-lang="en" lang="en"><strong>Liposomes</strong> are spherical microscopic vesicles formed by self-assembled phospholipid bilayers encapsulating an internal aqueous compartment.</span></p>
+    <ul class="content">
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>結構類型</strong>：單層囊泡（unilamellar vesicles, ULV）與多層囊泡（multilamellar vesicles, MLV）。水溶性藥物包載於內部水相，脂溶性藥物嵌入磷脂雙分子層中。</span><span data-content-lang="en" lang="en"><strong>Structural types</strong>: unilamellar vesicles (ULV) and multilamellar vesicles (MLV). Hydrophilic drugs reside in aqueous cores; lipophilic drugs intercalate in lipid bilayers.</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>隱形微脂體（Stealth Liposomes）與 PEG 化脂質體（PEGylated Liposome）</strong>：在微脂體表面修飾甲氧基聚乙二醇（methoxy-poly(ethylene glycol), mPEG）。</span><span data-content-lang="en" lang="en"><strong>Stealth Liposomes and PEGylated Liposomes</strong>: liposome surface is modified with methoxy-poly(ethylene glycol) (mPEG).</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>藥物傳遞優勢（以 Lipo-Dox™ 為例）</strong>：包載多柔比星（doxorubicin），粒徑約 $100\ \mathrm{nm}$，體內半衰期長達 $T_{1/2} = 65\ \mathrm{h}$；能逃避網狀內皮系統（RES）的巨噬細胞吞噬清除，顯著蓄積於腫瘤組織（EPR 效應），並降低正常器官分布與心臟毒性。</span><span data-content-lang="en" lang="en"><strong>Drug delivery advantages (Lipo-Dox™ example)</strong>: encapsulates doxorubicin, size ~100 nm, prolonged circulation half-life $T_{1/2} = 65\ \mathrm{h}$; evades reticuloendothelial system (RES) clearance, accumulates in tumors, and lowers cardiac toxicity.</span></li>
+    </ul>
+    <div class="callout" data-display-group="supplemental"><strong><span data-content-lang="zh" lang="zh-TW">教學補充</span><span data-content-lang="en" lang="en">Teaching note</span></strong><br>
+      <span data-content-lang="zh" lang="zh-TW">微胞為單分子層自組裝聚集體（粒徑數奈米，內部疏水）；微脂體為雙層膜閉合囊泡（粒徑數十至數百奈米，內含水相核心）。兩者均為藥劑學重要的膠體給藥系統。</span>
+      <span data-content-lang="en" lang="en">Micelles are monolayer aggregates (few nanometers, hydrophobic core); liposomes are bilayer vesicles (tens to hundreds of nanometers with aqueous core). Both are key colloidal drug delivery systems.</span>
+    </div>
+  </section>
+
+  <section id="s6-6">
+    <h2><span data-content-lang="zh" lang="zh-TW">6.6 親水親油平衡（HLB）</span><span data-content-lang="en" lang="en">6.6 Hydrophilic-lipophilic balance (HLB)</span></h2>
+    <div class="section-keypoints" data-display-group="keypoints"><strong><i data-lucide="key-round" class="course-icon" aria-hidden="true"></i> <span data-content-lang="zh" lang="zh-TW">本節重點</span><span data-content-lang="en" lang="en">Key points</span></strong>
+      <span>① <span data-content-lang="zh" lang="zh-TW">HLB 數值愈高代表界面活性劑親水性愈強</span><span data-content-lang="en" lang="en">Higher HLB values represent stronger surfactant hydrophilicity</span></span>
+      <span>② <span data-content-lang="zh" lang="zh-TW">掌握多元醇酯式、Davies 基團加和法與混合物加權式</span><span data-content-lang="en" lang="en">Master polyhydric ester formula, Davies group method, and blend additivity</span></span>
+      <span>③ <span data-content-lang="zh" lang="zh-TW">HLB 1–19 分布對應消泡、W/O乳化、潤濕、O/W乳化、清潔與助溶</span><span data-content-lang="en" lang="en">HLB 1–19 maps to antifoam, W/O emulsion, wetting, O/W emulsion, detergent, and solubilizer</span></span>
+    </div>
+    <p><span data-content-lang="zh" lang="zh-TW"><strong>親水親油平衡（hydrophilic-lipophilic balance, HLB）</strong>是表示界面活性劑分子對油相與水相相對親和程度的經驗數值標度。HLB 數值愈高，分子親水性（hydrophilic）愈強；數值愈低，分子親油性（lipophilic）愈強。</span><span data-content-lang="en" lang="en">The <strong>hydrophilic-lipophilic balance (HLB)</strong> is an empirical scale expressing the relative affinity of a surfactant molecule for oil and water. Higher HLB values indicate stronger hydrophilicity; lower values indicate stronger lipophilicity.</span></p>
+    <figure class="figure" data-display-group="visual">
+      <img src="../../pages/slides/fig_ch06-p091-1_c.png" alt="講義 p.91：Davies 基團加和計算 HLB。" width="1321" height="839" loading="lazy" decoding="async">
+      <figcaption><span data-content-lang="zh" lang="zh-TW"><strong>圖 6.19</strong>（講義 p.91）Davies 基團加和計算 HLB。</span><span data-content-lang="en" lang="en"><strong>Fig. 6.19</strong> (lecture p.91) Davies group-contribution HLB calculation.</span></figcaption>
+    </figure>
+
+    <h3><span data-content-lang="zh" lang="zh-TW">HLB 計算方法</span><span data-content-lang="en" lang="en">HLB calculation methods</span></h3>
+    <div class="formula-card" data-display-group="formula">
+      <div class="formula-label"><span data-content-lang="zh" lang="zh-TW">方法 1：多元醇脂肪酸酯（講義 p.90）</span><span data-content-lang="en" lang="en">Method 1: Polyhydric alcohol fatty acid esters (lecture p.90)</span></div>
+      <div class="eq">$$\mathrm{HLB} = 20\left(1 - \frac{S}{A}\right)$$</div>
+      <div class="formula-note"><span data-content-lang="zh" lang="zh-TW">$S$：酯的皂化價（saponification number）；$A$：脂肪酸的酸價（acid number）。講義例：硬脂酸甘油單酯（glyceryl monostearate）$S=161$，$A=198$，則 $\mathrm{HLB} = 20(1 - 161/198) = 20(1 - 0.813) \approx 3.8$。</span><span data-content-lang="en" lang="en">$S$: saponification number of ester; $A$: acid number of fatty acid. Lecture example: glyceryl monostearate $S=161$, $A=198$, yielding $\mathrm{HLB} = 20(1 - 161/198) = 3.8$.</span></div>
+    </div>
+    <div class="formula-card" data-display-group="formula">
+      <div class="formula-label"><span data-content-lang="zh" lang="zh-TW">方法 2：Davies 基團加和法（講義 p.91）</span><span data-content-lang="en" lang="en">Method 2: Davies group contribution method (lecture p.91)</span></div>
+      <div class="eq">$$\mathrm{HLB} = \sum(\text{hydrophilic group numbers}) + \sum(\text{lipophilic group numbers}) + 7$$</div>
+      <div class="formula-note"><span data-content-lang="zh" lang="zh-TW">依分子化學結構各基團貢獻值加總計算。講義例：十二烷基硫酸鈉（sodium lauryl sulfate, SLS），$\mathrm{HLB} = 38.7 + (-0.475\times 12) + 7 = 40$。</span><span data-content-lang="en" lang="en">Calculated by summing contribution numbers of all constituent groups. Lecture example: sodium lauryl sulfate (SLS), $\mathrm{HLB} = 38.7 + (-0.475\times 12) + 7 = 40$.</span></div>
+    </div>
+    <ul class="content">
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>親水基數值（Hydrophilic group numbers）</strong>：
+        <ul style="margin-top:0.2rem;">
+          <li>$-\mathrm{SO}_4^-\mathrm{Na}^+$：$+38.7$</li>
+          <li>$-\mathrm{COO}^-\mathrm{Na}^+$：$+19.1$</li>
+          <li>酯基（山梨醇環上, sorbitan ring）：$+6.8$</li>
+          <li>酯基（游離鏈, free ester）：$+2.4$</li>
+          <li>$-\mathrm{OH}$（游離, free）：$+1.9$</li>
+          <li>$-\mathrm{OH}$（山梨醇環上, sorbitan ring）：$+0.5$</li>
+          <li>$-\mathrm{O}-$（醚鍵）：$+1.3$</li>
+          <li>$-(\mathrm{CH}_2\mathrm{CH}_2\mathrm{O})-$（環氧乙烷單元）：$+0.33$</li>
+        </ul>
+      </span><span data-content-lang="en" lang="en"><strong>Hydrophilic group numbers</strong>:
+        <ul style="margin-top:0.2rem;">
+          <li>$-\mathrm{SO}_4^-\mathrm{Na}^+$: $+38.7$</li>
+          <li>$-\mathrm{COO}^-\mathrm{Na}^+$: $+19.1$</li>
+          <li>Ester (sorbitan ring): $+6.8$</li>
+          <li>Ester (free): $+2.4$</li>
+          <li>$-\mathrm{OH}$ (free): $+1.9$</li>
+          <li>$-\mathrm{OH}$ (sorbitan ring): $+0.5$</li>
+          <li>$-\mathrm{O}-$ (ether): $+1.3$</li>
+          <li>$-(\mathrm{CH}_2\mathrm{CH}_2\mathrm{O})-$ (ethylene oxide): $+0.33$</li>
+        </ul>
+      </span></li>
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>親油基數值（Lipophilic group numbers）</strong>：$-\mathrm{CH}-、-\mathrm{CH}_2-、-\mathrm{CH}_3、=\mathrm{CH}-$ 每個碳基團貢獻值均為 $-0.475$。</span><span data-content-lang="en" lang="en"><strong>Lipophilic group numbers</strong>: $-\mathrm{CH}-, -\mathrm{CH}_2-, -\mathrm{CH}_3, =\mathrm{CH}-$ each contribute $-0.475$.</span></li>
+    </ul>
+    <div class="formula-card" data-display-group="formula">
+      <div class="formula-label"><span data-content-lang="zh" lang="zh-TW">方法 3：混合物加權 HLB（講義 p.92）</span><span data-content-lang="en" lang="en">Method 3: Additivity of HLB for surfactant blends (lecture p.92)</span></div>
+      <div class="eq">$$\mathrm{HLB}_{\mathrm{mix}} = \frac{x\,a + y\,b + z\,c}{x + y + z}$$</div>
+      <div class="formula-note"><span data-content-lang="zh" lang="zh-TW">$x, y, z$：各界面活性劑之重量（質量）；$a, b, c$：各界面活性劑之個別 HLB 值。</span><span data-content-lang="en" lang="en">$x, y, z$: weights (masses) of individual surfactants; $a, b, c$: their respective HLB values.</span></div>
+    </div>
+    <details class="example">
+      <summary><span data-content-lang="zh" lang="zh-TW">例：調配目標 HLB 12 之 100 g 混合乳化劑</span><span data-content-lang="en" lang="en">Example: Preparing 100 g blend of target HLB 12</span></summary>
+      <p><span data-content-lang="zh" lang="zh-TW">使用 Span 20（$\mathrm{HLB} = 8.6$）與 Tween 80（$\mathrm{HLB} = 15.0$）配製 $100\ \mathrm{g}$ 目標 HLB 為 12 的乳化劑混合物。設 Span 20 需 $x\ \mathrm{g}$，則 Tween 80 需 $(100 - x)\ \mathrm{g}$：</span><span data-content-lang="en" lang="en">Prepare 100 g of surfactant blend (target HLB 12) using Span 20 ($\mathrm{HLB} = 8.6$) and Tween 80 ($\mathrm{HLB} = 15.0$). Let Span 20 be $x\ \mathrm{g}$ and Tween 80 be $(100 - x)\ \mathrm{g}$:</span></p>
+      <p><span data-content-lang="zh" lang="zh-TW">$$12 = \frac{8.6\,x + 15(100 - x)}{100} \implies 1200 = 8.6\,x + 1500 - 15\,x \implies 6.4\,x = 300 \implies x = 46.9\ \mathrm{g}$$</span><span data-content-lang="en" lang="en">$$12 = \frac{8.6\,x + 15(100 - x)}{100} \implies 1200 = 8.6\,x + 1500 - 15\,x \implies 6.4\,x = 300 \implies x = 46.9\ \mathrm{g}$$</span></p>
+      <p><span data-content-lang="zh" lang="zh-TW">故需 Span 20 為 $46.9\ \mathrm{g}$，Tween 80 為 $100 - 46.9 = 53.1\ \mathrm{g}$。</span><span data-content-lang="en" lang="en">Thus, $46.9\ \mathrm{g}$ of Span 20 and $53.1\ \mathrm{g}$ of Tween 80 are needed.</span></p>
+    </details>
+    <h3><span data-content-lang="zh" lang="zh-TW">HLB 與藥學用途對照表（講義 p.93）</span><span data-content-lang="en" lang="en">HLB and pharmaceutical applications (lecture p.93)</span></h3>
+    <ul class="content">
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>HLB 1–3</strong>：消泡劑（most antifoaming agent）</span><span data-content-lang="en" lang="en"><strong>HLB 1–3</strong>: antifoaming agent</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>HLB 3–8</strong>：W/O 型乳化劑（W/O emulsifying agent）</span><span data-content-lang="en" lang="en"><strong>HLB 3–8</strong>: W/O emulsifying agent</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>HLB 7–9</strong>：潤濕劑（wetting agent）</span><span data-content-lang="en" lang="en"><strong>HLB 7–9</strong>: wetting agent</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>HLB 8–16</strong>：O/W 型乳化劑（O/W emulsifying agent）</span><span data-content-lang="en" lang="en"><strong>HLB 8–16</strong>: O/W emulsifying agent</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>HLB 13–16</strong>：清潔劑（detergent）</span><span data-content-lang="en" lang="en"><strong>HLB 13–16</strong>: detergent</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>HLB 16–19</strong>：助溶劑／可溶化劑（solubilizing agent）</span><span data-content-lang="en" lang="en"><strong>HLB 16–19</strong>: solubilizing agent</span></li>
+    </ul>
+  </section>
+
+  <section id="summary" data-display-group="keypoints">
+    <h2><span data-content-lang="zh" lang="zh-TW">本章摘要</span><span data-content-lang="en" lang="en">Summary</span></h2>
+    <div class="chapter-summary">
+      <ul class="content">
+        <li><span data-content-lang="zh" lang="zh-TW">表面張力源於界面受力不平衡；Young–Dupré 式 $\gamma_{\mathrm{LA}}\cos\theta = \gamma_{\mathrm{SA}}-\gamma_{\mathrm{SL}}$ 連接接觸角 $\theta$ 與三相張力；$\gamma_c$ 愈高固體極性愈強。</span><span data-content-lang="en" lang="en">Surface tension arises from unbalanced interfacial forces; Young–Dupré links contact angle $\theta$ to tensions; higher $\gamma_c$ reflects more polar solids.</span></li>
+        <li><span data-content-lang="zh" lang="zh-TW">Gibbs 吸附式 $\Gamma = -(c/RT)(d\gamma/dc)$ 連結表面張力變化率與界面過量；Traube 規則指出同系物每多一個 $-\mathrm{CH}_2-$ 降張力濃度降低 3 倍。</span><span data-content-lang="en" lang="en">Gibbs equation relates tension slope to surface excess $\Gamma$; Traube's rule shows a 3-fold concentration drop per additional $-\mathrm{CH}_2-$ in homologs.</span></li>
+        <li><span data-content-lang="zh" lang="zh-TW">界面活性劑具兩親結構；依電荷分為陰離子（皂類、磺醯、硫酸鹽）、陽離子（季銨鹽）、兩性與非離子（高級醇、多元醇酯、Span 及 Tween）。</span><span data-content-lang="en" lang="en">Surfactants are amphiphilic and classified into anionic (soaps, sulfonyl, sulfates), cationic (quaternary ammonium), ampholytic, and nonionic (alcohols, esters, Span, Tween).</span></li>
+        <li><span data-content-lang="zh" lang="zh-TW">達 CMC 時生成微胞並引發物性突變；Krafft 點為溶解度等於 CMC 溫度；非離子型加熱具濁點；微胞助溶與微脂體（如 PEG 化 Lipo-Dox™）為重要給藥應用。</span><span data-content-lang="en" lang="en">Micelles form at CMC with abrupt property shifts; Krafft point equates solubility to CMC; nonionics display cloud points; micellar solubilization and liposomes (e.g. PEGylated Lipo-Dox™) are key drug delivery tools.</span></li>
+        <li><span data-content-lang="zh" lang="zh-TW">HLB 指標反映親水親油性；可用皂化酸價法、Davies 基團法與混合加權法計算；HLB 1–19 區間對應消泡、W/O、潤濕、O/W、清潔至助溶等藥學用途。</span><span data-content-lang="en" lang="en">HLB reflects hydrophile-lipophile balance, calculated via saponification, Davies groups, or blend additivity; HLB 1–19 governs antifoam, W/O, wetting, O/W, detergent, and solubilizer applications.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="common-mistakes" data-display-group="keypoints">
+    <h2><span data-content-lang="zh" lang="zh-TW">常見錯誤</span><span data-content-lang="en" lang="en">Common mistakes</span></h2>
+    <div class="callout-warn"><strong><i data-lucide="zap" class="course-icon" aria-hidden="true"></i> <span data-content-lang="zh" lang="zh-TW">混淆 Krafft 點與濁點（Cloud point）的適用對象與溫度效應</span><span data-content-lang="en" lang="en">Confusing Krafft point with Cloud point regarding target surfactants and thermal effects</span></strong><br>
+      <span data-content-lang="zh" lang="zh-TW">Krafft 點主要適用於<strong>離子型界面活性劑</strong>，為<strong>升溫使溶解度急增並開始形成微胞</strong>的臨界溫度；濁點則適用於<strong>非離子型聚氧乙烯界面活性劑</strong>，為<strong>升溫使聚氧乙烯鏈脫水析出相分離而變混濁</strong>的溫度。兩者升溫時的相態變化趨勢相反。</span>
+      <span data-content-lang="en" lang="en">Krafft point applies to <strong>ionic surfactants</strong>, where <strong>heating sharply increases solubility allowing micelle formation</strong>; Cloud point applies to <strong>nonionic polyoxyethylated surfactants</strong>, where <strong>heating causes dehydration and turbidity/phase separation</strong>. Their temperature responses are opposite.</span>
+    </div>
+    <div class="callout-warn"><strong><i data-lucide="zap" class="course-icon" aria-hidden="true"></i> <span data-content-lang="zh" lang="zh-TW">混淆 Span 與 Tween 的乳化類型與結構修飾</span><span data-content-lang="en" lang="en">Confusing Span and Tween emulsification types and structural modifications</span></strong><br>
+      <span data-content-lang="zh" lang="zh-TW">Span 為脫水山梨醇脂肪酸酯，親油性強且水不溶，主要用於 <strong>W/O 型乳化劑</strong>（HLB 值約 1.8–8.6）；Tween 為 Span 經聚氧乙烯化修飾後的產物，親水性強且水溶，主要用於 <strong>O/W 型乳化劑與助溶劑</strong>（HLB 值約 9.6–16.7）。</span>
+      <span data-content-lang="en" lang="en">Span is anhydrosorbitol esterified with fatty acids (lipophilic, water-insoluble), serving as a <strong>W/O emulsifier</strong>; Tween is polyoxyethylated Span (hydrophilic, water-soluble), serving as an <strong>O/W emulsifier and solubilizer</strong>.</span>
+    </div>
+    <div class="callout-warn"><strong><i data-lucide="zap" class="course-icon" aria-hidden="true"></i> <span data-content-lang="zh" lang="zh-TW">誤判 Gibbs 吸附式中的正吸附與負吸附符號</span><span data-content-lang="en" lang="en">Misinterpreting signs of positive and negative adsorption in Gibbs equation</span></strong><br>
+      <span data-content-lang="zh" lang="zh-TW">Gibbs 式帶有負號 $\Gamma = -(c/RT)(d\gamma/dc)$。當溶質使表面張力下降（$d\gamma/dc < 0$）時，$\Gamma > 0$，代表溶質在界面聚集（正吸附）；當無機鹽使表面張力上升（$d\gamma/dc > 0$）時，$\Gamma < 0$，代表界面溶質濃度低於體相（負吸附）。</span>
+      <span data-content-lang="en" lang="en">The Gibbs formula includes a negative sign $\Gamma = -(c/RT)(d\gamma/dc)$. When solute lowers surface tension ($d\gamma/dc < 0$), $\Gamma > 0$ (positive adsorption); when inorganic salts raise tension ($d\gamma/dc > 0$), $\Gamma < 0$ (negative adsorption).</span>
+    </div>
+  </section>
+
+  <section id="self-check" data-display-group="practice">
+    <h2><span data-content-lang="zh" lang="zh-TW">自我檢測</span><span data-content-lang="en" lang="en">Self-check</span></h2>
+    <details class="self-check-item">
+      <summary><span data-content-lang="zh" lang="zh-TW">液體在固體表面之接觸角 $\theta = 0^\circ$ 代表何種潤濕狀態？與臨界表面張力 $\gamma_c$ 之關係為何？</span><span data-content-lang="en" lang="en">What wetting state does a contact angle $\theta = 0^\circ$ represent, and how does it relate to critical surface tension $\gamma_c$?</span></summary>
+      <div class="self-check-answer"><span data-content-lang="zh" lang="zh-TW">$\theta = 0^\circ$ 代表完全潤濕（complete wetting / spread completely）。當液體的表面張力 $\gamma_{\mathrm{LA}} \le \gamma_c$ 時即會發生完全鋪展；固體的 $\gamma_c$ 愈大表示其表面極性愈強。</span><span data-content-lang="en" lang="en">$\theta = 0^\circ$ represents complete wetting. It occurs when liquid surface tension $\gamma_{\mathrm{LA}} \le \gamma_c$; a larger $\gamma_c$ indicates a more polar solid surface.</span></div>
+    </details>
+    <details class="self-check-item">
+      <summary><span data-content-lang="zh" lang="zh-TW">根據 Traube 規則，若丁醇降低水表面張力至某值需 $0.18\ \mathrm{mol/L}$，同系物己醇約需多少濃度？</span><span data-content-lang="en" lang="en">According to Traube's rule, if butanol requires $0.18\ \mathrm{mol/L}$ to lower tension, what concentration does hexanol require?</span></summary>
+      <div class="self-check-answer"><span data-content-lang="zh" lang="zh-TW">己醇比丁醇多 2 個 $-\mathrm{CH}_2-$ 基團。每多 1 個基團濃度降為 $1/3$，故需 $0.18 \times (1/3)^2 = 0.02\ \mathrm{mol/L}$（講義 p.66）。</span><span data-content-lang="en" lang="en">Hexanol has 2 additional $-\mathrm{CH}_2-$ groups relative to butanol. With a $1/3$ factor per group, it requires $0.18 \times (1/3)^2 = 0.02\ \mathrm{mol/L}$ (lecture p.66).</span></div>
+    </details>
+    <details class="self-check-item">
+      <summary><span data-content-lang="zh" lang="zh-TW">陽離子型界面活性劑（如 benzalkonium chloride）的抑菌殺菌機轉為何？</span><span data-content-lang="en" lang="en">What is the antimicrobial mechanism of cationic surfactants such as benzalkonium chloride?</span></summary>
+      <div class="self-check-answer"><span data-content-lang="zh" lang="zh-TW">陽離子頭基藉由陽離子交換（cation exchange）與微生物細胞壁及細胞膜上的羧基（$-\mathrm{COOH}$）結合，破壞膜完整性造成細胞溶解（lysis）。</span><span data-content-lang="en" lang="en">The cationic head binds via cation exchange to carboxyl ($-\mathrm{COOH}$) groups on microbial cell walls and membranes, disrupting membrane integrity and causing cell lysis.</span></div>
+    </details>
+    <details class="self-check-item">
+      <summary><span data-content-lang="zh" lang="zh-TW">煤餾油酚肥皂溶液（Saponated cresol solution）如何將高濃度油溶性甲酚製成均勻水溶液？</span><span data-content-lang="en" lang="en">How does saponated cresol solution turn hydrophobic cresol into a clear aqueous solution?</span></summary>
+      <div class="self-check-answer"><span data-content-lang="zh" lang="zh-TW">利用處方中植物油與 $\mathrm{KOH}$ 皂化生成的鉀皂所形成之肥皂微胞，透過微胞助溶（micellar solubilization）將難溶於水的甲酚（$46\%\sim 52\%$）包載於微胞疏水核心內。</span><span data-content-lang="en" lang="en">Potassium soap formed in situ from vegetable oil and $\mathrm{KOH}$ generates micelles that incorporate hydrophobic cresol (46–52%) inside micelle cores via micellar solubilization.</span></div>
+    </details>
+    <details class="self-check-item">
+      <summary><span data-content-lang="zh" lang="zh-TW">若需調配 HLB 為 12 的混合乳化劑 100 g，使用 Span 20（HLB 8.6）與 Tween 80（HLB 15.0），各需多少克？</span><span data-content-lang="en" lang="en">To formulate 100 g of emulsifier blend with HLB 12 using Span 20 (HLB 8.6) and Tween 80 (HLB 15.0), how much of each is required?</span></summary>
+      <div class="self-check-answer"><span data-content-lang="zh" lang="zh-TW">由混合加權式：$12 = [8.6\,x + 15(100-x)]/100 \implies 6.4\,x = 300$，解得 Span 20 需 $46.9\ \mathrm{g}$，Tween 80 需 $53.1\ \mathrm{g}$。</span><span data-content-lang="en" lang="en">From the weighted blend formula: $12 = [8.6\,x + 15(100-x)]/100 \implies 6.4\,x = 300$, yielding $46.9\ \mathrm{g}$ Span 20 and $53.1\ \mathrm{g}$ Tween 80.</span></div>
+    </details>
+  </section>
+
+  <section id="extras" data-display-group="resource">
+    <h2><span data-content-lang="zh" lang="zh-TW">延伸閱讀</span><span data-content-lang="en" lang="en">Further reading</span></h2>
+    <div class="further-reading">
+      <p><span data-content-lang="zh" lang="zh-TW">來源：2024 Liaw《Pharmaceutics I》講義 Chapter 5 Surfactant，PDF 第 61–93 頁（略過空白第 94 頁）。涵蓋表面與界面張力、潤濕現象、Young–Dupré 式、Gibbs 吸附式、Traube 規則、八大功能與四大結構分類、Span/Tween 系統、微胞聚集、CMC 點物性突變、Krafft 點、濁點、煤餾油酚肥皂溶液助溶、微脂體（Lipo-Dox™）以及 HLB 之三種計算法與用途對照。</span><span data-content-lang="en" lang="en">Source: 2024 Liaw Pharmaceutics I lecture, Chapter 5 Surfactant, PDF pp. 61–93 (skipping blank p. 94). Covers surface/interfacial tension, wetting, Young–Dupré, Gibbs equation, Traube's rule, 8 functional and 4 structural classes, Span/Tween, micelle aggregation, CMC transitions, Krafft point, cloud point, cresol solubilization, liposomes (Lipo-Dox™), and three HLB calculation methods with applications.</span></p>
+    </div>
+  </section>
+</main>
+</body>
+</html>

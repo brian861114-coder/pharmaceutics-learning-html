@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="zh-TW" data-theme="light" data-font="medium" data-width="wide" data-bilingual="true">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="藥劑學 I 膠體與分散系統：膠體定義、親液／疏液／締合膠體、物態與粒徑分類、比表面積。">
+  <title>第 1 章 膠體與分散系統｜藥劑學 I</title>
+  <script>window.MathJax={loader:{load:["[tex]/boldsymbol"]},tex:{packages:{"[+]":["boldsymbol"]},inlineMath:[["$","$"]],displayMath:[["$$","$$"]],tags:"ams"},startup:{typeset:false}};</script>
+  <script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+  <link rel="stylesheet" href="../../../../shared/core.css">
+  <link rel="stylesheet" href="../../../../shared/navigation.css" data-shared-navigation>
+  <script src="../../../../shared/core.js" defer></script>
+</head>
+<body>
+<a class="portal-home-link" href="../../index.html">← 返回學習中心</a>
+<nav class="sidebar" aria-label="本章目錄">
+  <div class="sidebar-header">
+    <div class="sidebar-subtitle"><span data-content-lang="zh" lang="zh-TW">藥劑學 I</span><span data-content-lang="en" lang="en">Pharmaceutics I</span></div>
+    <h2 class="sidebar-title"><span data-content-lang="zh" lang="zh-TW">膠體與分散系統</span><span data-content-lang="en" lang="en">Colloid and dispersed systems</span></h2>
+  </div>
+  <ul class="toc">
+    <li class="ns"><span data-content-lang="zh" lang="zh-TW">本章預覽</span><span data-content-lang="en" lang="en">Overview</span></li>
+    <li class="nsub"><a href="#preview"><span data-content-lang="zh" lang="zh-TW">核心問題與學習目標</span><span data-content-lang="en" lang="en">Question and objectives</span></a></li>
+    <li class="ns"><span data-content-lang="zh" lang="zh-TW">核心內容</span><span data-content-lang="en" lang="en">Core content</span></li>
+    <li class="nsub"><a href="#s1-1"><span data-content-lang="zh" lang="zh-TW">1.1 膠體與分散系統定義</span><span data-content-lang="en" lang="en">1.1 Definitions</span></a></li>
+    <li class="nsub"><a href="#s1-2"><span data-content-lang="zh" lang="zh-TW">1.2 親液膠體</span><span data-content-lang="en" lang="en">1.2 Lyophilic colloids</span></a></li>
+    <li class="nsub"><a href="#s1-3"><span data-content-lang="zh" lang="zh-TW">1.3 疏液膠體</span><span data-content-lang="en" lang="en">1.3 Lyophobic colloids</span></a></li>
+    <li class="nsub"><a href="#s1-4"><span data-content-lang="zh" lang="zh-TW">1.4 締合膠體</span><span data-content-lang="en" lang="en">1.4 Association colloids</span></a></li>
+    <li class="nsub"><a href="#s1-5"><span data-content-lang="zh" lang="zh-TW">1.5 依物態分類</span><span data-content-lang="en" lang="en">1.5 Physical state classification</span></a></li>
+    <li class="nsub"><a href="#s1-6"><span data-content-lang="zh" lang="zh-TW">1.6 依粒徑分類</span><span data-content-lang="en" lang="en">1.6 Particle size classification</span></a></li>
+    <li class="nsub"><a href="#s1-7"><span data-content-lang="zh" lang="zh-TW">1.7 比表面積與尺度效應</span><span data-content-lang="en" lang="en">1.7 Specific surface area</span></a></li>
+    <li class="ns"><span data-content-lang="zh" lang="zh-TW">章末整理</span><span data-content-lang="en" lang="en">Wrap-up</span></li>
+    <li><a href="#summary"><span data-content-lang="zh" lang="zh-TW">本章摘要</span><span data-content-lang="en" lang="en">Summary</span></a></li>
+    <li><a href="#common-mistakes"><span data-content-lang="zh" lang="zh-TW">常見錯誤</span><span data-content-lang="en" lang="en">Common mistakes</span></a></li>
+    <li><a href="#self-check"><span data-content-lang="zh" lang="zh-TW">自我檢測</span><span data-content-lang="en" lang="en">Self-check</span></a></li>
+    <li><a href="#extras"><span data-content-lang="zh" lang="zh-TW">延伸閱讀</span><span data-content-lang="en" lang="en">Further reading</span></a></li>
+  </ul>
+  <div class="sidebar-tools"><button type="button" data-action="toggle-theme" aria-label="切換深色或淺色模式">切換顯示主題</button></div>
+</nav>
+
+<main class="chapter-page" data-chapter-title="膠體與分散系統" data-prev-href="../../index.html" data-prev-label="回到科目首頁" data-next-href="ch02_rheology_zh.html" data-next-label="流變學">
+  <header class="chapter-header">
+    <div class="tag">Ch 1</div>
+    <h1><span data-content-lang="zh" lang="zh-TW">膠體與分散系統</span><span data-content-lang="en" lang="en">Colloid and dispersed systems</span></h1>
+    <p class="chapter-subtitle" lang="en">Pharmaceutics I · Liaw 2024 · PDF pp. 1–10</p>
+    <div class="chapter-meta" data-display-group="source"><span>Pharmaceutics I</span><span>廖嘉鴻 (Liaw)</span><span>pp. 1–10</span></div>
+  </header>
+
+  <section id="preview">
+    <h2><span data-content-lang="zh" lang="zh-TW">本章預覽</span><span data-content-lang="en" lang="en">Chapter preview</span></h2>
+    <div class="chapter-preview" data-display-group="orientation">
+      <h3><span data-content-lang="zh" lang="zh-TW">核心問題</span><span data-content-lang="en" lang="en">Core question</span></h3>
+      <div class="core-question">
+        <span data-content-lang="zh" lang="zh-TW">什麼是膠體與分散系統？依分散相與連續相的交互作用、物理狀態與粒徑尺度，如何系統性分類並理解其界面性質？</span>
+        <span data-content-lang="en" lang="en">What are colloids and dispersed systems, and how are they classified systematically by phase interaction, physical state, and particle size?</span>
+      </div>
+      <h3><span data-content-lang="zh" lang="zh-TW">學習目標</span><span data-content-lang="en" lang="en">Objectives</span></h3>
+      <ol class="learning-objectives">
+        <li><span data-content-lang="zh" lang="zh-TW">說明膠體系統與分散系統的定義，以及 10–100 Å 至 1 µm 的尺度範疇。</span><span data-content-lang="en" lang="en">Define colloidal and dispersed systems and explain the 10–100 Å to 1 µm size range.</span></li>
+        <li><span data-content-lang="zh" lang="zh-TW">辨析親液膠體、疏液膠體與締合膠體的熱力學特性、穩定機制與代表物質。</span><span data-content-lang="en" lang="en">Distinguish lyophilic, lyophobic, and association colloids regarding stability and lecture examples.</span></li>
+        <li><span data-content-lang="zh" lang="zh-TW">掌握物態矩陣（固／液／氣組合）與粒徑三階層（分子溶液、膠體分散、粗分散）之特性比較。</span><span data-content-lang="en" lang="en">Master the physical-state matrix and the three-tier particle size classification.</span></li>
+        <li><span data-content-lang="zh" lang="zh-TW">計算固體細分之比表面積 $A_{\mathrm{sp}}$，推導球體（$6/D$）與立方體（$6/L$）之幾何關係。</span><span data-content-lang="en" lang="en">Calculate $A_{\mathrm{sp}}$ for subdivided solids and derive geometric relations for spheres and cubes.</span></li>
+      </ol>
+      <h3><span data-content-lang="zh" lang="zh-TW">課程大綱（講義 p.2）</span><span data-content-lang="en" lang="en">Course syllabus (lecture p.2)</span></h3>
+      <p><span data-content-lang="zh" lang="zh-TW">本課「物理化學性質（Physicochemical properties）」單元涵蓋下列主題：</span><span data-content-lang="en" lang="en">The Physicochemical properties unit covers the following topics:</span></p>
+      <ul class="content">
+        <li><span data-content-lang="zh" lang="zh-TW">流變學（Rheology）</span><span data-content-lang="en" lang="en">Rheology</span></li>
+        <li><span data-content-lang="zh" lang="zh-TW">分子／粒子重量（Molecular/particle weight）</span><span data-content-lang="en" lang="en">Molecular/particle weight</span></li>
+        <li><span data-content-lang="zh" lang="zh-TW">吸附（Adsorption）</span><span data-content-lang="en" lang="en">Adsorption</span></li>
+        <li><span data-content-lang="zh" lang="zh-TW">微粉學（Micromeritics）</span><span data-content-lang="en" lang="en">Micromeritics</span></li>
+        <li><span data-content-lang="zh" lang="zh-TW">界面活性劑（Surfactants）</span><span data-content-lang="en" lang="en">Surfactants</span></li>
+        <li><span data-content-lang="zh" lang="zh-TW">懸浮劑（Suspensions）</span><span data-content-lang="en" lang="en">Suspensions</span></li>
+        <li><span data-content-lang="zh" lang="zh-TW">乳化劑（Emulsions）</span><span data-content-lang="en" lang="en">Emulsions</span></li>
+      </ul>
+      <div class="callout-warn prerequisite"><strong><span data-content-lang="zh" lang="zh-TW">先備知識</span><span data-content-lang="en" lang="en">Prerequisites</span></strong><br>
+        <span data-content-lang="zh" lang="zh-TW">需要溶液、相與界面的基本觀念：微粒分散於介質中，粒徑尺度將決定可觀察的物理化學與光學行為。</span>
+        <span data-content-lang="en" lang="en">You need basic concepts of phases and interfaces: particles dispersed in a medium, where size dictates physicochemical and optical behavior.</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="s1-1">
+    <h2><span data-content-lang="zh" lang="zh-TW">1.1 膠體與分散系統定義</span><span data-content-lang="en" lang="en">1.1 Colloid and dispersed system definitions</span></h2>
+    <div class="section-keypoints" data-display-group="keypoints"><strong><i data-lucide="key-round" class="course-icon" aria-hidden="true"></i> <span data-content-lang="zh" lang="zh-TW">本節重點</span><span data-content-lang="en" lang="en">Key points</span></strong>
+      <span>① <span data-content-lang="zh" lang="zh-TW">膠體系統至少有一維度介於約 10–100 Å 至 1 µm</span><span data-content-lang="en" lang="en">Colloidal systems have at least one dimension between 10–100 Å and 1 µm</span></span>
+      <span>② <span data-content-lang="zh" lang="zh-TW">分散系統由分散相（顆粒）與連續相（分散介質）構成</span><span data-content-lang="en" lang="en">A dispersed system comprises a dispersed phase distributed in a continuous medium</span></span>
+      <span>③ <span data-content-lang="zh" lang="zh-TW">膠體是分散相的一種重要尺度型態</span><span data-content-lang="en" lang="en">Colloids represent an important size regime of the dispersed phase</span></span>
+    </div>
+    <p><span data-content-lang="zh" lang="zh-TW">講義把<strong>膠體系統（colloidal system）</strong>定義為：至少一個組分有至少一維度落在約 10–100 Å（下限）至 1 µm（上限）之間。</span><span data-content-lang="en" lang="en">The lecture defines a <strong>colloidal system</strong> as having one or more components with at least one dimension between about 10 to 100 Å on the lower end and 1 µm on the upper end.</span></p>
+    <p><span data-content-lang="zh" lang="zh-TW"><strong>分散系統（dispersed system）</strong>由微粒物質（<strong>分散相 dispersed phase</strong>，如膠體）分佈於<strong>連續相 continuous medium</strong>（又稱分散介質 dispersion medium）中構成。</span><span data-content-lang="en" lang="en">A <strong>dispersed system</strong> consists of particulate matter—the <strong>dispersed phase</strong> (e.g., colloid)—distributed throughout a <strong>continuous medium</strong> (dispersion medium).</span></p>
+    <div class="callout" data-display-group="supplemental"><strong><span data-content-lang="zh" lang="zh-TW">教學補充</span><span data-content-lang="en" lang="en">Teaching note</span></strong><br>
+      <span data-content-lang="zh" lang="zh-TW">1 Å（埃）＝ $10^{-10}\text{ m} = 0.1\text{ nm}$。10–100 Å 相當於 1–10 nm；1 µm 為 1000 nm。奈米醫藥（常指 1–100 nm）即涵蓋於膠體科學範疇中。</span>
+      <span data-content-lang="en" lang="en">1 Å = $10^{-10}\text{ m} = 0.1\text{ nm}$. Thus 10–100 Å equals 1–10 nm, and 1 µm equals 1000 nm. Nanomedicine falls directly within the scope of colloid science.</span>
+    </div>
+  </section>
+
+  <section id="s1-2">
+    <h2><span data-content-lang="zh" lang="zh-TW">1.2 親液膠體</span><span data-content-lang="en" lang="en">1.2 Lyophilic colloids</span></h2>
+    <div class="section-keypoints" data-display-group="keypoints"><strong><i data-lucide="key-round" class="course-icon" aria-hidden="true"></i> <span data-content-lang="zh" lang="zh-TW">本節重點</span><span data-content-lang="en" lang="en">Key points</span></strong>
+      <span>① <span data-content-lang="zh" lang="zh-TW">分散相與介質具強親和力，靠廣泛溶合作用（solvation）穩定</span><span data-content-lang="en" lang="en">High affinity between phases; stabilized by extensive solvation</span></span>
+      <span>② <span data-content-lang="zh" lang="zh-TW">在水中會溶脹（swell）並自發均勻分散</span><span data-content-lang="en" lang="en">In water they swell and disperse spontaneously</span></span>
+      <span>③ <span data-content-lang="zh" lang="zh-TW">親液性質具溶劑特異性，換不同溶劑可能不成立</span><span data-content-lang="en" lang="en">Lyophilic behavior depends on solvent type</span></span>
+    </div>
+    <p><span data-content-lang="zh" lang="zh-TW">依相間交互作用，第一類為<strong>親液系統（lyophilic system）</strong>：分散相與分散介質間存在強親和力或吸引力，主要由廣泛的<strong>溶合作用（solvation）</strong>維持熱力學穩定。</span><span data-content-lang="en" lang="en">By phase interaction, the first class is the <strong>lyophilic system</strong>: affinity exists between the dispersed phase and medium, mediated by extensive <strong>solvation</strong>.</span></p>
+    <p><span data-content-lang="zh" lang="zh-TW">親液性質具有溶劑特異性。在水中可形成親液膠體者，換成其他液體未必可以。當連續相為水（H<sub>2</sub>O）時，分散相會自發<strong>溶脹（swell）</strong>並分散。</span><span data-content-lang="en" lang="en">Lyophilic behavior is solvent-dependent. A material forming a lyophilic colloid in water may not do so in another liquid. In water, particles swell and disperse spontaneously.</span></p>
+    <p><span data-content-lang="zh" lang="zh-TW">講義列舉之親液分散相與代表官能基：</span><span data-content-lang="en" lang="en">Lyophilic dispersed phases and characteristic functional groups from the lecture:</span></p>
+    <ul class="content">
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>澱粉（Starch）</strong>、<strong>甲基纖維素（Methylcellulose）</strong>：含羥基（$\mathrm{-OH}$ groups）。</span><span data-content-lang="en" lang="en"><strong>Starch</strong>, <strong>methylcellulose</strong>: carry hydroxyl groups ($\mathrm{-OH}$ groups).</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>阿拉伯膠（Acacia）</strong>、<strong>黃蓍膠（Tragacanth）</strong>：含羧基（$\mathrm{-COOH}$ groups）。</span><span data-content-lang="en" lang="en"><strong>Acacia</strong>, <strong>tragacanth</strong>: carry carboxyl groups ($\mathrm{-COOH}$ groups).</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>明膠（Gelatin）</strong>：含醯胺基（$\mathrm{-CONH_2}$ groups）；<strong>高嶺土（Kaolin）</strong>：含 $\mathrm{-OH}$ 與 $\mathrm{O^-}$。</span><span data-content-lang="en" lang="en"><strong>Gelatin</strong>: carries amide groups ($\mathrm{-CONH_2}$ groups); <strong>kaolin</strong>: carries $\mathrm{-OH}$ and $\mathrm{O^-}$.</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>膨潤土（Bentonite）</strong>：含矽氧基（$\mathrm{-SiO^-}$）；<strong>黃原膠（Xanthan gum）</strong>：含羧基（$\mathrm{-COOH}$ groups）等。</span><span data-content-lang="en" lang="en"><strong>Bentonite</strong>: carries silicate groups ($\mathrm{-SiO^-}$); <strong>xanthan gum</strong>: carries $\mathrm{-COOH}$ groups, etc.</span></li>
+    </ul>
+    <details class="example">
+      <summary><span data-content-lang="zh" lang="zh-TW">代表案例：甲基纖維素（Methylcellulose, MC，講義 p.5）</span><span data-content-lang="en" lang="en">Representative example: Methylcellulose (MC, lecture p.5)</span></summary>
+      <ul class="content">
+        <li><span data-content-lang="zh" lang="zh-TW">結構：長鏈取代型纖維素 $1,4\text{-}\beta$（Long chain substituted cellulose $1,4\text{-}\beta$）。</span><span data-content-lang="en" lang="en">Structure: Long chain substituted cellulose $1,4\text{-}\beta$.</span></li>
+        <li><span data-content-lang="zh" lang="zh-TW">凝膠形成：濃度 $>5\%$ 時形成凝膠（$>5\%$ gel）。</span><span data-content-lang="en" lang="en">Gel formation: forms a gel at concentrations $>5\%$.</span></li>
+        <li><span data-content-lang="zh" lang="zh-TW">水合條件：低溫水合 0–10 °C，需時 1 小時（Hydration: 0–10 °C, 1 hr）。</span><span data-content-lang="en" lang="en">Hydration condition: 0–10 °C for 1 hr.</span></li>
+        <li><span data-content-lang="zh" lang="zh-TW">高溫分散：80–90 °C 下以高剪切分散，冷卻時緩慢水合（Hydrate slow: 80–90 °C high shear dispersion）。</span><span data-content-lang="en" lang="en">High-temperature dispersion: 80–90 °C high shear dispersion, hydrating slowly upon cooling.</span></li>
+        <li><span data-content-lang="zh" lang="zh-TW">流變與作用力：具高黏度（High viscosity），分子間由偶極–偶極作用（Dipole-dipole interaction）維持。</span><span data-content-lang="en" lang="en">Rheology and forces: High viscosity; driven by dipole-dipole interactions.</span></li>
+        <li><span data-content-lang="zh" lang="zh-TW">鹽析現象：高濃度電解質會使其發生鹽析（Salt out: high concentration electrolytes）。</span><span data-content-lang="en" lang="en">Salting out: precipitated by high-concentration electrolytes.</span></li>
+        <li><span data-content-lang="zh" lang="zh-TW">凝膠點（Gel point）：50 °C（以 methylcellulose 4000 為例）。</span><span data-content-lang="en" lang="en">Gel point: 50 °C for methylcellulose 4000.</span></li>
+      </ul>
+    </details>
+    <figure class="figure" data-display-group="visual">
+      <img src="../../pages/slides/fig_ch01-p005-1_c.png" alt="講義 p.5：甲基纖維素重複單元：$1,4$-$\beta$ 醣苷鍵與甲氧基取代。" width="531" height="252" loading="eager" decoding="async">
+      <figcaption><span data-content-lang="zh" lang="zh-TW"><strong>圖 1.1</strong>（講義 p.5）甲基纖維素重複單元：$1,4$-$\beta$ 醣苷鍵與甲氧基取代。</span><span data-content-lang="en" lang="en"><strong>Fig. 1.1</strong> (lecture p.5) Methylcellulose repeat unit: $1,4$-$\beta$ linkage and methoxy substitution.</span></figcaption>
+    </figure>
+  </section>
+
+  <section id="s1-3">
+    <h2><span data-content-lang="zh" lang="zh-TW">1.3 疏液膠體</span><span data-content-lang="en" lang="en">1.3 Lyophobic colloids</span></h2>
+    <div class="section-keypoints" data-display-group="keypoints"><strong><i data-lucide="key-round" class="course-icon" aria-hidden="true"></i> <span data-content-lang="zh" lang="zh-TW">本節重點</span><span data-content-lang="en" lang="en">Key points</span></strong>
+      <span>① <span data-content-lang="zh" lang="zh-TW">分散相與分散介質間親和力極低</span><span data-content-lang="en" lang="en">Low affinity between dispersed phase and dispersion medium</span></span>
+      <span>② <span data-content-lang="zh" lang="zh-TW">在水中本質上不穩定，需界面活性劑或穩定劑維持分散</span><span data-content-lang="en" lang="en">Intrinsically unstable in water; requires surfactants or stabilizers</span></span>
+      <span>③ <span data-content-lang="zh" lang="zh-TW">受溶度積常數 $K_{\mathrm{sp}}$ 規範</span><span data-content-lang="en" lang="en">Governed by solubility product constant $K_{\mathrm{sp}}$</span></span>
+    </div>
+    <p><span data-content-lang="zh" lang="zh-TW">第二類為<strong>疏液系統（lyophobic system）</strong>：分散相與分散介質間親和力低。若連續相為水（H<sub>2</sub>O），微粒在水中本質上不穩定，必須加入界面活性劑或其他穩定劑。</span><span data-content-lang="en" lang="en">The second class is the <strong>lyophobic system</strong>: low affinity between dispersed phase and medium. In water, it is intrinsically unstable and requires surfactants or stabilizing agents.</span></p>
+    <p><span data-content-lang="zh" lang="zh-TW">此類系統之溶解平衡與<strong>溶度積常數（solubility product constant, $K_{\mathrm{sp}}$）</strong>相關。</span><span data-content-lang="en" lang="en">The solubility behavior is linked to the <strong>solubility product constant ($K_{\mathrm{sp}}$)</strong>.</span></p>
+    <p><span data-content-lang="zh" lang="zh-TW">講義列舉之疏液分散相實例：</span><span data-content-lang="en" lang="en">Lyophobic dispersed phase examples from the lecture:</span></p>
+    <ul class="content">
+      <li><span data-content-lang="zh" lang="zh-TW">無機物／難溶鹽：<strong>硫（sulfur）</strong>、<strong>氯化銀（AgCl）</strong>。</span><span data-content-lang="en" lang="en">Inorganic / insoluble salts: <strong>sulfur</strong>, <strong>AgCl</strong>.</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW">藥用輔料與疏水分子：<strong>硬脂酸鎂（Mg stearate）</strong>、<strong>類固醇（steroids）</strong>。</span><span data-content-lang="en" lang="en">Excipients and hydrophobic molecules: <strong>Mg stearate</strong>, <strong>steroids</strong>.</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW">吸附劑與聚合物：<strong>聚苯乙烯（polystyrene）</strong>、<strong>活性碳（activated charcoal）</strong>。</span><span data-content-lang="en" lang="en">Adsorbents and polymers: <strong>polystyrene</strong>, <strong>activated charcoal</strong>.</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW">油脂與疏水纖維素：<strong>棉籽油（cottonseed oil）</strong>、<strong>石蠟（paraffin）</strong>、<strong>乙基纖維素（ethylcellulose）</strong>。</span><span data-content-lang="en" lang="en">Oils and hydrophobic cellulose: <strong>cottonseed oil</strong>, <strong>paraffin</strong>, <strong>ethylcellulose</strong>.</span></li>
+    </ul>
+  </section>
+
+  <section id="s1-4">
+    <h2><span data-content-lang="zh" lang="zh-TW">1.4 締合膠體</span><span data-content-lang="en" lang="en">1.4 Association colloids</span></h2>
+    <div class="section-keypoints" data-display-group="keypoints"><strong><i data-lucide="key-round" class="course-icon" aria-hidden="true"></i> <span data-content-lang="zh" lang="zh-TW">本節重點</span><span data-content-lang="en" lang="en">Key points</span></strong>
+      <span>① <span data-content-lang="zh" lang="zh-TW">界面活性劑分子同時含親水與親油基團</span><span data-content-lang="en" lang="en">Surfactants contain both hydrophilic and lipophilic moieties</span></span>
+      <span>② <span data-content-lang="zh" lang="zh-TW">兩親性（amphiphilic）促使分子在溶液中自組裝形成膠體聚集體</span><span data-content-lang="en" lang="en">Amphiphilic nature drives self-assembled colloidal aggregates</span></span>
+      <span>③ <span data-content-lang="zh" lang="zh-TW">具 core（核心）與 palisade（柵欄層）結構</span><span data-content-lang="en" lang="en">Possesses core and palisade architecture</span></span>
+    </div>
+    <p><span data-content-lang="zh" lang="zh-TW">第三類為<strong>締合膠體（association colloid）</strong>：由單一分子內兼具親水與親油基團的界面活性劑構成。其<strong>兩親性（amphiphilic nature）</strong>促使其在溶液中自發形成膠體聚集體。</span><span data-content-lang="en" lang="en">The third class is the <strong>association colloid</strong>: formed by surfactants with hydrophilic and lipophilic moieties. Their <strong>amphiphilic nature</strong> drives self-assembly into colloidal aggregates.</span></p>
+    <figure class="figure" data-display-group="visual">
+      <img src="../../pages/slides/fig_ch01-p007-d1_c.png" alt="講義 p.7：締合膠體：兩親分子的 core 與 palisade。" width="1494" height="549" loading="lazy" decoding="async">
+      <figcaption><span data-content-lang="zh" lang="zh-TW"><strong>圖 1.2</strong>（講義 p.7）締合膠體：兩親分子的 core 與 palisade。</span><span data-content-lang="en" lang="en"><strong>Fig. 1.2</strong> (lecture p.7) Association colloid: amphiphile core and palisade.</span></figcaption>
+    </figure>
+
+    <ul class="content">
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>核心（core）</strong>：內部疏水聚集區，可包裹非極性分子。</span><span data-content-lang="en" lang="en"><strong>Core</strong>: internal hydrophobic domain capable of solubilizing nonpolar drugs.</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>柵欄層（palisade）</strong>：過渡至親水表面的定向排列層。</span><span data-content-lang="en" lang="en"><strong>Palisade</strong>: structured layer transitioning to the external hydrophilic surface.</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW">親水段代表：<strong>聚環氧乙烷 poly(ethylene oxide)</strong>。</span><span data-content-lang="en" lang="en">Hydrophilic segment example: <strong>poly(ethylene oxide)</strong>.</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW">疏水段代表：<strong>聚苯乙烯 poly(styrene)</strong>；自組裝（self-assembled）構造。</span><span data-content-lang="en" lang="en">Hydrophobic segment example: <strong>poly(styrene)</strong>; self-assembled architecture.</span></li>
+    </ul>
+    <div class="callout" data-display-group="supplemental"><strong><span data-content-lang="zh" lang="zh-TW">教學補充</span><span data-content-lang="en" lang="en">Teaching note</span></strong><br>
+      <span data-content-lang="zh" lang="zh-TW">低濃度時界面活性劑以單體（monomers）存在，屬分子溶液；達臨界微胞濃度（CMC）後自發締合為膠體微胞（micelles）。</span>
+      <span data-content-lang="en" lang="en">Surfactants exist as monomers (molecular solution) at low concentration, self-assembling into colloidal micelles above the critical micelle concentration (CMC).</span>
+    </div>
+  </section>
+
+  <section id="s1-5">
+    <h2><span data-content-lang="zh" lang="zh-TW">1.5 依物態分類</span><span data-content-lang="en" lang="en">1.5 Classification by physical state</span></h2>
+    <div class="section-keypoints" data-display-group="keypoints"><strong><i data-lucide="key-round" class="course-icon" aria-hidden="true"></i> <span data-content-lang="zh" lang="zh-TW">本節重點</span><span data-content-lang="en" lang="en">Key points</span></strong>
+      <span>① <span data-content-lang="zh" lang="zh-TW">以分散相（固／液／氣）與連續相（固／液／氣）組合分類</span><span data-content-lang="en" lang="en">Classified by dispersed phase × continuous medium matrix</span></span>
+      <span>② <span data-content-lang="zh" lang="zh-TW">氣體分散於氣體標為 XXX（完全互溶，不形成膠體分散系）</span><span data-content-lang="en" lang="en">Gas-in-gas is marked XXX (miscible, no disperse interface)</span></span>
+      <span>③ <span data-content-lang="zh" lang="zh-TW">涵蓋懸浮劑、乳劑、氣膠、軟膏、泡沫等多元藥學劑型</span><span data-content-lang="en" lang="en">Encompasses suspensions, emulsions, aerosols, ointments, and foams</span></span>
+    </div>
+    <p><span data-content-lang="zh" lang="zh-TW">依<strong>分散相與連續相的物理狀態</strong>（固體 Solid、液體 Liquid、氣體 Gas）可組合成九種形態。講義列出八類實例，氣–氣系統標記為 XXX：</span><span data-content-lang="en" lang="en">Disperse systems are arranged by the <strong>physical states of dispersed and continuous phases</strong>. Eight combinations are exemplified; gas-in-gas is marked XXX:</span></p>
+    <figure class="figure" data-display-group="visual">
+      <img src="../../pages/slides/fig_ch01-p008-d1_c.png" alt="講義 p.8：依物態分類分散系統（固／液／氣組合）。" width="1575" height="1008" loading="lazy" decoding="async">
+      <figcaption><span data-content-lang="zh" lang="zh-TW"><strong>圖 1.3</strong>（講義 p.8）依物態分類分散系統（固／液／氣組合）。</span><span data-content-lang="en" lang="en"><strong>Fig. 1.3</strong> (lecture p.8) Classification of disperse systems by physical state.</span></figcaption>
+    </figure>
+
+
+    <div class="table-scroll">
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th><span data-content-lang="zh" lang="zh-TW">分散相＼連續相</span><span data-content-lang="en" lang="en">Dispersed \ Continuous</span></th>
+            <th><span data-content-lang="zh" lang="zh-TW">固體（Solid）</span><span data-content-lang="en" lang="en">Solid</span></th>
+            <th><span data-content-lang="zh" lang="zh-TW">液體（Liquid）</span><span data-content-lang="en" lang="en">Liquid</span></th>
+            <th><span data-content-lang="zh" lang="zh-TW">氣體（Gas）</span><span data-content-lang="en" lang="en">Gas</span></th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong><span data-content-lang="zh" lang="zh-TW">固體（Solid）</span><span data-content-lang="en" lang="en">Solid</span></strong></td>
+            <td><span data-content-lang="zh" lang="zh-TW">含微細金屬玻璃（含金紅寶石玻璃 ruby glass containing gold）、合金（alloys）；糊劑如牙膏（toothpaste）、ZnO 糊劑。</span><span data-content-lang="en" lang="en">Glasses with dispersed metals (e.g., ruby glass containing gold); alloys; pastes such as toothpaste, ZnO paste.</span></td>
+            <td><span data-content-lang="zh" lang="zh-TW">溶膠（Sols）、磁流體（magmas）、凝膠（gels）；懸浮液如四環素口服懸浮液（Tetracycline Oral Suspension, U.S.P.）、高嶺土果膠合劑（Kaolin Mixture with Pectin, N.F.）。</span><span data-content-lang="en" lang="en">Sols, magmas, gels; suspensions such as Tetracycline Oral Suspension, U.S.P., Kaolin Mixture with Pectin, N.F.</span></td>
+            <td><span data-content-lang="zh" lang="zh-TW">煙（Smokes）、粉塵（dust）、固體氣膠（solid aerosols）、吹入劑（insufflations），如硫酸異丙腎上腺素（isoproterenol sulfate）、滑石基消毒劑。</span><span data-content-lang="en" lang="en">Smokes, dust, solid aerosols, insufflations, e.g., isoproterenol sulfate, talc-based disinfectants.</span></td>
+          </tr>
+          <tr>
+            <td><strong><span data-content-lang="zh" lang="zh-TW">液體（Liquid）</span><span data-content-lang="en" lang="en">Liquid</span></strong></td>
+            <td><span data-content-lang="zh" lang="zh-TW">固體乳劑（Solid emulsions，少見）：吸收型軟膏基劑如冷霜（Cold Cream, U.S.P.）、親水軟膏（Hydrophilic Ointment, U.S.P.）。</span><span data-content-lang="en" lang="en">Solid emulsions (rare): absorbed-base ointments such as Cold Cream, U.S.P., Hydrophilic Ointment, U.S.P.</span></td>
+            <td><span data-content-lang="zh" lang="zh-TW">乳劑（Emulsions）如牛奶（milk）、美乃滋（mayonnaise）、無菌植物甲萘醌乳劑（Sterile Phytonadione Emulsion, U.S.P.）。</span><span data-content-lang="en" lang="en">Emulsions such as milk, mayonnaise, Sterile Phytonadione Emulsion, U.S.P.</span></td>
+            <td><span data-content-lang="zh" lang="zh-TW">霧（Fog, mist）、液體氣膠（liquid aerosols）；喉鼻噴霧劑，如鹽酸奈甲唑啉溶液（naphazoline hydrochloride solution）。</span><span data-content-lang="en" lang="en">Fog, mist, liquid aerosols; throat and nasal relief sprays, such as naphazoline hydrochloride solution.</span></td>
+          </tr>
+          <tr>
+            <td><strong><span data-content-lang="zh" lang="zh-TW">氣體（Gas）</span><span data-content-lang="en" lang="en">Gas</span></strong></td>
+            <td><span data-content-lang="zh" lang="zh-TW">固體泡沫（Solid foam），如發泡塑膠（foamed plastics）、海綿（sponges）、浮石（pumice stone）、海泡石（meerschaums）、乾凝膠（xerogels）。</span><span data-content-lang="en" lang="en">Solid foam, e.g., foamed plastics, sponges, pumice stone, meerschaums, xerogels.</span></td>
+            <td><span data-content-lang="zh" lang="zh-TW">泡沫（Foams）；碳酸飲料（carbonated soft drinks）。</span><span data-content-lang="en" lang="en">Foams; carbonated soft drinks.</span></td>
+            <td><span data-content-lang="zh" lang="zh-TW">XXX（氣體分子間自由擴散完全混合，無相界面，不形成膠體分散系）。</span><span data-content-lang="en" lang="en">XXX (all gases mix completely at molecular scale; no interface formed).</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="s1-6">
+    <h2><span data-content-lang="zh" lang="zh-TW">1.6 依粒徑分類</span><span data-content-lang="en" lang="en">1.6 Classification by particle size</span></h2>
+    <div class="section-keypoints" data-display-group="keypoints"><strong><i data-lucide="key-round" class="course-icon" aria-hidden="true"></i> <span data-content-lang="zh" lang="zh-TW">本節重點</span><span data-content-lang="en" lang="en">Key points</span></strong>
+      <span>① <span data-content-lang="zh" lang="zh-TW">分子溶液（&lt;10 Å）、膠體分散（10 Å–1 µm）、粗分散（&gt;1 µm）三階層</span><span data-content-lang="en" lang="en">Three tiers: Molecular (&lt;10 Å), Colloidal (10 Å–1 µm), Coarse (&gt;1 µm)</span></span>
+      <span>② <span data-content-lang="zh" lang="zh-TW">膠體具布朗運動，可過濾紙但被超濾膜／透析膜截留</span><span data-content-lang="en" lang="en">Colloids show Brownian motion; pass filter paper but retained by ultrafilter/dialysis</span></span>
+      <span>③ <span data-content-lang="zh" lang="zh-TW">粗分散微粒可於光學顯微鏡觀察，會沉降或起乳，滲透壓可忽略</span><span data-content-lang="en" lang="en">Coarse particles settle or cream; osmotic pressure is negligible</span></span>
+    </div>
+    <p><span data-content-lang="zh" lang="zh-TW">依<strong>分散相顆粒尺度（Particle size）</strong>劃分為三大系統，講義比較其物理與傳輸特性：</span><span data-content-lang="en" lang="en">The classification by <strong>particle size</strong> divides disperse systems into three categories:</span></p>
+    <figure class="figure" data-display-group="visual">
+      <img src="../../pages/slides/fig_ch01-p009-d1_c.png" alt="講義 p.9：依粒徑分類：分子溶液、膠體與粗分散。" width="1628" height="1028" loading="lazy" decoding="async">
+      <figcaption><span data-content-lang="zh" lang="zh-TW"><strong>圖 1.4</strong>（講義 p.9）依粒徑分類：分子溶液、膠體與粗分散。</span><span data-content-lang="en" lang="en"><strong>Fig. 1.4</strong> (lecture p.9) Classification by particle size: molecular, colloidal, coarse.</span></figcaption>
+    </figure>
+
+
+    <div class="table-scroll">
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th><span data-content-lang="zh" lang="zh-TW">類別（Category）</span><span data-content-lang="en" lang="en">Category</span></th>
+            <th><span data-content-lang="zh" lang="zh-TW">粒徑範圍</span><span data-content-lang="en" lang="en">Size range</span></th>
+            <th><span data-content-lang="zh" lang="zh-TW">物理與傳輸特性</span><span data-content-lang="en" lang="en">Characteristics</span></th>
+            <th><span data-content-lang="zh" lang="zh-TW">講義實例</span><span data-content-lang="en" lang="en">Examples</span></th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong><span data-content-lang="zh" lang="zh-TW">分子溶液</span><span data-content-lang="en" lang="en">Molecular solutions</span></strong><br><span data-content-lang="zh" lang="zh-TW">（小分子與離子溶液）</span><span data-content-lang="en" lang="en">(Small molecules and ions)</span></td>
+            <td><span data-content-lang="zh" lang="zh-TW">&lt; 10 Å（&lt; 1 nm）</span><span data-content-lang="en" lang="en">Below 10 Å</span></td>
+            <td><span data-content-lang="zh" lang="zh-TW">處於電子顯微鏡解析極限下限；擴散速率極高；可通過濾紙、超濾膜及透析膜；具有高滲透壓。</span><span data-content-lang="en" lang="en">At lower limit of electron microscope resolution; high diffusion rates; passes filter paper, ultrafilter, and dialysis membranes; high osmotic pressure.</span></td>
+            <td><span data-content-lang="zh" lang="zh-TW">水中 NaCl、蔗糖或生物鹼鹽；棉籽油中維生素 A 醋酸酯（vitamin A acetate in cottonseed oil）。</span><span data-content-lang="en" lang="en">NaCl, sucrose, or alkaloidal salts in water; vitamin A acetate in cottonseed oil.</span></td>
+          </tr>
+          <tr>
+            <td><strong><span data-content-lang="zh" lang="zh-TW">膠體分散系</span><span data-content-lang="en" lang="en">Colloidal dispersions</span></strong><br><span data-content-lang="zh" lang="zh-TW">（巨分子溶液）</span><span data-content-lang="en" lang="en">(Macromolecule solutions)</span></td>
+            <td><span data-content-lang="zh" lang="zh-TW">10 Å 至 1 µm<br>（每顆粒約 $10^3$–$10^9$ 個原子）</span><span data-content-lang="en" lang="en">Between 10 Å and 1 µm ($10^3$ to $10^9$ atoms/particle)</span></td>
+            <td><span data-content-lang="zh" lang="zh-TW">電子顯微鏡與超顯微鏡下可見，光學顯微鏡不可見；擴散慢；具<strong>布朗運動（Brownian motion）</strong>；過濾紙但被超濾膜／透析膜截留；滲透壓低。</span><span data-content-lang="en" lang="en">Visible in electron and ultramicroscopes, invisible in light microscope; low diffusion; undergoes Brownian motion; passes filter paper, retained by ultrafilter and dialysis; low osmotic pressure.</span></td>
+            <td><span data-content-lang="zh" lang="zh-TW">膨潤土懸浮漿（Bentonite Magma, U.S.P.）、弱蛋白銀（Mild Silver Protein, N.F.）、細菌與病毒懸浮液；水中白蛋白與羧甲基纖維素鈉；苯中聚苯乙烯；界面活性劑微胞。</span><span data-content-lang="en" lang="en">Bentonite Magma, U.S.P.; Mild Silver Protein, N.F.; bacterial and virus suspensions; albumin and sodium carboxymethylcellulose in water; polystyrene in benzene; surfactant micelles.</span></td>
+          </tr>
+          <tr>
+            <td><strong><span data-content-lang="zh" lang="zh-TW">粗分散系</span><span data-content-lang="en" lang="en">Coarse dispersions</span></strong></td>
+            <td><span data-content-lang="zh" lang="zh-TW">&gt; 1 µm</span><span data-content-lang="en" lang="en">Above 1 µm</span></td>
+            <td><span data-content-lang="zh" lang="zh-TW">普通光學顯微鏡下可見；被一般濾紙截留；無擴散與布朗運動；會沉降（settle out）或浮升起乳（cream）；滲透壓可忽略。</span><span data-content-lang="en" lang="en">Visible in ordinary microscope; retained by filter paper; no diffusion or Brownian motion; settles out or creams; negligible osmotic pressure.</span></td>
+            <td><span data-content-lang="zh" lang="zh-TW">大多數藥用懸浮劑（suspensions）與乳劑（emulsions）；血液中之紅血球（erythrocytes in blood）。</span><span data-content-lang="en" lang="en">Most pharmaceutical suspensions and emulsions; erythrocytes in blood.</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="s1-7">
+    <h2><span data-content-lang="zh" lang="zh-TW">1.7 比表面積與尺度效應</span><span data-content-lang="en" lang="en">1.7 Specific surface area and size effect</span></h2>
+    <div class="section-keypoints" data-display-group="keypoints"><strong><i data-lucide="key-round" class="course-icon" aria-hidden="true"></i> <span data-content-lang="zh" lang="zh-TW">本節重點</span><span data-content-lang="en" lang="en">Key points</span></strong>
+      <span>① <span data-content-lang="zh" lang="zh-TW">$A_{\mathrm{sp}}$ 定義為材料之總表面積與其單位重量或體積之比值</span><span data-content-lang="en" lang="en">$A_{\mathrm{sp}}$ is surface area per unit weight or volume</span></span>
+      <span>② <span data-content-lang="zh" lang="zh-TW">粒徑減小時，表面原子／離子比例及連續相界面急遽增加</span><span data-content-lang="en" lang="en">Decreasing size drastically increases surface atom ratio and interface area</span></span>
+      <span>③ <span data-content-lang="zh" lang="zh-TW">球體 $A_{\mathrm{sp}} = 6/D$，立方體 $A_{\mathrm{sp}} = 6/L$</span><span data-content-lang="en" lang="en">$A_{\mathrm{sp}} = 6/D$ for spheres and $6/L$ for cubes</span></span>
+    </div>
+    <p><span data-content-lang="zh" lang="zh-TW"><strong>比表面積 $A_{\mathrm{sp}}$（specific surface area）</strong>定義為物質表面積與單位重量或體積之比值（$A/V$ 或 $A/m$）。微粒縮小時，表面原子比例與界面面積急遽增加。</span><span data-content-lang="en" lang="en"><strong>Specific surface area ($A_{\mathrm{sp}}$)</strong> is surface area per unit weight or volume ($A/V$ or $A/m$). As size falls, surface atom proportion and interface area expand markedly.</span></p>
+    <p><span data-content-lang="zh" lang="zh-TW">講義以<strong>固體立方體之連續細分（Subdivision of a solid cube）</strong>展示比表面積隨邊長 $L$ 縮小而急遽上升（單位 $\mathrm{cm^2/cm^3 = cm^{-1}}$）：</span><span data-content-lang="en" lang="en">The lecture illustrates this by <strong>subdivision of a solid cube</strong>, showing $A_{\mathrm{sp}}$ rising as edge $L$ decreases ($\mathrm{cm^2/cm^3 = cm^{-1}}$):</span></p>
+
+    <div class="table-scroll">
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th><span data-content-lang="zh" lang="zh-TW">立方體個數</span><span data-content-lang="en" lang="en">Number of cubes</span></th>
+            <th><span data-content-lang="zh" lang="zh-TW">邊長 $L$</span><span data-content-lang="en" lang="en">Edge length $L$</span></th>
+            <th><span data-content-lang="zh" lang="zh-TW">比表面積 $A_{\mathrm{sp}}\ (\mathrm{cm^{-1}})$</span><span data-content-lang="en" lang="en">$A_{\mathrm{sp}}\ (\mathrm{cm^{-1}})$</span></th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>$1$</td>
+            <td>$1\text{ cm}$</td>
+            <td>$6$</td>
+          </tr>
+          <tr>
+            <td>$10^3$</td>
+            <td>$1\text{ mm}$ ($0.1\text{ cm}$)</td>
+            <td>$60$</td>
+          </tr>
+          <tr>
+            <td>$10^6$</td>
+            <td>$0.1\text{ mm}$ ($0.01\text{ cm}$)</td>
+            <td>$600$</td>
+          </tr>
+          <tr>
+            <td>$10^9$</td>
+            <td>$0.01\text{ mm}$ ($0.001\text{ cm}$)</td>
+            <td>$6000$</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="formula-card" data-display-group="formula">
+      <div class="formula-label"><span data-content-lang="zh" lang="zh-TW">比表面積幾何公式（講義 p.10）</span><span data-content-lang="en" lang="en">Specific surface area geometric formulas (lecture p.10)</span></div>
+      <div class="eq">$$A_{\mathrm{sp}} = \frac{A}{V} = \frac{\pi D^2}{\frac{\pi}{6}D^3} = \frac{6}{D}\quad\text{(球體 Sphere, 直徑 }D\text{)}$$</div>
+      <div class="eq">$$A_{\mathrm{sp}} = \frac{A}{V} = \frac{6L^2}{L^3} = \frac{6}{L}\quad\text{(立方體 Cube, 邊長 }L\text{)}$$</div>
+      <div class="formula-note"><span data-content-lang="zh" lang="zh-TW">球體 $V = \frac{\pi}{6}D^3$、$A = \pi D^2$；立方體 $V = L^3$、$A = 6L^2$。投影片向量擷取破碎，公式依講義符號嚴謹重建（NEEDS_CHECK）。</span><span data-content-lang="en" lang="en">For a sphere, $V = \frac{\pi}{6}D^3$ and $A = \pi D^2$; for a cube, $V = L^3$ and $A = 6L^2$. Rebuilt from lecture symbols; marked NEEDS_CHECK due to fragmented slide text.</span></div>
+    </div>
+  </section>
+
+  <section id="summary" data-display-group="keypoints">
+    <h2><span data-content-lang="zh" lang="zh-TW">本章摘要</span><span data-content-lang="en" lang="en">Summary</span></h2>
+    <div class="chapter-summary">
+      <ul class="content">
+        <li><span data-content-lang="zh" lang="zh-TW">膠體系統之組分至少有一維度介於 10–100 Å 至 1 µm 之間；分散系統由分散相與連續分散介質組成。</span><span data-content-lang="en" lang="en">Colloidal systems have at least one dimension between 10–100 Å and 1 µm; dispersed systems pair a dispersed phase with a continuous medium.</span></li>
+        <li><span data-content-lang="zh" lang="zh-TW">依界面互作用分為：親液膠體（溶合良好、自發分散）、疏液膠體（本質不穩定、需界面活性劑）、締合膠體（兩親性分子自組裝為微胞）。</span><span data-content-lang="en" lang="en">By interaction: lyophilic (solvated, spontaneous dispersion), lyophobic (intrinsically unstable, requires surfactants), and association colloids (amphiphiles self-assembling into micelles).</span></li>
+        <li><span data-content-lang="zh" lang="zh-TW">依物態組合可歸納為八種分散體系（氣–氣為分子均勻混合物，不形成膠體）。</span><span data-content-lang="en" lang="en">By physical state: 8 combinations of solid, liquid, and gas phases (gas-in-gas forms a homogeneous solution, not a colloid).</span></li>
+        <li><span data-content-lang="zh" lang="zh-TW">依粒徑可嚴格區分為分子溶液（&lt;10 Å）、膠體分散（10 Å–1 µm）與粗分散（&gt;1 µm），在顯微鏡可見度、布朗運動、膜濾過性與滲透壓上有顯著差異。</span><span data-content-lang="en" lang="en">By size: molecular (&lt;10 Å), colloidal (10 Å–1 µm), and coarse (&gt;1 µm), differing markedly in visibility, Brownian motion, filterability, and osmotic pressure.</span></li>
+        <li><span data-content-lang="zh" lang="zh-TW">比表面積 $A_{\mathrm{sp}}$ 隨粒徑反比上升（球體 $6/D$、立方體 $6/L$），微粒化賦予膠體系統巨大的表面自由能與界面反應性。</span><span data-content-lang="en" lang="en">$A_{\mathrm{sp}}$ is inversely proportional to particle size ($6/D$ for spheres, $6/L$ for cubes), conferring high surface energy and interfacial reactivity.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="common-mistakes" data-display-group="keypoints">
+    <h2><span data-content-lang="zh" lang="zh-TW">常見錯誤</span><span data-content-lang="en" lang="en">Common mistakes</span></h2>
+    <div class="callout-warn"><strong><i data-lucide="zap" class="course-icon" aria-hidden="true"></i> <span data-content-lang="zh" lang="zh-TW">勿將三種分類軸度混淆</span><span data-content-lang="en" lang="en">Do not confuse the three independent classification axes</span></strong><br>
+      <span data-content-lang="zh" lang="zh-TW">互作用（親液／疏液／締合）、物態（固／液／氣組合）與粒徑尺度（分子／膠體／粗分散）是三個不同維度。親液高分子溶液（如白蛋白水溶液）在粒徑上屬於膠體分散，但巨分子本身即為單一分子；締合膠體在低濃度時為分子溶液，超過 CMC 始轉變為膠體微胞。</span>
+      <span data-content-lang="en" lang="en">Interaction, physical state, and size tier are independent axes. A macromolecular solution (e.g., albumin) behaves as a lyophilic colloid, yet the individual unit is a single molecule. Association colloids are molecular solutions below CMC and colloidal micelles above CMC.</span>
+    </div>
+    <div class="callout-warn"><strong><span data-content-lang="zh" lang="zh-TW">親液與疏液性非絕對，受分散介質決定</span><span data-content-lang="en" lang="en">Lyophilicity is solvent-dependent, not intrinsic</span></strong><br>
+      <span data-content-lang="zh" lang="zh-TW">同一物質在一種溶劑中為親液（如親水性高分子在水中），在非極性溶劑中可能為疏液；聚苯乙烯在水中為疏液膠體，但在苯（benzene）中則能自發溶合形成親液膠體溶液。</span>
+      <span data-content-lang="en" lang="en">A substance lyophilic in one solvent may be lyophobic in another. For instance, polystyrene is lyophobic in water but dissolves spontaneously to form a lyophilic solution in benzene.</span>
+    </div>
+    <div class="callout-warn"><strong><span data-content-lang="zh" lang="zh-TW">濾紙與透析膜的截留孔徑不同</span><span data-content-lang="en" lang="en">Filter paper vs dialysis membrane retention</span></strong><br>
+      <span data-content-lang="zh" lang="zh-TW">膠體微粒（10 Å–1 µm）可順利通過普通濾紙（通常孔徑數微米），但會被超濾膜與透析膜截留；只有粗分散（&gt;1 µm）才會被一般濾紙截留。</span>
+      <span data-content-lang="en" lang="en">Colloidal particles pass ordinary filter paper (pore size several µm) but are retained by ultrafilters and dialysis membranes. Only coarse particles (&gt;1 µm) are retained by filter paper.</span>
+    </div>
+  </section>
+
+  <section id="self-check" data-display-group="practice">
+    <h2><span data-content-lang="zh" lang="zh-TW">自我檢測</span><span data-content-lang="en" lang="en">Self-check</span></h2>
+    <details class="self-check-item">
+      <summary><span data-content-lang="zh" lang="zh-TW">氯化銀（AgCl）與甲基纖維素（MC）分散於水中，各屬於何種膠體？為什麼？</span><span data-content-lang="en" lang="en">When dispersed in water, which colloid types do AgCl and MC belong to, and why?</span></summary>
+      <div class="self-check-answer"><span data-content-lang="zh" lang="zh-TW">AgCl 屬於疏液膠體（與水親和力極低、本質不穩定、需添加界面活性劑維持分散，受 $K_{\mathrm{sp}}$ 規範）；甲基纖維素屬於親液膠體（含 $-\mathrm{OH}$ 基團，能藉廣泛溶合作用自發溶脹並分散於水中）。</span><span data-content-lang="en" lang="en">AgCl is a lyophobic colloid (low water affinity, intrinsically unstable, requires surfactants, governed by $K_{\mathrm{sp}}$); methylcellulose is a lyophilic colloid (carries $-\mathrm{OH}$ groups, swells and disperses spontaneously via extensive solvation).</span></div>
+    </details>
+    <details class="self-check-item">
+      <summary><span data-content-lang="zh" lang="zh-TW">為什麼氣體分散於氣體的組合在物態分類表中標記為 XXX？</span><span data-content-lang="en" lang="en">Why is gas dispersed in gas marked XXX in the physical state classification table?</span></summary>
+      <div class="self-check-answer"><span data-content-lang="zh" lang="zh-TW">因為所有氣體分子之間均能完全自由擴散並完全互溶，形成均相（homogeneous）分子混合物，無法形成具有相界面的不均相膠體分散系統。</span><span data-content-lang="en" lang="en">Because all gases mix completely at the molecular scale by diffusion, forming a homogeneous single phase without phase boundaries or colloidal interfaces.</span></div>
+    </details>
+    <details class="self-check-item">
+      <summary><span data-content-lang="zh" lang="zh-TW">將邊長 1 cm 的固體立方體細分為邊長 0.01 mm 的微小立方體，比表面積 $A_{\mathrm{sp}}$ 會變成多少？</span><span data-content-lang="en" lang="en">A solid cube of edge 1 cm is subdivided into cubes of edge 0.01 mm. What is the resulting $A_{\mathrm{sp}}$?</span></summary>
+      <div class="self-check-answer"><span data-content-lang="zh" lang="zh-TW">變成 $6000\text{ cm}^{-1}$。邊長 $L = 0.01\text{ mm} = 0.001\text{ cm}$，細分產生 $10^9$ 個立方體，$A_{\mathrm{sp}} = 6/L = 6 / 0.001\text{ cm} = 6000\text{ cm}^{-1}$（講義 p.10 數據表）。</span><span data-content-lang="en" lang="en">$6000\text{ cm}^{-1}$. Edge $L = 0.01\text{ mm} = 0.001\text{ cm}$, yielding $10^9$ cubes; $A_{\mathrm{sp}} = 6/L = 6 / 0.001\text{ cm} = 6000\text{ cm}^{-1}$ (lecture p.10).</span></div>
+    </details>
+    <details class="self-check-item">
+      <summary><span data-content-lang="zh" lang="zh-TW">某一未知分散液微粒可通過一般定性濾紙，但在超濾膜上被截留，且在顯微鏡下觀察到布朗運動，其粒徑尺度與系統類別為何？</span><span data-content-lang="en" lang="en">An unknown dispersion passes filter paper but is retained by an ultrafilter, exhibiting Brownian motion. What is its size range and category?</span></summary>
+      <div class="self-check-answer"><span data-content-lang="zh" lang="zh-TW">屬於膠體分散系（Colloidal dispersion），粒徑介於 10–100 Å 至 1 µm 之間。</span><span data-content-lang="en" lang="en">It belongs to colloidal dispersions, with particle size between 10–100 Å and 1 µm.</span></div>
+    </details>
+  </section>
+
+  <section id="extras" data-display-group="resource">
+    <h2><span data-content-lang="zh" lang="zh-TW">延伸閱讀</span><span data-content-lang="en" lang="en">Further reading</span></h2>
+    <div class="further-reading">
+      <p><span data-content-lang="zh" lang="zh-TW">來源：2024 Liaw《Pharmaceutics I》講義 Colloid，PDF 第 1–10 頁。講義封面所列主要參考書目包含：</span><span data-content-lang="en" lang="en">Source: 2024 Liaw Pharmaceutics I lecture, Colloid, PDF pp. 1–10. Cover references include:</span></p>
+      <ul class="content">
+        <li><span data-content-lang="zh" lang="zh-TW">Sprowls’ American Pharmacy (7th ed., 1975, Dittert Library)</span><span data-content-lang="en" lang="en">Sprowls’ American Pharmacy (7th ed., 1975, Dittert Library)</span></li>
+        <li><span data-content-lang="zh" lang="zh-TW">Remington: The Science and Practice of Pharmacy (23rd ed., 2023, Hendrickson)</span><span data-content-lang="en" lang="en">Remington: The Science and Practice of Pharmacy (23rd ed., 2023, Hendrickson)</span></li>
+        <li><span data-content-lang="zh" lang="zh-TW">Pharmaceutical Dosage Forms and Drug Delivery Systems (12th ed., 2023, Ansel)</span><span data-content-lang="en" lang="en">Pharmaceutical Dosage Forms and Drug Delivery Systems (12th ed., 2023, Ansel)</span></li>
+        <li><span data-content-lang="zh" lang="zh-TW">Martin’s Physical Pharmacy and Pharmaceutical Sciences (8th ed., 2024, Sinko)</span><span data-content-lang="en" lang="en">Martin’s Physical Pharmacy and Pharmaceutical Sciences (8th ed., 2024, Sinko)</span></li>
+        <li><span data-content-lang="zh" lang="zh-TW">中華藥典（第 9 版）與歷屆專門職業及技術人員高等考試藥師國考題庫</span><span data-content-lang="en" lang="en">Chinese Pharmacopoeia (9th Ed.) and National Pharmacist Licensure Examination items</span></li>
+      </ul>
+    </div>
+  </section>
+</main>
+</body>
+</html>

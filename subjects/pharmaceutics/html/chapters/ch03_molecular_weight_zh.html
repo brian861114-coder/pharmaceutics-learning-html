@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="zh-TW" data-theme="light" data-font="medium" data-width="wide" data-bilingual="true">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="藥劑學 I 分子量與粒子重量：布朗運動、擴散、沉降、數均／重均分子量、光散射、滲透壓與溶液黏度測定法。">
+  <title>第 3 章 分子量與粒子重量｜藥劑學 I</title>
+  <script>window.MathJax={loader:{load:["[tex]/boldsymbol"]},tex:{packages:{"[+]":["boldsymbol"]},inlineMath:[["$","$"]],displayMath:[["$$","$$"]],tags:"ams"},startup:{typeset:false}};</script>
+  <script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+  <link rel="stylesheet" href="../../../../shared/core.css">
+  <link rel="stylesheet" href="../../../../shared/navigation.css" data-shared-navigation>
+  <script src="../../../../shared/core.js" defer></script>
+</head>
+<body>
+<a class="portal-home-link" href="../../index.html">← 返回學習中心</a>
+<nav class="sidebar" aria-label="本章目錄">
+  <div class="sidebar-header">
+    <div class="sidebar-subtitle"><span data-content-lang="zh" lang="zh-TW">藥劑學 I</span><span data-content-lang="en" lang="en">Pharmaceutics I</span></div>
+    <h2 class="sidebar-title"><span data-content-lang="zh" lang="zh-TW">分子量與粒子重量</span><span data-content-lang="en" lang="en">Molecular and Particle Weight</span></h2>
+  </div>
+  <ul class="toc">
+    <li class="ns"><span data-content-lang="zh" lang="zh-TW">本章預覽</span><span data-content-lang="en" lang="en">Overview</span></li>
+    <li class="nsub"><a href="#preview"><span data-content-lang="zh" lang="zh-TW">核心問題與學習目標</span><span data-content-lang="en" lang="en">Question and objectives</span></a></li>
+    <li class="ns"><span data-content-lang="zh" lang="zh-TW">核心內容</span><span data-content-lang="en" lang="en">Core content</span></li>
+    <li class="nsub"><a href="#s3-1"><span data-content-lang="zh" lang="zh-TW">3.1 幾何因素與布朗運動</span><span data-content-lang="en" lang="en">3.1 Geometry and Brownian motion</span></a></li>
+    <li class="nsub"><a href="#s3-2"><span data-content-lang="zh" lang="zh-TW">3.2 擴散作用</span><span data-content-lang="en" lang="en">3.2 Diffusion</span></a></li>
+    <li class="nsub"><a href="#s3-3"><span data-content-lang="zh" lang="zh-TW">3.3 沉降作用</span><span data-content-lang="en" lang="en">3.3 Sedimentation</span></a></li>
+    <li class="nsub"><a href="#s3-4"><span data-content-lang="zh" lang="zh-TW">3.4 數均與重均分子量</span><span data-content-lang="en" lang="en">3.4 Number and weight averages</span></a></li>
+    <li class="nsub"><a href="#s3-5"><span data-content-lang="zh" lang="zh-TW">3.5 分子量測定方法</span><span data-content-lang="en" lang="en">3.5 Determination methods</span></a></li>
+    <li class="ns"><span data-content-lang="zh" lang="zh-TW">章末整理</span><span data-content-lang="en" lang="en">Wrap-up</span></li>
+    <li><a href="#summary"><span data-content-lang="zh" lang="zh-TW">本章摘要</span><span data-content-lang="en" lang="en">Summary</span></a></li>
+    <li><a href="#common-mistakes"><span data-content-lang="zh" lang="zh-TW">常見錯誤</span><span data-content-lang="en" lang="en">Common mistakes</span></a></li>
+    <li><a href="#self-check"><span data-content-lang="zh" lang="zh-TW">自我檢測</span><span data-content-lang="en" lang="en">Self-check</span></a></li>
+    <li><a href="#extras"><span data-content-lang="zh" lang="zh-TW">延伸閱讀</span><span data-content-lang="en" lang="en">Further reading</span></a></li>
+  </ul>
+  <div class="sidebar-tools"><button type="button" data-action="toggle-theme" aria-label="切換深色或淺色模式">切換顯示主題</button></div>
+</nav>
+
+<main class="chapter-page" data-chapter-title="分子量與粒子重量" data-prev-href="ch02_rheology_zh.html" data-prev-label="流變學" data-next-href="ch04_adsorption_zh.html" data-next-label="吸附">
+  <header class="chapter-header">
+    <div class="tag">Ch 3 · lecture Ch 2</div>
+    <h1><span data-content-lang="zh" lang="zh-TW">分子量與粒子重量</span><span data-content-lang="en" lang="en">Molecular and Particle Weight</span></h1>
+    <p class="chapter-subtitle" lang="en">Pharmaceutics I · Liaw 2024 · PDF pp. 29–40</p>
+    <div class="chapter-meta" data-display-group="source"><span>Pharmaceutics I</span><span>廖嘉鴻 (Liaw)</span><span>pp. 29–40</span></div>
+  </header>
+
+  <section id="preview">
+    <h2><span data-content-lang="zh" lang="zh-TW">本章預覽</span><span data-content-lang="en" lang="en">Chapter preview</span></h2>
+    <div class="chapter-preview" data-display-group="orientation">
+      <h3><span data-content-lang="zh" lang="zh-TW">核心問題</span><span data-content-lang="en" lang="en">Core question</span></h3>
+      <div class="core-question">
+        <span data-content-lang="zh" lang="zh-TW">粒子大小、形狀與表面積如何透過布朗運動、擴散與沉降影響分散系統？分子量與粒子重量又如何用數均與重均描述，並以實驗方法測得？</span>
+        <span data-content-lang="en" lang="en">How do particle size, shape, and surface area influence dispersion systems via Brownian motion, diffusion, and sedimentation—and how are molecular weights determined?</span>
+      </div>
+      <h3><span data-content-lang="zh" lang="zh-TW">學習目標</span><span data-content-lang="en" lang="en">Objectives</span></h3>
+      <ol class="learning-objectives">
+        <li><span data-content-lang="zh" lang="zh-TW">掌握粒徑與幾何特性對分散系統物理化學與生物藥劑學性質的 9 大影響。</span><span data-content-lang="en" lang="en">Identify the 9 key physicochemical and biopharmaceutical influences of particle geometry.</span></li>
+        <li><span data-content-lang="zh" lang="zh-TW">說明布朗運動、擴散與沉降的物理機制，並熟練愛因斯坦擴散式與臨界半徑 $r_c$。</span><span data-content-lang="en" lang="en">Explain Brownian motion, diffusion, and sedimentation mechanisms, and master Einstein’s diffusion law and critical radius $r_c$.</span></li>
+        <li><span data-content-lang="zh" lang="zh-TW">計算數均分子量 $M_n$ 與重均分子量 $M_w$，理解多分散度比值 $M_w/M_n = 1 + P$。</span><span data-content-lang="en" lang="en">Calculate number-average $M_n$ and weight-average $M_w$, and understand polydispersity $M_w/M_n = 1 + P$.</span></li>
+        <li><span data-content-lang="zh" lang="zh-TW">比較光散射法、滲透壓法與溶液黏度法（Poiseuille、Huggins、Mark–Houwink）的測定原理。</span><span data-content-lang="en" lang="en">Compare the principles of light scattering, osmotic pressure, and solution viscosity for molecular weight determination.</span></li>
+      </ol>
+      <div class="callout-warn prerequisite"><strong><span data-content-lang="zh" lang="zh-TW">先備知識</span><span data-content-lang="en" lang="en">Prerequisites</span></strong><br>
+        <span data-content-lang="zh" lang="zh-TW">需要膠體分散系統的基本概念：微粒子懸浮於連續相介質中，持續受到溶劑分子熱運動的碰撞。</span>
+        <span data-content-lang="en" lang="en">Requires basic understanding of colloidal dispersions: microscopic particles suspended in a continuous medium undergoing constant thermal collisions.</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="s3-1">
+    <h2><span data-content-lang="zh" lang="zh-TW">3.1 幾何因素與布朗運動</span><span data-content-lang="en" lang="en">3.1 Geometry and Brownian motion</span></h2>
+    <div class="section-keypoints" data-display-group="keypoints"><strong><i data-lucide="key-round" class="course-icon" aria-hidden="true"></i> <span data-content-lang="zh" lang="zh-TW">本節重點</span><span data-content-lang="en" lang="en">Key points</span></strong>
+      <span>① <span data-content-lang="zh" lang="zh-TW">粒徑、形狀與比表面積深刻影響分散系統的 9 大性質</span><span data-content-lang="en" lang="en">Size, shape, and surface area dictate 9 key properties of dispersion systems</span></span>
+      <span>② <span data-content-lang="zh" lang="zh-TW">布朗運動源自介質分子的動能撞擊</span><span data-content-lang="en" lang="en">Brownian motion originates from kinetic collisions of dispersion medium molecules</span></span>
+      <span>③ <span data-content-lang="zh" lang="zh-TW">直徑約 4 μm 或更小的微粒表現顯著</span><span data-content-lang="en" lang="en">Exhibited distinctly by particles about 4 μm in diameter or smaller</span></span>
+    </div>
+    <p><span data-content-lang="zh" lang="zh-TW">在微粒與膠體系統中，粒子的三大幾何因素為<strong>大小（size）</strong>、<strong>形狀（shape）</strong>與<strong>表面積（surface area）</strong>。</span><span data-content-lang="en" lang="en">In particulate and colloidal systems, the three primary geometric factors are <strong>size</strong>, <strong>shape</strong>, and <strong>surface area</strong>.</span></p>
+    <p><span data-content-lang="zh" lang="zh-TW">講義指出，這些幾何因素直接影響製劑與藥物的 9 大核心性質：</span><span data-content-lang="en" lang="en">The lecture highlights 9 core properties influenced by these geometric factors:</span></p>
+    <ul class="content">
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>沉降（sedimentation）</strong>：重力與粒徑平方正相關。</span><span data-content-lang="en" lang="en"><strong>Sedimentation</strong>: gravity settling correlates with particle size squared.</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>擴散（diffusion）</strong>：粒徑越小，擴散係數越大。</span><span data-content-lang="en" lang="en"><strong>Diffusion</strong>: smaller particles yield larger diffusion coefficients.</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>安定性（stability）</strong>：影響聚集、結塊與相分離速度。</span><span data-content-lang="en" lang="en"><strong>Stability</strong>: governs rates of aggregation, caking, and phase separation.</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>溶解度（solubility）</strong>：奈米級微粒具有較高平衡溶解度。</span><span data-content-lang="en" lang="en"><strong>Solubility</strong>: submicron/nanoparticles show enhanced equilibrium solubility.</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>溶出速率（dissolution）</strong>：比表面積增加顯著加速溶出。</span><span data-content-lang="en" lang="en"><strong>Dissolution</strong>: increased specific surface area markedly accelerates dissolution.</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>穿透速率（penetration rate）</strong>：影響跨膜與組織滲透性。</span><span data-content-lang="en" lang="en"><strong>Penetration rate</strong>: influences mucosal, skin, and biological barrier permeability.</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>生體可用率（bioavailability）</strong>：溶出與穿透改變直接左右藥效。</span><span data-content-lang="en" lang="en"><strong>Bioavailability</strong>: changes in dissolution and permeability directly alter drug absorption.</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>顏色（color）</strong>：光散射與吸收隨微粒大小改變。</span><span data-content-lang="en" lang="en"><strong>Color</strong>: optical absorption and scattering shift with particle dimensions.</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>毒性（toxicity）</strong>：極小微粒可能具備特殊的細胞吸收與毒性機制。</span><span data-content-lang="en" lang="en"><strong>Toxicity</strong>: ultra-fine particles may exhibit unique cellular uptake and toxicological profiles.</span></li>
+    </ul>
+    <p><span data-content-lang="zh" lang="zh-TW"><strong>布朗運動（Brownian motion）</strong>是懸浮微粒子因分散介質分子的熱動能撞擊，所產生的隨機、不規則運動。</span><span data-content-lang="en" lang="en"><strong>Brownian motion</strong> is the random, erratic movement of suspended microscopic particles due to the kinetic motion of molecules of the dispersion medium.</span></p>
+    <p><span data-content-lang="zh" lang="zh-TW">此現象主要表現在直徑約 $4\ \mu\mathrm{m}$ 或更小的粒子；當粒子較大時，各方撞擊力互相抵消，宏觀運動消失。</span><span data-content-lang="en" lang="en">This phenomenon is prominently exhibited by particles about 4 micrometers ($\mu\mathrm{m}$) in diameter or smaller.</span></p>
+  </section>
+
+  <section id="s3-2">
+    <h2><span data-content-lang="zh" lang="zh-TW">3.2 擴散作用</span><span data-content-lang="en" lang="en">3.2 Diffusion</span></h2>
+    <div class="section-keypoints" data-display-group="keypoints"><strong><i data-lucide="key-round" class="course-icon" aria-hidden="true"></i> <span data-content-lang="zh" lang="zh-TW">本節重點</span><span data-content-lang="en" lang="en">Key points</span></strong>
+      <span>① <span data-content-lang="zh" lang="zh-TW">擴散是布朗運動的宏觀自發結果</span><span data-content-lang="en" lang="en">Diffusion is the macroscopic spontaneous outcome of Brownian movement</span></span>
+      <span>② <span data-content-lang="zh" lang="zh-TW">愛因斯坦擴散定律：$x^2 = 2Dt$</span><span data-content-lang="en" lang="en">Einstein’s law of diffusion: $x^2 = 2Dt$</span></span>
+      <span>③ <span data-content-lang="zh" lang="zh-TW">球形粒子擴散係數：$D = \frac{RT}{6\pi\eta r N}$</span><span data-content-lang="en" lang="en">Diffusion coefficient for spheres: $D = \frac{RT}{6\pi\eta r N}$</span></span>
+      <span>④ <span data-content-lang="zh" lang="zh-TW">極小粒子受重力沉降的影響可忽略</span><span data-content-lang="en" lang="en">Influence of gravity on settling is negligible for very small particles</span></span>
+    </div>
+    <p><span data-content-lang="zh" lang="zh-TW"><strong>擴散（diffusion）</strong>是布朗運動的直接結果：粒子自發從高濃度區域移向低濃度區域，直到系統濃度完全均勻。</span><span data-content-lang="en" lang="en"><strong>Diffusion</strong> is a direct result of Brownian movement: particles diffuse spontaneously from a region of higher concentration to one of lower concentration until the system concentration is uniform throughout.</span></p>
+    <div class="formula-card" data-display-group="formula">
+      <div class="formula-label"><span data-content-lang="zh" lang="zh-TW">愛因斯坦擴散定律（講義 p.31）</span><span data-content-lang="en" lang="en">Einstein’s law of diffusion (lecture p.31)</span></div>
+      <div class="eq">$$x^2 = 2Dt \quad \implies \quad x = \sqrt{2Dt}$$</div>
+      <div class="formula-note"><span data-content-lang="zh" lang="zh-TW">$x$：膠體粒子的平均位移；$t$：時間；$D$：擴散係數（diffusion coefficient）。</span><span data-content-lang="en" lang="en">$x$: displacement of a colloidal particle; $t$: time; $D$: diffusion coefficient.</span></div>
+    </div>
+    <p><span data-content-lang="zh" lang="zh-TW">熱運動動能（$kT$ 或 $RT/N$）驅動擴散，而液體黏度產生摩擦阻力 $F$（friction factor）：</span><span data-content-lang="en" lang="en">Thermal energy ($kT$ or $RT/N$) drives diffusion, opposed by the hydrodynamic friction factor $F$:</span></p>
+    <div class="formula-card" data-display-group="formula">
+      <div class="formula-label"><span data-content-lang="zh" lang="zh-TW">擴散係數與摩擦因子（講義 p.31）</span><span data-content-lang="en" lang="en">Diffusion coefficient and friction factor (lecture p.31)</span></div>
+      <div class="eq">$$D = \frac{kT}{F} = \frac{RT}{NF}$$</div>
+      <div class="formula-note"><span data-content-lang="zh" lang="zh-TW">$F$：摩擦因子（阻力，源於液體黏度）；$k$：Boltzmann 常數；$T$：絕對溫度（K）；$R$：氣體常數；$N$：Avogadro 常數（$6.023\times 10^{23}\ \mathrm{mol^{-1}}$）。</span><span data-content-lang="en" lang="en">$F$: friction factor (resistance to diffusion from viscosity); $k$: Boltzmann constant; $T$: absolute temperature; $R$: gas constant; $N$: Avogadro’s number.</span></div>
+    </div>
+    <p><span data-content-lang="zh" lang="zh-TW">對半徑為 $r$ 的球形粒子，由 Stokes 定律知摩擦因子 $F = 6\pi\eta r$（$\eta$ 為介質黏度），代入可得 Stokes–Einstein 關係式：</span><span data-content-lang="en" lang="en">For spherical particles of radius $r$, Stokes’ law gives $F = 6\pi\eta r$ ($\eta$: medium viscosity), leading to the Stokes–Einstein equation:</span></p>
+    <div class="formula-card" data-display-group="formula">
+      <div class="formula-label"><span data-content-lang="zh" lang="zh-TW">球形粒子擴散與位移（講義 p.31）</span><span data-content-lang="en" lang="en">Spherical particle diffusion and displacement (lecture p.31)</span></div>
+      <div class="eq">$$D = \frac{RT}{6\pi\eta r N}, \qquad x^2 = \frac{RTt}{3\pi\eta r N} \quad \implies \quad x = \sqrt{\frac{RTt}{3\pi\eta r N}}$$</div>
+      <div class="formula-note"><span data-content-lang="zh" lang="zh-TW">講義所列 CGS 制氣體常數 $R = 8.314\times 10^7\ \mathrm{g\cdot cm^2/(mol\cdot K\cdot s^2)} = 8.314\times 10^7\ \mathrm{erg/(mol\cdot K)}$。對極小粒子，重力沉降的影響可忽略。</span><span data-content-lang="en" lang="en">The lecture uses CGS units $R = 8.314\times 10^7\ \mathrm{erg/(mol\cdot K)}$. For very small particles, gravity settling is negligible.</span></div>
+    </div>
+    <details class="example">
+      <summary><span data-content-lang="zh" lang="zh-TW">例題：球狀蛋白質擴散計算（講義 p.32）</span><span data-content-lang="en" lang="en">Example: Globular protein diffusion calculation (lecture p.32)</span></summary>
+      <div class="example-content">
+        <p><span data-content-lang="zh" lang="zh-TW">已知條件：球狀蛋白質半徑 $r = 35\ \text{Å} = 35\times 10^{-8}\ \mathrm{cm}$，溫度 $T = 20^\circ\mathrm{C} = 293\ \mathrm{K}$，水黏度 $\eta = 1\ \mathrm{cp} = 0.01\ \mathrm{g/(cm\cdot s)}$，擴散時間 $t = 24\ \mathrm{h} = 86400\ \mathrm{s}$。求擴散係數 $D$ 與位移 $x$。</span><span data-content-lang="en" lang="en">Given: protein radius $r = 35\ \text{Å} = 35\times 10^{-8}\ \mathrm{cm}$, $T = 20^\circ\mathrm{C} = 293\ \mathrm{K}$, viscosity $\eta = 1\ \mathrm{cp} = 0.01\ \mathrm{poise}$, time $t = 24\ \mathrm{h} = 86400\ \mathrm{s}$. Find $D$ and $x$.</span></p>
+        <p><span data-content-lang="zh" lang="zh-TW"><strong>計算步驟 1（求 $D$）：</strong></span><span data-content-lang="en" lang="en"><strong>Step 1 (Find $D$):</strong></span></p>
+        <p><span data-content-lang="zh" lang="zh-TW">$$D = \frac{(8.314\times 10^7\ \mathrm{erg/(mol\cdot K)})\times 293\ \mathrm{K}}{6\pi \times (0.01\ \mathrm{g/(cm\cdot s)}) \times (35\times 10^{-8}\ \mathrm{cm}) \times (6.023\times 10^{23}\ \mathrm{mol^{-1}})} = 6.13\times 10^{-7}\ \mathrm{cm^2/s}$$</span><span data-content-lang="en" lang="en">$$D = \frac{(8.314\times 10^7)\times 293}{6\pi \times 0.01 \times (35\times 10^{-8}) \times (6.023\times 10^{23})} = 6.13\times 10^{-7}\ \mathrm{cm^2/s}$$</span></p>
+        <p><span data-content-lang="zh" lang="zh-TW"><strong>計算步驟 2（求 $x$）：</strong></span><span data-content-lang="en" lang="en"><strong>Step 2 (Find $x$):</strong></span></p>
+        <p><span data-content-lang="zh" lang="zh-TW">$$x = \sqrt{2Dt} = \sqrt{2 \times (6.13\times 10^{-7}\ \mathrm{cm^2/s}) \times (86400\ \mathrm{s})} = \sqrt{0.1059\ \mathrm{cm^2}} \approx 0.326\ \mathrm{cm}$$</span><span data-content-lang="en" lang="en">$$x = \sqrt{2Dt} = \sqrt{2 \times (6.13\times 10^{-7}\ \mathrm{cm^2/s}) \times (86400\ \mathrm{s})} = \sqrt{0.1059\ \mathrm{cm^2}} \approx 0.326\ \mathrm{cm}$$</span></p>
+      </div>
+    </details>
+  </section>
+
+  <section id="s3-3">
+    <h2><span data-content-lang="zh" lang="zh-TW">3.3 沉降作用</span><span data-content-lang="en" lang="en">3.3 Sedimentation</span></h2>
+    <div class="section-keypoints" data-display-group="keypoints"><strong><i data-lucide="key-round" class="course-icon" aria-hidden="true"></i> <span data-content-lang="zh" lang="zh-TW">本節重點</span><span data-content-lang="en" lang="en">Key points</span></strong>
+      <span>① <span data-content-lang="zh" lang="zh-TW">布朗運動維持均勻分布，重力促使粒子沉降</span><span data-content-lang="en" lang="en">Brownian motion maintains uniformity, while gravity drives sedimentation</span></span>
+      <span>② <span data-content-lang="zh" lang="zh-TW">驅動力與黏滯阻力在終端等速時達成平衡</span><span data-content-lang="en" lang="en">Driving force and resisting force balance at constant terminal velocity</span></span>
+      <span>③ <span data-content-lang="zh" lang="zh-TW">臨界半徑 $r_c$（約 10 Å）下，沉降被布朗運動完全阻止</span><span data-content-lang="en" lang="en">Below critical radius $r_c$ (~10 Å), settling is prevented by Brownian motion</span></span>
+    </div>
+    <p><span data-content-lang="zh" lang="zh-TW">在<strong>沉降（sedimentation）</strong>過程中，分散系統存在兩種互相拮抗的力量：</span><span data-content-lang="en" lang="en">In <strong>sedimentation</strong>, two competing tendencies govern the dispersion:</span></p>
+    <ul class="content">
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>布朗運動（Brownian motion）</strong>：使粒子在分散系統中維持隨機且均勻的分布。</span><span data-content-lang="en" lang="en"><strong>Brownian motion</strong>: tends to keep particles uniformly distributed throughout dispersions.</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>重力作用（Gravity）</strong>：促使密度大於介質的粒子向下沉降。</span><span data-content-lang="en" lang="en"><strong>Gravity</strong>: tends to cause particles to settle downward.</span></li>
+    </ul>
+    <p><span data-content-lang="zh" lang="zh-TW">沉降機制的受力分析：</span><span data-content-lang="en" lang="en">Force analysis of sedimentation mechanics:</span></p>
+    <ul class="content">
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>驅動力（driving force）</strong>：由粒子密度 $d_p$ 與液體密度 $d_L$ 之密度差及重力加速度決定。</span><span data-content-lang="en" lang="en"><strong>Driving force</strong>: governed by the density difference between particles $d_p$ and liquid $d_L$.</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>阻力（resisting force）</strong>：介質黏度所產生的流體阻力，正比於粒子移動速率 $V$。</span><span data-content-lang="en" lang="en"><strong>Resisting force</strong>: frictional drag from liquid viscosity, proportional to particle velocity $V$.</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW">當驅動力等於阻力時，粒子以等速沉降，沉降高度為 $h$。</span><span data-content-lang="en" lang="en">When driving and resisting forces balance, particles settle at constant velocity over height $h$.</span></li>
+    </ul>
+    <div class="callout" data-display-group="supplemental"><strong><span data-content-lang="zh" lang="zh-TW">臨界半徑概念（講義 p.34）</span><span data-content-lang="en" lang="en">Concept of Critical Radius (lecture p.34)</span></strong><br>
+      <span data-content-lang="zh" lang="zh-TW">講義定義<strong>臨界半徑（critical radius, $r_c$）</strong>：當分散粒子接近膠體粒徑下限（約 $10\ \text{Å} = 1\ \mathrm{nm}$）時，給定時間內重力沉降的距離恰好等於布朗運動的平均位移，沉降作用被布朗運動完全抵消。</span>
+      <span data-content-lang="en" lang="en">The lecture defines <strong>critical radius ($r_c$)</strong>: for particles near the lower colloidal boundary (~$10\ \text{Å}$), the settling distance in a given time interval equals the mean Brownian displacement, preventing sedimentation.</span>
+    </div>
+  </section>
+
+  <section id="s3-4">
+    <h2><span data-content-lang="zh" lang="zh-TW">3.4 數均與重均分子量</span><span data-content-lang="en" lang="en">3.4 Number and weight averages</span></h2>
+    <div class="section-keypoints" data-display-group="keypoints"><strong><i data-lucide="key-round" class="course-icon" aria-hidden="true"></i> <span data-content-lang="zh" lang="zh-TW">本節重點</span><span data-content-lang="en" lang="en">Key points</span></strong>
+      <span>① <span data-content-lang="zh" lang="zh-TW">數均 $M_n$ 依粒子數目加權；重均 $M_w$ 依質量加權</span><span data-content-lang="en" lang="en">$M_n$ is weighted by particle count; $M_w$ is weighted by mass</span></span>
+      <span>② <span data-content-lang="zh" lang="zh-TW">多分散系統中質量大者使重均顯著偏高（$M_w > M_n$）</span><span data-content-lang="en" lang="en">In polydisperse systems, larger species elevate $M_w$ such that $M_w > M_n$</span></span>
+      <span>③ <span data-content-lang="zh" lang="zh-TW">多分散度指標：$M_w/M_n = 1 + P$</span><span data-content-lang="en" lang="en">Polydispersity index: $M_w/M_n = 1 + P$</span></span>
+    </div>
+    <p><span data-content-lang="zh" lang="zh-TW">天然與合成高分子、膠體粒子通常具有不同大小，屬於<strong>多分散系統（polydisperse system）</strong>，需以兩種平均方式描述：</span><span data-content-lang="en" lang="en">Polymeric and colloidal systems are typically <strong>polydisperse</strong>, requiring two statistical averages:</span></p>
+    <figure class="figure" data-display-group="visual">
+      <img src="../../pages/slides/fig_ch03-p035-1_c.png" alt="講義 p.35：數均 $M_n$ 與重均 $M_w$ 定義。" width="1262" height="872" loading="eager" decoding="async">
+      <figcaption><span data-content-lang="zh" lang="zh-TW"><strong>圖 3.1</strong>（講義 p.35）數均 $M_n$ 與重均 $M_w$ 定義。</span><span data-content-lang="en" lang="en"><strong>Fig. 3.1</strong> (lecture p.35) Number-average $M_n$ and weight-average $M_w$.</span></figcaption>
+    </figure>
+    <figure class="figure" data-display-group="visual">
+      <img src="../../pages/slides/fig_ch03-p036-d1_c.png" alt="講義 p.36：分子量分布與 $M_n$、$M_w$ 相對位置。" width="1443" height="605" loading="lazy" decoding="async">
+      <figcaption><span data-content-lang="zh" lang="zh-TW"><strong>圖 3.2</strong>（講義 p.36）分子量分布與 $M_n$、$M_w$ 相對位置。</span><span data-content-lang="en" lang="en"><strong>Fig. 3.2</strong> (lecture p.36) Molecular-weight distribution with $M_n$ and $M_w$.</span></figcaption>
+    </figure>
+
+    <ul class="content">
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>數均分子量（number-average molecular weight, $M_n$）</strong>：以粒子數目（莫耳數）為加權基準。$N_i$ 為第 $i$ 種分子的數目，$M_i$ 為個體分子量。</span><span data-content-lang="en" lang="en"><strong>Number-average molecular weight ($M_n$)</strong>: weighted by particle count. $N_i$ is number of particles; $M_i$ is individual molecular weight.</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>重均分子量（weight-average molecular weight, $M_w$）</strong>：以質量（克數或 g/L）為加權基準。$W_i = N_i M_i$ 為第 $i$ 種物種的質量。</span><span data-content-lang="en" lang="en"><strong>Weight-average molecular weight ($M_w$)</strong>: weighted by total mass. $W_i = N_i M_i$ is the mass of species $i$.</span></li>
+    </ul>
+    <div class="formula-card" data-display-group="formula">
+      <div class="formula-label"><span data-content-lang="zh" lang="zh-TW">數均與重均分子量公式（講義 p.35）</span><span data-content-lang="en" lang="en">Formulas for $M_n$ and $M_w$ (lecture p.35)</span></div>
+      <div class="eq">$$M_n = \frac{\sum N_i M_i}{\sum N_i}, \qquad M_w = \frac{\sum W_i M_i}{\sum W_i} = \frac{\sum N_i M_i^2}{\sum N_i M_i}$$</div>
+      <div class="formula-note"><span data-content-lang="zh" lang="zh-TW">多分散度比值關係：$M_w/M_n = 1 + P$（$P$ 為多分散度常數，polydispersity index）。單分散時 $P=0$，$M_w = M_n$；多分散時 $P>0$，$M_w > M_n$。</span><span data-content-lang="en" lang="en">Polydispersity ratio: $M_w/M_n = 1 + P$ ($P$: polydispersity index). For monodisperse systems $P=0, M_w = M_n$; for polydisperse systems $P>0, M_w > M_n$.</span></div>
+    </div>
+    <details class="example">
+      <summary><span data-content-lang="zh" lang="zh-TW">例題：聚乙二醇 PEG 1000 分子量分布計算（講義 p.36）</span><span data-content-lang="en" lang="en">Example: Polyethylene glycol PEG 1000 molecular weight distribution (lecture p.36)</span></summary>
+      <div class="example-content">
+        <p><span data-content-lang="zh" lang="zh-TW">聚乙二醇（PEG 1000，化學式 $-(\mathrm{CH_2CH_2O})_n-$）樣品包含不同聚合度的寡聚物，分布數據如下表：</span><span data-content-lang="en" lang="en">A polyethylene glycol (PEG 1000, $-(\mathrm{CH_2CH_2O})_n-$) sample contains oligomers with the following distribution:</span></p>
+        <div class="table-container">
+          <table>
+            <thead>
+              <tr>
+                <th><span data-content-lang="zh" lang="zh-TW">分子量 ($M_i$)</span><span data-content-lang="en" lang="en">MW ($M_i$)</span></th>
+                <th><span data-content-lang="zh" lang="zh-TW">頻率百分比 ($N_i$)</span><span data-content-lang="en" lang="en">%Frequency ($N_i$)</span></th>
+                <th><span data-content-lang="zh" lang="zh-TW">質量貢獻 ($W_i = N_i M_i$)</span><span data-content-lang="en" lang="en">Mass ($W_i = N_i M_i$)</span></th>
+                <th><span data-content-lang="zh" lang="zh-TW">質量百分比 (%$W_i$)</span><span data-content-lang="en" lang="en">%Mass (%$W_i$)</span></th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>300</td><td>4.00</td><td>1,200</td><td>1.26%</td></tr>
+              <tr><td>400</td><td>8.00</td><td>3,200</td><td>3.36%</td></tr>
+              <tr><td>600</td><td>18.00</td><td>10,800</td><td>11.34%</td></tr>
+              <tr><td>800</td><td>30.00</td><td>24,000</td><td>25.21%</td></tr>
+              <tr><td>1000</td><td>28.00</td><td>28,000</td><td>29.41%</td></tr>
+              <tr><td>2000</td><td>10.00</td><td>20,000</td><td>21.00%</td></tr>
+              <tr><td>4000</td><td>2.00</td><td>8,000</td><td>8.40%</td></tr>
+              <tr><td><strong><span data-content-lang="zh" lang="zh-TW">合計</span><span data-content-lang="en" lang="en">Total</span></strong></td><td><strong>$\sum N_i = 100$</strong></td><td><strong>$\sum N_i M_i = 95,200$</strong></td><td><strong>100.00%</strong></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p><span data-content-lang="zh" lang="zh-TW"><strong>數均分子量計算：</strong></span><span data-content-lang="en" lang="en"><strong>Number-average $M_n$ calculation:</strong></span></p>
+        <p><span data-content-lang="zh" lang="zh-TW">$$M_n = \frac{\sum N_i M_i}{\sum N_i} = \frac{4\times 300 + 8\times 400 + 18\times 600 + 30\times 800 + 28\times 1000 + 10\times 2000 + 2\times 4000}{100} = \frac{95200}{100} = 952$$</span><span data-content-lang="en" lang="en">$$M_n = \frac{\sum N_i M_i}{\sum N_i} = \frac{95200}{100} = 952$$</span></p>
+        <p><span data-content-lang="zh" lang="zh-TW"><strong>重均分子量計算：</strong></span><span data-content-lang="en" lang="en"><strong>Weight-average $M_w$ calculation:</strong></span></p>
+        <p><span data-content-lang="zh" lang="zh-TW">$$M_w = \frac{\sum W_i M_i}{\sum W_i} = \frac{1200\times 300 + 3200\times 400 + \dots + 8000\times 4000}{95200} = \frac{127320000}{95200} \approx 1337.4$$</span><span data-content-lang="en" lang="en">$$M_w = \frac{\sum W_i M_i}{\sum W_i} = \frac{127320000}{95200} \approx 1337.4$$</span></p>
+        <p><span data-content-lang="zh" lang="zh-TW">在此分布中，高分子量物種（如 $M_i = 4000$ 雖然粒子數僅占 2%，但質量占 8.4%）使 $M_w$（1337.4）顯著高於 $M_n$（952）。</span><span data-content-lang="en" lang="en">Higher-MW species ($M_i = 4000$ accounts for only 2% by count but 8.4% by mass) elevate $M_w$ (1337.4) well above $M_n$ (952).</span></p>
+      </div>
+    </details>
+  </section>
+
+  <section id="s3-5">
+    <h2><span data-content-lang="zh" lang="zh-TW">3.5 分子量測定方法</span><span data-content-lang="en" lang="en">3.5 Determination methods</span></h2>
+    <div class="section-keypoints" data-display-group="keypoints"><strong><i data-lucide="key-round" class="course-icon" aria-hidden="true"></i> <span data-content-lang="zh" lang="zh-TW">本節重點</span><span data-content-lang="en" lang="en">Key points</span></strong>
+      <span>① <span data-content-lang="zh" lang="zh-TW">光散射法：利用 Tyndall 效應與濁度，測得重均分子量 $M_w$</span><span data-content-lang="en" lang="en">Light scattering: uses Tyndall effect and turbidity to determine weight-average $M_w$</span></span>
+      <span>② <span data-content-lang="zh" lang="zh-TW">滲透壓法：利用 Van’t Hoff 式外推與第二 virial 係數，測得數均分子量 $M_n$</span><span data-content-lang="en" lang="en">Osmotic pressure: uses Van’t Hoff extrapolation with virial coefficient to yield $M_n$</span></span>
+      <span>③ <span data-content-lang="zh" lang="zh-TW">溶液黏度法：利用 Poiseuille 與 Huggins 式求固有黏度，再以 Mark–Houwink 求 $M_v$</span><span data-content-lang="en" lang="en">Solution viscosity: uses Poiseuille and Huggins to find $[\eta]$, yielding $M_v$ via Mark–Houwink</span></span>
+    </div>
+
+    <h3><span data-content-lang="zh" lang="zh-TW">方法 1：光散射法（Light Scattering）</span><span data-content-lang="en" lang="en">Method 1: Light Scattering</span></h3>
+    <p><span data-content-lang="zh" lang="zh-TW">光散射法（講義 Chapter 17）利用膠體粒子對入射光的散射現象測定分子量：</span><span data-content-lang="en" lang="en">Light scattering (lecture Chapter 17) uses optical scattering by colloids to determine molecular weight:</span></p>
+    <figure class="figure" data-display-group="visual">
+      <img src="../../pages/slides/fig_ch03-p038-1_c.png" alt="講義 p.38：滲透壓法測 $M_n$ 與第二 virial 係數。" width="1286" height="993" loading="lazy" decoding="async">
+      <figcaption><span data-content-lang="zh" lang="zh-TW"><strong>圖 3.3</strong>（講義 p.38）滲透壓法測 $M_n$ 與第二 virial 係數。</span><span data-content-lang="en" lang="en"><strong>Fig. 3.3</strong> (lecture p.38) Osmometry for $M_n$ and the second virial coefficient.</span></figcaption>
+    </figure>
+
+    <ul class="content">
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>廷得耳效應（Tyndall effect）</strong>：光束穿過膠體溶液時，固體微粒使光線產生反射與散射而形成可見光路。</span><span data-content-lang="en" lang="en"><strong>Tyndall effect</strong>: the scattering of light rays as they pass through a colloidal solution; a result of reflection by solid particles.</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>濁度（turbidity, $t$ 或 $\tau$）</strong>：入射光通過 1 cm 溶液時，因散射導致光強度減少的分數比率。</span><span data-content-lang="en" lang="en"><strong>Turbidity ($t$ or $\tau$)</strong>: the fractional decrease in intensity due to scattering as incident light passes through 1 cm of solution.</span></li>
+    </ul>
+    <div class="formula-card" data-display-group="formula">
+      <div class="formula-label"><span data-content-lang="zh" lang="zh-TW">透射光強度與濁度（講義 p.37）</span><span data-content-lang="en" lang="en">Transmitted light intensity and turbidity (lecture p.37)</span></div>
+      <div class="eq">$$I = I_0 e^{-\tau L} \quad \implies \quad \frac{I}{I_0} = e^{-t L}$$</div>
+      <div class="formula-note"><span data-content-lang="zh" lang="zh-TW">$I_0$：入射光強度；$I$：透射光強度；$L$：樣品槽光徑長度（標準為 $1\ \mathrm{cm}$）；$t$（$\tau$）：濁度。散射強度正比於粒子體積與質量，故光散射法測得<strong>重均分子量 $M_w$</strong>。</span><span data-content-lang="en" lang="en">$I_0$: incident intensity; $I$: transmitted intensity; $L$: optical path length (1 cm); $t$: turbidity. Scattering intensity is mass-dependent, yielding <strong>weight-average $M_w$</strong>.</span></div>
+    </div>
+
+    <h3><span data-content-lang="zh" lang="zh-TW">方法 2：滲透壓法（Osmotic Pressure Measurement）</span><span data-content-lang="en" lang="en">Method 2: Osmotic Pressure Measurement</span></h3>
+    <p><span data-content-lang="zh" lang="zh-TW">膠體與大分子的滲透壓測定（Physical Pharmacy 第 5 章）屬於依數性質，與分子數目直接相關：</span><span data-content-lang="en" lang="en">Osmotic pressure of colloids (Physical Pharmacy Chapter 5) is a colligative property linked directly to particle count:</span></p>
+    <div class="formula-card" data-display-group="formula">
+      <div class="formula-label"><span data-content-lang="zh" lang="zh-TW">非理想溶液 Van’t Hoff 方程式（講義 p.38）</span><span data-content-lang="en" lang="en">Non-ideal Van’t Hoff equation (lecture p.38)</span></div>
+      <div class="eq">$$\frac{\pi}{C} = \frac{RT}{M_n} + B C \qquad \left(\text{即 } \frac{\pi}{C} = RT\left(\frac{1}{M_n} + A_2 C\right)\right)$$</div>
+      <div class="formula-note"><span data-content-lang="zh" lang="zh-TW">$\pi$：滲透壓；$C$：溶液濃度；$R$：氣體常數；$T$：絕對溫度；$A_2$（或 $B$）：第二 virial 係數（second virial coefficient，講義作 viral）。外推 $C \to 0$ 時截距為 $RT/M_n$，測得<strong>數均分子量 $M_n$</strong>。</span><span data-content-lang="en" lang="en">$\pi$: osmotic pressure; $C$: solution concentration; $A_2$ ($B$): second virial coefficient. Extrapolating to $C \to 0$ yields intercept $RT/M_n$, giving <strong>number-average $M_n$</strong>.</span></div>
+    </div>
+    <p><span data-content-lang="zh" lang="zh-TW">第二 virial 係數 $B$ 的正負反映了溶劑與溶質間的相互作用本質：</span><span data-content-lang="en" lang="en">The sign of the second virial coefficient $B$ indicates the nature of solute–solvent interactions:</span></p>
+    <ul class="content">
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>$B > 0$（正值）</strong>：溶劑與溶質親和力強（solvent–solute like），代表良溶劑。</span><span data-content-lang="en" lang="en"><strong>$B > 0$ (positive)</strong>: solvent–solute interactions are favored (good solvent).</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>$B < 0$（負值）</strong>：溶劑與溶劑、溶質與溶質自聚力強（solvent–solvent, solute–solute like），代表不良溶劑。</span><span data-content-lang="en" lang="en"><strong>$B < 0$ (negative)</strong>: solute–solute self-association dominates (poor solvent).</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>$B = 0$（零）</strong>：三類分子間交互作用達成理想平衡（$\theta$ 狀態）。</span><span data-content-lang="en" lang="en"><strong>$B = 0$ (zero)</strong>: balance among the three types of interactions ($\theta$-state).</span></li>
+    </ul>
+
+    <h3><span data-content-lang="zh" lang="zh-TW">方法 3：溶液黏度法（Polymer Viscosity Method）</span><span data-content-lang="en" lang="en">Method 3: Polymer Viscosity Method</span></h3>
+    <p><span data-content-lang="zh" lang="zh-TW">高分子稀溶液的黏度可反映聚合物的鏈長與分子量（Physical Pharmacy 第 21 章）。由毛細管黏度計的 Poiseuille 定律出發：</span><span data-content-lang="en" lang="en">Dilute polymer solution viscosity reflects chain length and molecular weight (Physical Pharmacy Chapter 21), based on Poiseuille’s law:</span></p>
+    <div class="formula-card" data-display-group="formula">
+      <div class="formula-label"><span data-content-lang="zh" lang="zh-TW">Poiseuille 定律與黏度比值（講義 p.39）</span><span data-content-lang="en" lang="en">Poiseuille’s law and viscosity ratio (lecture p.39)</span></div>
+      <div class="eq">$$\eta = \frac{\pi \Delta P r^4 t}{8 l V} = \frac{\pi (\rho g h) r^4 t}{8 l V} \quad \implies \quad \frac{\eta_1}{\eta_2} = \frac{\rho_1 t_1}{\rho_2 t_2}$$</div>
+      <div class="formula-note"><span data-content-lang="zh" lang="zh-TW">$r$：毛細管半徑；$l$：毛細管長度；$V$：液體體積；$t$：流出時間；$\Delta P = \rho g h$：靜液壓差；$\rho$：密度；$g$：重力加速度；$h$：液柱高度。</span><span data-content-lang="en" lang="en">$r$: capillary radius; $l$: length; $V$: liquid volume; $t$: efflux time; $\Delta P = \rho g h$: hydrostatic pressure head; $\rho$: density.</span></div>
+    </div>
+    <p><span data-content-lang="zh" lang="zh-TW">在極稀溶液中，溶液密度趨近於溶劑密度（$\rho \approx \rho_0$），黏度各級定義如下：</span><span data-content-lang="en" lang="en">In dilute solutions where $\rho \approx \rho_0$, the viscosity terms are defined as:</span></p>
+    <ul class="content">
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>相對黏度（relative viscosity, $\eta_r$）</strong>：$\eta_r = \frac{\eta}{\eta_0} \approx \frac{t}{t_0}$</span><span data-content-lang="en" lang="en"><strong>Relative viscosity ($\eta_r$)</strong>: $\eta_r = \frac{\eta}{\eta_0} \approx \frac{t}{t_0}$</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>比黏度（specific viscosity, $\eta_{sp}$）</strong>：$\eta_{sp} = \eta_r - 1 = \frac{\eta - \eta_0}{\eta_0} \approx \frac{t - t_0}{t_0}$</span><span data-content-lang="en" lang="en"><strong>Specific viscosity ($\eta_{sp}$)</strong>: $\eta_{sp} = \eta_r - 1 = \frac{\eta - \eta_0}{\eta_0} \approx \frac{t - t_0}{t_0}$</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>比濃度黏度（reduced viscosity）</strong>：$\frac{\eta_{sp}}{C}$（濃度 $C$ 常以 $\mathrm{g/dL}$ 表示）</span><span data-content-lang="en" lang="en"><strong>Reduced viscosity</strong>: $\frac{\eta_{sp}}{C}$ (concentration $C$ typically in $\mathrm{g/dL}$)</span></li>
+    </ul>
+    <div class="formula-card" data-display-group="formula">
+      <div class="formula-label"><span data-content-lang="zh" lang="zh-TW">Huggins 方程式與 Mark–Houwink 關係（講義 p.39–40）</span><span data-content-lang="en" lang="en">Huggins equation and Mark–Houwink relation (lecture pp. 39–40)</span></div>
+      <div class="eq">$$\frac{\eta_{sp}}{C} = [\eta] + k[\eta]^2 C, \qquad [\eta] = K M^a$$</div>
+      <div class="formula-note"><span data-content-lang="zh" lang="zh-TW">$[\eta]$：固有黏度（intrinsic viscosity，即 $\lim_{C \to 0} \eta_{sp}/C$）；$k$：Huggins 常數；$K, a$：特定聚合物–溶劑系統之常數；$M$：黏均分子量 $M_v$。以 $\eta_{sp}/C$ 對 $C$ 作圖，縱軸截距即為 $[\eta]$。</span><span data-content-lang="en" lang="en">$[\eta]$: intrinsic viscosity ($\lim_{C \to 0} \eta_{sp}/C$); $k$: Huggins constant; $K, a$: empirical constants for polymer-solvent pair; $M$: viscosity-average $M_v$. Intercept on $\eta_{sp}/C$ vs $C$ plot gives $[\eta]$.</span></div>
+    </div>
+  </section>
+
+  <section id="summary" data-display-group="keypoints">
+    <h2><span data-content-lang="zh" lang="zh-TW">本章摘要</span><span data-content-lang="en" lang="en">Summary</span></h2>
+    <div class="chapter-summary">
+      <ul class="content">
+        <li><span data-content-lang="zh" lang="zh-TW">粒徑大小、形狀與比表面積直接主導沉降、擴散、溶出與生體可用率等 9 大性質。</span><span data-content-lang="en" lang="en">Particle size, shape, and specific surface area govern 9 major properties including sedimentation, diffusion, dissolution, and bioavailability.</span></li>
+        <li><span data-content-lang="zh" lang="zh-TW">布朗運動為介質熱動能撞擊微粒（$\le 4\ \mu\mathrm{m}$）所致；擴散為其宏觀結果，遵循愛因斯坦定律 $x^2 = 2Dt$ 與 Stokes–Einstein 式 $D = \frac{RT}{6\pi\eta r N}$。</span><span data-content-lang="en" lang="en">Brownian motion results from thermal collisions ($\le 4\ \mu\mathrm{m}$); diffusion is its macroscopic outcome following $x^2 = 2Dt$ and $D = \frac{RT}{6\pi\eta r N}$.</span></li>
+        <li><span data-content-lang="zh" lang="zh-TW">沉降由重力驅動並與布朗運動拮抗；當粒子小於臨界半徑 $r_c$（約 $10\ \text{Å}$）時，沉降被布朗運動完全阻止。</span><span data-content-lang="en" lang="en">Sedimentation driven by gravity competes with Brownian motion; below critical radius $r_c$ (~10 Å), settling is completely halted by thermal motion.</span></li>
+        <li><span data-content-lang="zh" lang="zh-TW">多分散系統需區分數均 $M_n$（數目加權）與重均 $M_w$（質量加權），其比值 $M_w/M_n = 1 + P$ 定義了多分散度。</span><span data-content-lang="en" lang="en">Polydisperse systems require number-average $M_n$ (count-weighted) and weight-average $M_w$ (mass-weighted), related by $M_w/M_n = 1 + P$.</span></li>
+        <li><span data-content-lang="zh" lang="zh-TW">分子量測定三大法：光散射法測 $M_w$（Tyndall／濁度）；滲透壓法測 $M_n$（Van’t Hoff 外推與第二 virial 係數 $A_2$）；溶液黏度法測 $M_v$（Huggins 外推求 $[\eta]$ 與 Mark–Houwink 式）。</span><span data-content-lang="en" lang="en">Three molecular weight determination methods: light scattering gives $M_w$ (Tyndall/turbidity); osmometry gives $M_n$ (Van’t Hoff & $A_2$); viscometry gives $M_v$ (Huggins $[\eta]$ & Mark–Houwink).</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="common-mistakes" data-display-group="keypoints">
+    <h2><span data-content-lang="zh" lang="zh-TW">常見錯誤</span><span data-content-lang="en" lang="en">Common mistakes</span></h2>
+    <div class="callout-warn"><strong><i data-lucide="zap" class="course-icon" aria-hidden="true"></i> <span data-content-lang="zh" lang="zh-TW">混淆數均 $M_n$、重均 $M_w$ 與黏均 $M_v$ 的測量途徑</span><span data-content-lang="en" lang="en">Confusing the measurement routes for $M_n$, $M_w$, and $M_v$</span></strong><br>
+      <span data-content-lang="zh" lang="zh-TW">滲透壓為依數性質，測得的是數均 $M_n$；光散射強度正比於質量平方，測得的是重均 $M_w$；毛細管黏度法測得的是黏均 $M_v$。在多分散聚合物中，通常 $M_w > M_v > M_n$。</span>
+      <span data-content-lang="en" lang="en">Osmometry is a colligative method giving $M_n$; light scattering depends on mass squared giving $M_w$; viscometry yields $M_v$. For polydisperse polymers, typically $M_w > M_v > M_n$.</span>
+    </div>
+    <div class="callout-warn"><strong><i data-lucide="zap" class="course-icon" aria-hidden="true"></i> <span data-content-lang="zh" lang="zh-TW">計算擴散位移與係數時單位系統混用</span><span data-content-lang="en" lang="en">Mixing unit systems in diffusion and displacement calculations</span></strong><br>
+      <span data-content-lang="zh" lang="zh-TW">若使用講義中的 CGS 制氣體常數 $R = 8.314\times 10^7\ \mathrm{erg/(mol\cdot K)}$，半徑 $r$ 必須換算為 $\mathrm{cm}$（$1\ \text{Å} = 10^{-8}\ \mathrm{cm}$），黏度 $\eta$ 必須使用 $\mathrm{poise} = \mathrm{g/(cm\cdot s)}$（$1\ \mathrm{cp} = 0.01\ \mathrm{poise}$），溫度 $T$ 必須為絕對溫度 $\mathrm{K}$。</span>
+      <span data-content-lang="en" lang="en">When using CGS gas constant $R = 8.314\times 10^7\ \mathrm{erg/(mol\cdot K)}$, radius must be in $\mathrm{cm}$ ($1\ \text{Å} = 10^{-8}\ \mathrm{cm}$), viscosity in $\mathrm{poise}$ ($1\ \mathrm{cp} = 0.01\ \mathrm{poise}$), and temperature in Kelvin.</span>
+    </div>
+    <div class="callout-warn"><strong><i data-lucide="zap" class="course-icon" aria-hidden="true"></i> <span data-content-lang="zh" lang="zh-TW">誤解第二 virial 係數 $B$（或 $A_2$）的正負符號</span><span data-content-lang="en" lang="en">Misinterpreting the sign of the second virial coefficient $B$ ($A_2$)</span></strong><br>
+      <span data-content-lang="zh" lang="zh-TW">$B > 0$ 代表溶劑與溶質親和力強（良溶劑）；$B < 0$ 代表溶質傾向自聚或溶劑自聚（不良溶劑）；$B = 0$ 才是理想平衡狀態。切勿將正負符號的物理意義顛倒。</span>
+      <span data-content-lang="en" lang="en">$B > 0$ denotes favorable solvent–solute affinity (good solvent); $B < 0$ indicates self-association tendency (poor solvent); $B = 0$ marks the ideal $\theta$-condition.</span>
+    </div>
+  </section>
+
+  <section id="self-check" data-display-group="practice">
+    <h2><span data-content-lang="zh" lang="zh-TW">自我檢測</span><span data-content-lang="en" lang="en">Self-check</span></h2>
+    <details class="self-check-item">
+      <summary><span data-content-lang="zh" lang="zh-TW">為什麼極小膠體粒子不易因重力沉降？請以臨界半徑 $r_c$ 說明。</span><span data-content-lang="en" lang="en">Why do tiny colloidal particles resist gravity settling? Explain using critical radius $r_c$.</span></summary>
+      <div class="self-check-answer"><span data-content-lang="zh" lang="zh-TW">當粒子半徑接近膠體粒徑下限（臨界半徑 $r_c \approx 10\ \text{Å}$）時，給定時間內重力沉降的位移小於或等於布朗運動的隨機熱運動位移。布朗運動使微粒均勻分散，完全抵消了重力沉降傾向。</span><span data-content-lang="en" lang="en">When particle radius approaches the lower colloidal limit ($r_c \approx 10\ \text{Å}$), gravity settling displacement is matched or exceeded by random Brownian thermal displacement, preventing settling and keeping the dispersion uniform.</span></div>
+    </details>
+    <details class="self-check-item">
+      <summary><span data-content-lang="zh" lang="zh-TW">市售 PEG 1000 的數均分子量計算值為 952，為何兩者不一致？對重均分子量 $M_w$ 有何啟示？</span><span data-content-lang="en" lang="en">Why is PEG 1000's calculated $M_n$ 952 instead of 1000, and what does this imply about $M_w$?</span></summary>
+      <div class="self-check-answer"><span data-content-lang="zh" lang="zh-TW">「1000」為標稱或商品平均分子量，實際合成聚合物具多分散性。數均 $M_n$ 受大量低分子量寡聚物拉低為 952；而質量加權的重均 $M_w$ 則受高分子量物種拉高至約 1337.4，符合多分散系統 $M_w > M_n$（$M_w/M_n = 1 + P$）之規律。</span><span data-content-lang="en" lang="en">"1000" is a nominal grade; synthetic polymers are polydisperse. Count-weighted $M_n$ (952) is pulled down by smaller oligomers, while mass-weighted $M_w$ (~1337.4) is elevated by high-MW fractions, obeying $M_w > M_n$ ($M_w/M_n = 1 + P$).</span></div>
+    </details>
+    <details class="self-check-item">
+      <summary><span data-content-lang="zh" lang="zh-TW">如何藉由毛細管黏度計測得高分子的固有黏度 $[\eta]$ 與黏均分子量？</span><span data-content-lang="en" lang="en">How are intrinsic viscosity $[\eta]$ and molecular weight determined via capillary viscometry?</span></summary>
+      <div class="self-check-answer"><span data-content-lang="zh" lang="zh-TW">1. 測定溶劑與各濃度聚合物溶液的流出時間 $t_0$ 與 $t$，求得比黏度 $\eta_{sp} = (t - t_0)/t_0$。<br>2. 計算各濃度的比濃度黏度 $\eta_{sp}/C$，繪製 Huggins 圖（$\eta_{sp}/C$ 對 $C$）。<br>3. 外推至 $C \to 0$ 取得縱軸截距即為固有黏度 $[\eta]$。<br>4. 帶入 Mark–Houwink 方程式 $[\eta] = K M^a$，由已知系統常數 $K$ 與 $a$ 解出黏均分子量 $M$。</span><span data-content-lang="en" lang="en">1. Measure efflux times $t_0$ and $t$ to calculate specific viscosity $\eta_{sp} = (t-t_0)/t_0$.<br>2. Plot reduced viscosity $\eta_{sp}/C$ versus concentration $C$ (Huggins plot).<br>3. Extrapolate to $C \to 0$; the y-intercept is intrinsic viscosity $[\eta]$.<br>4. Calculate viscosity-average molecular weight $M$ using Mark–Houwink equation $[\eta] = K M^a$.</span></div>
+    </details>
+  </section>
+
+  <section id="extras" data-display-group="resource">
+    <h2><span data-content-lang="zh" lang="zh-TW">延伸閱讀</span><span data-content-lang="en" lang="en">Further reading</span></h2>
+    <div class="further-reading">
+      <p><span data-content-lang="zh" lang="zh-TW">來源：2024 Liaw《Pharmaceutics I》講義 Chapter 2（Molecular/particle weight），PDF 第 29–40 頁。講義引用 Martin’s Physical Pharmacy 第 5 章（滲透壓）與第 21 章（高分子黏度），光散射法詳見第 17 章。</span><span data-content-lang="en" lang="en">Source: 2024 Liaw Pharmaceutics I lecture, Chapter 2 (Molecular/particle weight), PDF pp. 29–40. References include Martin’s Physical Pharmacy Ch. 5 (osmotic pressure), Ch. 17 (light scattering), and Ch. 21 (polymer solution viscosity).</span></p>
+    </div>
+  </section>
+</main>
+</body>
+</html>

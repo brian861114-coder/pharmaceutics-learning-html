@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="zh-TW" data-theme="light" data-font="medium" data-width="wide" data-bilingual="true">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="藥劑學 I 流變學：固體彈性、Hooke 定律、液體牛頓黏度、毛細管黏度測定、Andrade 溫度效應、非牛頓流動、觸變性與 Einstein 分散系黏度公式。">
+  <title>第 2 章 流變學｜藥劑學 I</title>
+  <script>window.MathJax={loader:{load:["[tex]/boldsymbol"]},tex:{packages:{"[+]":["boldsymbol"]},inlineMath:[["$","$"]],displayMath:[["$$","$$"]],tags:"ams"},startup:{typeset:false}};</script>
+  <script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+  <link rel="stylesheet" href="../../../../shared/core.css">
+  <link rel="stylesheet" href="../../../../shared/navigation.css" data-shared-navigation>
+  <script src="../../../../shared/core.js" defer></script>
+</head>
+<body>
+<a class="portal-home-link" href="../../index.html">← 返回學習中心</a>
+<nav class="sidebar" aria-label="本章目錄">
+  <div class="sidebar-header">
+    <div class="sidebar-subtitle"><span data-content-lang="zh" lang="zh-TW">藥劑學 I</span><span data-content-lang="en" lang="en">Pharmaceutics I</span></div>
+    <h2 class="sidebar-title"><span data-content-lang="zh" lang="zh-TW">流變學</span><span data-content-lang="en" lang="en">Rheology</span></h2>
+  </div>
+  <ul class="toc">
+    <li class="ns"><span data-content-lang="zh" lang="zh-TW">本章預覽</span><span data-content-lang="en" lang="en">Overview</span></li>
+    <li class="nsub"><a href="#preview"><span data-content-lang="zh" lang="zh-TW">核心問題與學習目標</span><span data-content-lang="en" lang="en">Question and objectives</span></a></li>
+    <li class="ns"><span data-content-lang="zh" lang="zh-TW">核心內容</span><span data-content-lang="en" lang="en">Core content</span></li>
+    <li class="nsub"><a href="#s2-1"><span data-content-lang="zh" lang="zh-TW">2.1 流變學定義與應用</span><span data-content-lang="en" lang="en">2.1 Definition and applications</span></a></li>
+    <li class="nsub"><a href="#s2-2"><span data-content-lang="zh" lang="zh-TW">2.2 固體彈性與 Hooke 定律</span><span data-content-lang="en" lang="en">2.2 Solid elasticity and Hooke's law</span></a></li>
+    <li class="nsub"><a href="#s2-3"><span data-content-lang="zh" lang="zh-TW">2.3 液體流動與 Newton 黏度</span><span data-content-lang="en" lang="en">2.3 Liquid flow and Newtonian viscosity</span></a></li>
+    <li class="nsub"><a href="#s2-4"><span data-content-lang="zh" lang="zh-TW">2.4 毛細管黏度計與 Poiseuille 定律</span><span data-content-lang="en" lang="en">2.4 Capillary viscometry and Poiseuille's law</span></a></li>
+    <li class="nsub"><a href="#s2-5"><span data-content-lang="zh" lang="zh-TW">2.5 溫度效應與 Andrade 式</span><span data-content-lang="en" lang="en">2.5 Temperature effect and Andrade equation</span></a></li>
+    <li class="nsub"><a href="#s2-6"><span data-content-lang="zh" lang="zh-TW">2.6 非牛頓流動分類</span><span data-content-lang="en" lang="en">2.6 Non-Newtonian flow types</span></a></li>
+    <li class="nsub"><a href="#s2-7"><span data-content-lang="zh" lang="zh-TW">2.7 觸變性與遲滯環</span><span data-content-lang="en" lang="en">2.7 Thixotropy and hysteresis loop</span></a></li>
+    <li class="nsub"><a href="#s2-8"><span data-content-lang="zh" lang="zh-TW">2.8 分散系之 Einstein 黏度關係</span><span data-content-lang="en" lang="en">2.8 Einstein viscosity relation for dispersions</span></a></li>
+    <li class="ns"><span data-content-lang="zh" lang="zh-TW">章末整理</span><span data-content-lang="en" lang="en">Wrap-up</span></li>
+    <li><a href="#summary"><span data-content-lang="zh" lang="zh-TW">本章摘要</span><span data-content-lang="en" lang="en">Summary</span></a></li>
+    <li><a href="#common-mistakes"><span data-content-lang="zh" lang="zh-TW">常見錯誤</span><span data-content-lang="en" lang="en">Common mistakes</span></a></li>
+    <li><a href="#self-check"><span data-content-lang="zh" lang="zh-TW">自我檢測</span><span data-content-lang="en" lang="en">Self-check</span></a></li>
+    <li><a href="#extras"><span data-content-lang="zh" lang="zh-TW">延伸閱讀</span><span data-content-lang="en" lang="en">Further reading</span></a></li>
+  </ul>
+  <div class="sidebar-tools"><button type="button" data-action="toggle-theme" aria-label="切換深色或淺色模式">切換顯示主題</button></div>
+</nav>
+
+<main class="chapter-page" data-chapter-title="流變學" data-prev-href="ch01_colloid_zh.html" data-prev-label="膠體與分散系統" data-next-href="ch03_molecular_weight_zh.html" data-next-label="分子量與粒子重量">
+  <header class="chapter-header">
+    <div class="tag">Ch 2 · PDF pp. 11–28</div>
+    <h1><span data-content-lang="zh" lang="zh-TW">流變學</span><span data-content-lang="en" lang="en">Rheology</span></h1>
+    <p class="chapter-subtitle" lang="en">Pharmaceutics I · Liaw 2024 · PDF pp. 11–28</p>
+    <div class="chapter-meta" data-display-group="source"><span>Pharmaceutics I</span><span>廖嘉鴻 (Liaw)</span><span>pp. 11–28</span></div>
+  </header>
+
+  <section id="preview">
+    <h2><span data-content-lang="zh" lang="zh-TW">本章預覽</span><span data-content-lang="en" lang="en">Chapter preview</span></h2>
+    <div class="chapter-preview" data-display-group="orientation">
+      <h3><span data-content-lang="zh" lang="zh-TW">核心問題</span><span data-content-lang="en" lang="en">Core question</span></h3>
+      <div class="core-question">
+        <span data-content-lang="zh" lang="zh-TW">固體如何變形、液體如何流動？藥劑製劑的黏度又如何隨組成、剪切應力、溫度與時間改變？</span>
+        <span data-content-lang="en" lang="en">How do solids deform and liquids flow, and how does formulation viscosity change with composition, shearing stress, temperature, and time?</span>
+      </div>
+      <h3><span data-content-lang="zh" lang="zh-TW">學習目標</span><span data-content-lang="en" lang="en">Objectives</span></h3>
+      <ol class="learning-objectives">
+        <li><span data-content-lang="zh" lang="zh-TW">說明流變學定義，並連結生理與藥劑劑型應用。</span><span data-content-lang="en" lang="en">State the definition of rheology and link it to physiological and pharmaceutic formulation applications.</span></li>
+        <li><span data-content-lang="zh" lang="zh-TW">掌握 Hooke 彈性定律與 Newton 流動定律，讀懂應力、應變、剪速率與黏度單位換算。</span><span data-content-lang="en" lang="en">Master Hooke's elastic law and Newton's law of flow, understanding stress, strain, shear rate, and viscosity unit conversions.</span></li>
+        <li><span data-content-lang="zh" lang="zh-TW">理解 Poiseuille 毛細管黏度測定與 Andrade 溫度方程式之指數關係。</span><span data-content-lang="en" lang="en">Understand capillary viscometry via Poiseuille's law and the exponential temperature dependence in the Andrade equation.</span></li>
+        <li><span data-content-lang="zh" lang="zh-TW">辨識塑型、假塑型、脹流與觸變之流變曲線（rheogram）特徵及其分子機制。</span><span data-content-lang="en" lang="en">Differentiate plastic, pseudoplastic, dilatant, and thixotropic rheogram profiles and their molecular mechanisms.</span></li>
+        <li><span data-content-lang="zh" lang="zh-TW">列出 Einstein 分散系黏度公式及其 6 大適用假設限制。</span><span data-content-lang="en" lang="en">State the Einstein viscosity relation for dispersed systems and its six limiting assumptions.</span></li>
+      </ol>
+      <div class="callout-warn prerequisite"><strong><span data-content-lang="zh" lang="zh-TW">先備知識</span><span data-content-lang="en" lang="en">Prerequisites</span></strong><br>
+        <span data-content-lang="zh" lang="zh-TW">需要基本物理力學概念（力、面積、速度梯度、壓差）以及第一章膠體與分散系統（乳劑、懸浮劑、凝膠）的基本概念。</span>
+        <span data-content-lang="en" lang="en">Requires basic physical mechanics (force, area, velocity gradient, pressure differential) and foundational knowledge of dispersed systems (emulsions, suspensions, gels) from Chapter 1.</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="s2-1">
+    <h2><span data-content-lang="zh" lang="zh-TW">2.1 流變學定義與應用</span><span data-content-lang="en" lang="en">2.1 Definition and applications</span></h2>
+    <div class="section-keypoints" data-display-group="keypoints"><strong><i data-lucide="key-round" class="course-icon" aria-hidden="true"></i> <span data-content-lang="zh" lang="zh-TW">本節重點</span><span data-content-lang="en" lang="en">Key points</span></strong>
+      <span>① <span data-content-lang="zh" lang="zh-TW">流變學是研究固體變形與液體流動的科學</span><span data-content-lang="en" lang="en">Rheology is the science of deformation in solids and flow in liquids</span></span>
+      <span>② <span data-content-lang="zh" lang="zh-TW">生理應用涵蓋血液、肌肉、骨骼與黏液</span><span data-content-lang="en" lang="en">Physiological applications include blood, muscles, bone, and mucus</span></span>
+      <span>③ <span data-content-lang="zh" lang="zh-TW">藥劑應用涵蓋軟膏、乳劑、懸浮劑、凝膠與包衣</span><span data-content-lang="en" lang="en">Pharmaceutic applications cover ointments, emulsions, suspensions, gels, and coatings</span></span>
+    </div>
+    <p><span data-content-lang="zh" lang="zh-TW"><strong>流變學（rheology）</strong>是研究物質受力時固體<strong>變形（deformation）</strong>與液體<strong>流動（flow）</strong>規律的科學。其字源來自希臘文：<em>rheo</em>（流動，flow）與 <em>logos</em>（科學／學問，science）。</span><span data-content-lang="en" lang="en"><strong>Rheology</strong> is the science of <strong>deformation</strong> of solids and <strong>flow</strong> of liquids under applied forces. The term originates from Greek: <em>rheo</em> (flow) and <em>logos</em> (science).</span></p>
+    <ul class="content">
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>生理學應用（Physiology）</strong>：
+        血液流動（flow of blood）、肌肉受應力（stressing of muscles）、骨骼結構變形（deformation of bony structure）、氣喘黏液蓄積（asthma mucus accumulation，如使用 N-acetylcysteine 溶解黏液）、子宮頸黏液（cervical mucus）與囊性纖維化（cystic fibrosis）。</span><span data-content-lang="en" lang="en"><strong>Physiological applications</strong>:
+        Flow of blood, stressing of muscles, deformation of bony structure, asthma mucus accumulation (e.g., mucolytic treatment with N-acetylcysteine), cervical mucus, and cystic fibrosis.</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>藥劑學應用（Pharmaceutics）</strong>：
+        軟膏劑（ointment）、乳劑（emulsion）、懸浮劑（suspension）、糊劑（paste）、栓劑（suppository）、錠劑包衣（tablet coating）、凝膠劑（gel）與各類膠體系統（colloids）。</span><span data-content-lang="en" lang="en"><strong>Pharmaceutic applications</strong>:
+        Ointments, emulsions, suspensions, pastes, suppositories, tablet coating, gels, and colloidal systems.</span></li>
+    </ul>
+    <div class="callout" data-display-group="supplemental"><strong><span data-content-lang="zh" lang="zh-TW">教學補充</span><span data-content-lang="en" lang="en">Teaching note</span></strong><br>
+      <span data-content-lang="zh" lang="zh-TW">流變性質直接主導藥品製程中的混合與管路泵送、保存期間的懸浮粒子沉降與乳析、以及病患使用時的皮膚塗抹延展性與針筒注射通過性（injectability）。</span>
+      <span data-content-lang="en" lang="en">Rheological properties govern formulation mixing and pipe pumping during manufacture, particle sedimentation and creaming during shelf life, and skin spreadability or syringe injectability during patient administration.</span>
+    </div>
+  </section>
+
+  <section id="s2-2">
+    <h2><span data-content-lang="zh" lang="zh-TW">2.2 固體彈性與 Hooke 定律</span><span data-content-lang="en" lang="en">2.2 Solid elasticity and Hooke's law</span></h2>
+    <div class="section-keypoints" data-display-group="keypoints"><strong><i data-lucide="key-round" class="course-icon" aria-hidden="true"></i> <span data-content-lang="zh" lang="zh-TW">本節重點</span><span data-content-lang="en" lang="en">Key points</span></strong>
+      <span>① <span data-content-lang="zh" lang="zh-TW">Hooke 定律：$\tau = E \times r$</span><span data-content-lang="en" lang="en">Hooke's law: $\tau = E \times r$</span></span>
+      <span>② <span data-content-lang="zh" lang="zh-TW">$E$ 為 Young 模數，代表材料剛度或硬度</span><span data-content-lang="en" lang="en">$E$ is Young's modulus, reflecting stiffness or hardness</span></span>
+      <span>③ <span data-content-lang="zh" lang="zh-TW">超過彈性極限將產生永久變形（蠕變／冷流）</span><span data-content-lang="en" lang="en">Exceeding the elastic limit leads to permanent deformation (creep / cold flow)</span></span>
+    </div>
+    <p><span data-content-lang="zh" lang="zh-TW">固體具有<strong>彈性變形（elastic deformation）</strong>特性：在受到外加應力時產生形變；一旦移除外加應力，固體便會恢復原本形狀，應變回復為零。</span><span data-content-lang="en" lang="en">Solids exhibit <strong>elastic deformation</strong>: they deform under applied stress, but once the stress is removed, they regain their original shape and the strain returns to zero.</span></p>
+    <div class="formula-card" data-display-group="formula">
+      <div class="formula-label"><span data-content-lang="zh" lang="zh-TW">Hooke 定律與應力應變（講義 p.12）</span><span data-content-lang="en" lang="en">Hooke's law and stress-strain relation (lecture p.12)</span></div>
+      <div class="eq">$$\tau = E \times r$$</div>
+      <div class="formula-note">
+        <span data-content-lang="zh" lang="zh-TW">應力 $\tau = \frac{F}{A}$，單位為 $\text{dyne/cm}^2 = \frac{\text{g}\cdot\text{cm/s}^2}{\text{cm}^2} = \frac{\text{g}}{\text{cm}\cdot\text{s}^2}$。應變 $r = \frac{\Delta L}{L}$（無因次伸長比，或以百分比表示）。$E$ 為 <strong>Young 模數（Young modulus）</strong>，即固體的彈性模數，代表其剛度（stiffness）或硬度（hardness）。</span>
+        <span data-content-lang="en" lang="en">Stress $\tau = \frac{F}{A}$ in $\text{dyne/cm}^2 = \frac{\text{g}\cdot\text{cm/s}^2}{\text{cm}^2} = \frac{\text{g}}{\text{cm}\cdot\text{s}^2}$. Strain $r = \frac{\Delta L}{L}$ (dimensionless elongation ratio or percentage). $E$ is <strong>Young's modulus</strong> (modulus of elasticity of the solid), representing its stiffness or hardness.</span>
+      </div>
+    </div>
+    <p><span data-content-lang="zh" lang="zh-TW">講義列出不同材料之 $E$ 值（Young 模數越大代表材料越堅硬、越抗拒形變）：</span><span data-content-lang="en" lang="en">The lecture lists characteristic $E$ values (a higher Young's modulus indicates a stiffer, harder material):</span></p>
+    <ul class="content">
+      <li><span data-content-lang="zh" lang="zh-TW">鋼（steel）：$2 \times 10^{12}\ \text{dyne/cm}^2$</span><span data-content-lang="en" lang="en">Steel: $2 \times 10^{12}\ \text{dyne/cm}^2$</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW">玻璃（glass，室溫）：$7 \times 10^{11}\ \text{dyne/cm}^2$</span><span data-content-lang="en" lang="en">Glass (room temp.): $7 \times 10^{11}\ \text{dyne/cm}^2$</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW">骨骼（bone）：$2 \times 10^{11}\ \text{dyne/cm}^2$</span><span data-content-lang="en" lang="en">Bone: $2 \times 10^{11}\ \text{dyne/cm}^2$</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW">蠶絲（silk）：$1.5 \times 10^{11}\ \text{dyne/cm}^2$</span><span data-content-lang="en" lang="en">Silk: $1.5 \times 10^{11}\ \text{dyne/cm}^2$</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW">聚乙二醇（PEG）：$2 \times 10^9\ \text{dyne/cm}^2$</span><span data-content-lang="en" lang="en">PEG: $2 \times 10^9\ \text{dyne/cm}^2$</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW">肌肉（muscle）：$6 \times 10^6\ \text{dyne/cm}^2$</span><span data-content-lang="en" lang="en">Muscle: $6 \times 10^6\ \text{dyne/cm}^2$</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW">明膠凝膠（gelatin gel, 10%）：$2.4 \times 10^5\ \text{dyne/cm}^2$</span><span data-content-lang="en" lang="en">Gelatin gel (10%): $2.4 \times 10^5\ \text{dyne/cm}^2$</span></li>
+    </ul>
+    <p><span data-content-lang="zh" lang="zh-TW"><strong>彈性極限與永久變形</strong>：當外加應力超過<strong>彈性極限（elastic limit）</strong>時，固體將發生永久變形，移去應力後無法回復原狀，此現象稱為<strong>蠕變（creep）</strong>或<strong>冷流（cold flow）</strong>。在應力-應變曲線（講義 p.14）上，轉折點標為<strong>降伏點（yield point, Y）</strong>，最終破壞處為<strong>斷裂點（break point, B）</strong>。</span><span data-content-lang="en" lang="en"><strong>Elastic limit and permanent deformation</strong>: If stress exceeds the <strong>elastic limit</strong>, the solid undergoes permanent deformation and does not recover upon stress removal, leading to <strong>creep</strong> or <strong>cold flow</strong>. On a stress-strain diagram (lecture p.14), the inflection is the <strong>yield point (Y)</strong> and the final rupture is the <strong>break point (B)</strong>.</span></p>
+  </section>
+
+  <section id="s2-3">
+    <h2><span data-content-lang="zh" lang="zh-TW">2.3 液體流動與 Newton 黏度</span><span data-content-lang="en" lang="en">2.3 Liquid flow and Newtonian viscosity</span></h2>
+    <div class="section-keypoints" data-display-group="keypoints"><strong><i data-lucide="key-round" class="course-icon" aria-hidden="true"></i> <span data-content-lang="zh" lang="zh-TW">本節重點</span><span data-content-lang="en" lang="en">Key points</span></strong>
+      <span>① <span data-content-lang="zh" lang="zh-TW">剪速率 $\dot{\gamma} = dv/dx$，單位為 $\text{s}^{-1}$</span><span data-content-lang="en" lang="en">Rate of shear $\dot{\gamma} = dv/dx$ with unit $\text{s}^{-1}$</span></span>
+      <span>② <span data-content-lang="zh" lang="zh-TW">Newton 定律：$\tau = \eta \dot{\gamma}$；黏度單位為 poise（P）與 centipoise（cp）</span><span data-content-lang="en" lang="en">Newton's law: $\tau = \eta \dot{\gamma}$; viscosity units are poise (P) and centipoise (cp)</span></span>
+      <span>③ <span data-content-lang="zh" lang="zh-TW">流度 $\Phi = 1/\eta$；混合液之流度具線性加成性</span><span data-content-lang="en" lang="en">Fluidity $\Phi = 1/\eta$; mixed liquid fluidity is linearly additive</span></span>
+    </div>
+    <p><span data-content-lang="zh" lang="zh-TW">液體流動時，相距無窮小距離 $dx$ 之兩平行液層間的速度差 $dv$ 定義為<strong>剪速率（rate of shear, $\dot{\gamma}$ 或 $D$）</strong>：$\dot{\gamma} = \frac{dv}{dx}$，單位為 $\text{s}^{-1}$。</span><span data-content-lang="en" lang="en">When a liquid flows between two parallel planes separated by an infinitesimal distance $dx$, the velocity difference $dv$ defines the <strong>rate of shear ($\dot{\gamma}$ or $D$)</strong>: $\dot{\gamma} = \frac{dv}{dx}$, with unit $\text{s}^{-1}$.</span></p>
+    <figure class="figure" data-display-group="visual">
+      <img src="../../pages/slides/fig_ch02-p015-1_c.png" alt="講義 p.15：層流剪切場與剪應力、剪速率、黏度定義。" width="785" height="452" loading="eager" decoding="async">
+      <figcaption><span data-content-lang="zh" lang="zh-TW"><strong>圖 2.1</strong>（講義 p.15）層流剪切場與剪應力、剪速率、黏度定義。</span><span data-content-lang="en" lang="en"><strong>Fig. 2.1</strong> (lecture p.15) Laminar shear field with shear stress, shear rate, and viscosity.</span></figcaption>
+    </figure>
+    <figure class="figure" data-display-group="visual">
+      <img src="../../pages/slides/fig_ch02-p016-1_c.png" alt="講義 p.16：平行板速度梯度與剪速率計算示意。" width="778" height="553" loading="lazy" decoding="async">
+      <figcaption><span data-content-lang="zh" lang="zh-TW"><strong>圖 2.2</strong>（講義 p.16）平行板速度梯度與剪速率計算示意。</span><span data-content-lang="en" lang="en"><strong>Fig. 2.2</strong> (lecture p.16) Parallel-plane velocity gradient used to compute shear rate.</span></figcaption>
+    </figure>
+
+    <div class="formula-card" data-display-group="formula">
+      <div class="formula-label"><span data-content-lang="zh" lang="zh-TW">Newton 流動定律與黏度單位（講義 p.15, 17）</span><span data-content-lang="en" lang="en">Newton's law of flow and viscosity units (lecture p.15, 17)</span></div>
+      <div class="eq">$$\tau = \frac{F}{A} = \eta \frac{dv}{dx} = \eta \dot{\gamma}$$</div>
+      <div class="formula-note">
+        <span data-content-lang="zh" lang="zh-TW">$\eta$ 為<strong>黏度係數（coefficient of viscosity）</strong>或<strong>黏度（viscosity）</strong>。黏度單位：$$\eta = \frac{\tau}{\dot{\gamma}} = \frac{\text{dyne/cm}^2}{\text{s}^{-1}} = \frac{\text{g}}{\text{cm}\cdot\text{s}} = \text{dyne}\cdot\text{s/cm}^2$$ $1\ \text{poise (P)} = 1\ \text{g}/(\text{cm}\cdot\text{s}) = 1\ \text{dyne}\cdot\text{s/cm}^2$；$1\ \text{centipoise (cp)} = 0.01\ \text{poise}$（厘泊）。</span>
+        <span data-content-lang="en" lang="en">$\eta$ is the <strong>coefficient of viscosity</strong> or <strong>viscosity</strong>. Viscosity unit: $$\eta = \frac{\tau}{\dot{\gamma}} = \frac{\text{dyne/cm}^2}{\text{s}^{-1}} = \frac{\text{g}}{\text{cm}\cdot\text{s}} = \text{dyne}\cdot\text{s/cm}^2$$ $1\ \text{poise (P)} = 1\ \text{g}/(\text{cm}\cdot\text{s}) = 1\ \text{dyne}\cdot\text{s/cm}^2$; $1\ \text{centipoise (cp)} = 0.01\ \text{poise}$.</span>
+      </div>
+    </div>
+    <p><span data-content-lang="zh" lang="zh-TW"><strong>流度（fluidity, $\Phi$ 或 $\phi$）</strong>為黏度的倒數，表示流動的容易程度：$\Phi = \frac{1}{\eta}$（單位為 $\text{poise}^{-1}$）。講義列出 $20\ ^\circ\text{C}$ 時常見純液體黏度：</span><span data-content-lang="en" lang="en"><strong>Fluidity ($\Phi$ or $\phi$)</strong> is the reciprocal of viscosity, indicating ease of flow: $\Phi = \frac{1}{\eta}$ (unit $\text{poise}^{-1}$). Lecture values for pure liquids at $20\ ^\circ\text{C}$:</span></p>
+    <ul class="content">
+      <li><span data-content-lang="zh" lang="zh-TW">蓖麻油（castor oil）：$1000\ \text{cp}$</span><span data-content-lang="en" lang="en">Castor oil: $1000\ \text{cp}$</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW">甘油（glycerin, 93%）：$400\ \text{cp}$</span><span data-content-lang="en" lang="en">Glycerin (93%): $400\ \text{cp}$</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW">橄欖油（olive oil）：$100\ \text{cp}$</span><span data-content-lang="en" lang="en">Olive oil: $100\ \text{cp}$</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW">乙醇（ethyl alcohol）：$1.19\ \text{cp}$</span><span data-content-lang="en" lang="en">Ethyl alcohol: $1.19\ \text{cp}$</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW">水（water）：$1.0019\ \text{cp}$</span><span data-content-lang="en" lang="en">Water: $1.0019\ \text{cp}$</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW">氯仿（chloroform）：$0.563\ \text{cp}$</span><span data-content-lang="en" lang="en">Chloroform: $0.563\ \text{cp}$</span></li>
+    </ul>
+    <div class="formula-card" data-display-group="formula">
+      <div class="formula-label"><span data-content-lang="zh" lang="zh-TW">混合液體之流度線性關係（講義 p.18）</span><span data-content-lang="en" lang="en">Linearity of fluidity in liquid mixtures (lecture p.18)</span></div>
+      <div class="eq">$$\Phi_{\text{mix}} = \Phi_1 V_1 + \Phi_2 V_2 = \frac{V_1}{\eta_1} + \frac{V_2}{\eta_2}$$</div>
+      <div class="formula-note">
+        <span data-content-lang="zh" lang="zh-TW">$V_1, V_2$ 為純液體 1 與 2 之體積分率（$V_1 + V_2 = 1$），$\eta_1, \eta_2$ 為各自之黏度。混合液黏度為 $\eta_{\text{mix}} = 1/\Phi_{\text{mix}}$。</span>
+        <span data-content-lang="en" lang="en">$V_1, V_2$ are volume fractions of pure liquids 1 and 2 ($V_1 + V_2 = 1$), and $\eta_1, \eta_2$ are their respective viscosities. Mixture viscosity is $\eta_{\text{mix}} = 1/\Phi_{\text{mix}}$.</span>
+      </div>
+    </div>
+    <details class="example">
+      <summary><span data-content-lang="zh" lang="zh-TW">例題：剪速率與混合液黏度計算（講義 p.16, 18）</span><span data-content-lang="en" lang="en">Example: Shear rate and mixed liquid viscosity calculations (lecture p.16, 18)</span></summary>
+      <div class="example-body">
+        <p><span data-content-lang="zh" lang="zh-TW"><strong>問題 1</strong>：兩平行平面相距 $\Delta x = 0.05\ \text{cm}$，相對移動速度差 $\Delta v = 20\ \text{cm/s}$，剪速率為何？</span><span data-content-lang="en" lang="en"><strong>Problem 1</strong>: Two parallel planes are separated by $\Delta x = 0.05\ \text{cm}$ with velocity difference $\Delta v = 20\ \text{cm/s}$. What is the rate of shear?</span></p>
+        <p><span data-content-lang="zh" lang="zh-TW"><strong>解答 1</strong>：$\dot{\gamma} = \frac{\Delta v}{\Delta x} = \frac{20\ \text{cm/s}}{0.05\ \text{cm}} = 400\ \text{s}^{-1}$。</span><span data-content-lang="en" lang="en"><strong>Solution 1</strong>: $\dot{\gamma} = \frac{\Delta v}{\Delta x} = \frac{20\ \text{cm/s}}{0.05\ \text{cm}} = 400\ \text{s}^{-1}$.</span></p>
+        <hr>
+        <p><span data-content-lang="zh" lang="zh-TW"><strong>問題 2</strong>：將 $300\ \text{mL}$ 液體 A（$\eta_1 = 1\ \text{cp}$）與 $200\ \text{mL}$ 液體 B（$\eta_2 = 3.4\ \text{cp}$）混合，求混合液之黏度？</span><span data-content-lang="en" lang="en"><strong>Problem 2</strong>: Mix $300\ \text{mL}$ of Liquid A ($\eta_1 = 1\ \text{cp}$) with $200\ \text{mL}$ of Liquid B ($\eta_2 = 3.4\ \text{cp}$). Find the mixture viscosity.</span></p>
+        <p><span data-content-lang="zh" lang="zh-TW"><strong>解答 2</strong>：總體積為 $500\ \text{mL}$，$V_1 = 300/500 = 0.6$，$V_2 = 200/500 = 0.4$。$$\Phi_{\text{mix}} = \frac{0.6}{1\ \text{cp}} + \frac{0.4}{3.4\ \text{cp}} = 0.6 + 0.1176 = 0.7176\ \text{cp}^{-1}$$$$\eta_{\text{mix}} = \frac{1}{\Phi_{\text{mix}}} = \frac{1}{0.7176} \approx 1.39\ \text{cp}$$</span><span data-content-lang="en" lang="en"><strong>Solution 2</strong>: Total volume is $500\ \text{mL}$, so $V_1 = 300/500 = 0.6$, $V_2 = 200/500 = 0.4$. $$\Phi_{\text{mix}} = \frac{0.6}{1\ \text{cp}} + \frac{0.4}{3.4\ \text{cp}} = 0.6 + 0.1176 = 0.7176\ \text{cp}^{-1}$$$$\eta_{\text{mix}} = \frac{1}{\Phi_{\text{mix}}} = \frac{1}{0.7176} \approx 1.39\ \text{cp}$$</span></p>
+      </div>
+    </details>
+  </section>
+
+  <section id="s2-4">
+    <h2><span data-content-lang="zh" lang="zh-TW">2.4 毛細管黏度計與 Poiseuille 定律</span><span data-content-lang="en" lang="en">2.4 Capillary viscometry and Poiseuille's law</span></h2>
+    <div class="section-keypoints" data-display-group="keypoints"><strong><i data-lucide="key-round" class="course-icon" aria-hidden="true"></i> <span data-content-lang="zh" lang="zh-TW">本節重點</span><span data-content-lang="en" lang="en">Key points</span></strong>
+      <span>① <span data-content-lang="zh" lang="zh-TW">Poiseuille 定律：$\eta = \frac{\pi R^4 t \Delta P}{8 L V}$</span><span data-content-lang="en" lang="en">Poiseuille's law: $\eta = \frac{\pi R^4 t \Delta P}{8 L V}$</span></span>
+      <span>② <span data-content-lang="zh" lang="zh-TW">重力式流動壓差正比於密度：$\Delta P = \rho g h \implies \eta = K \rho t$</span><span data-content-lang="en" lang="en">Gravity pressure differential is proportional to density: $\Delta P = \rho g h \implies \eta = K \rho t$</span></span>
+      <span>③ <span data-content-lang="zh" lang="zh-TW">相對黏度測定：$\frac{\eta_1}{\eta_2} = \frac{\rho_1 t_1}{\rho_2 t_2}$</span><span data-content-lang="en" lang="en">Relative viscometry: $\frac{\eta_1}{\eta_2} = \frac{\rho_1 t_1}{\rho_2 t_2}$</span></span>
+    </div>
+    <p><span data-content-lang="zh" lang="zh-TW">毛細管黏度計（如 Ostwald 黏度計）測定液體在重力驅動下流經毛細管的時間；其基礎理論為 <strong>Poiseuille 定律（Poiseuille's law）</strong>。</span><span data-content-lang="en" lang="en">Capillary viscometers (such as the Ostwald viscometer) measure the efflux time of a liquid flowing through a capillary under gravity, based on <strong>Poiseuille's law</strong>.</span></p>
+    <figure class="figure" data-display-group="visual">
+      <img src="../../pages/slides/fig_ch02-p019-1_c.png" alt="講義 p.19：毛細管黏度計與 Poiseuille 測定示意。" width="1417" height="854" loading="lazy" decoding="async">
+      <figcaption><span data-content-lang="zh" lang="zh-TW"><strong>圖 2.3</strong>（講義 p.19）毛細管黏度計與 Poiseuille 測定示意。</span><span data-content-lang="en" lang="en"><strong>Fig. 2.3</strong> (lecture p.19) Capillary viscometer for Poiseuille measurement.</span></figcaption>
+    </figure>
+
+    <div class="formula-card" data-display-group="formula">
+      <div class="formula-label"><span data-content-lang="zh" lang="zh-TW">Poiseuille 定律與相對黏度公式（講義 p.19）</span><span data-content-lang="en" lang="en">Poiseuille's law and relative viscometry (lecture p.19)</span></div>
+      <div class="eq">$$\eta = \frac{\pi R^4 t \Delta P}{8 L V}$$</div>
+      <div class="formula-note">
+        <span data-content-lang="zh" lang="zh-TW">$R$ 為毛細管半徑，$L$ 為毛細管長度，$V$ 為流經液體體積，$t$ 為流動時間，$\Delta P$ 為毛細管兩端壓差。當由液體自身重力驅動時，$\Delta P = \rho g h$（$\rho$ 為密度，$g$ 為重力加速度，$h$ 為平均高度），故 $\eta = K \rho t$（$K = \frac{\pi R^4 g h}{8 L V}$ 為儀器常數）。</span>
+        <span data-content-lang="en" lang="en">$R$ is capillary radius, $L$ is capillary length, $V$ is volume of liquid flowing, $t$ is flow time, and $\Delta P$ is pressure differential. Under gravity flow, $\Delta P = \rho g h$ ($\rho$ is density, $g$ is gravity acceleration, $h$ is liquid column height), yielding $\eta = K \rho t$ (where $K = \frac{\pi R^4 g h}{8 L V}$ is an apparatus constant).</span>
+      </div>
+    </div>
+    <p><span data-content-lang="zh" lang="zh-TW">以已知黏度的參比液（reference liquid 1，通常為水）與待測液（unknown liquid 2）在同一毛細管黏度計中測定，儀器常數 $K$ 互相抵消：</span><span data-content-lang="en" lang="en">By measuring a reference liquid (liquid 1, usually water) and an unknown liquid (liquid 2) in the same viscometer, the apparatus constant $K$ cancels:</span></p>
+    <div class="formula-card" data-display-group="formula">
+      <div class="formula-label"><span data-content-lang="zh" lang="zh-TW">相對毛細管黏度比值（講義 p.19）</span><span data-content-lang="en" lang="en">Relative capillary viscosity ratio (lecture p.19)</span></div>
+      <div class="eq">$$\frac{\eta_1}{\eta_2} = \frac{\rho_1 t_1}{\rho_2 t_2} \implies \eta_2 = \eta_1 \frac{\rho_2 t_2}{\rho_1 t_1}$$</div>
+      <div class="formula-note">
+        <span data-content-lang="zh" lang="zh-TW">測定待測液黏度 $\eta_2$ 時，只需已知參比液黏度 $\eta_1$、兩者密度 $\rho_1, \rho_2$ 及測定之流動時間 $t_1, t_2$。</span>
+        <span data-content-lang="en" lang="en">To determine unknown viscosity $\eta_2$, one only needs reference viscosity $\eta_1$, densities $\rho_1, \rho_2$, and measured efflux times $t_1, t_2$.</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="s2-5">
+    <h2><span data-content-lang="zh" lang="zh-TW">2.5 溫度效應與 Andrade 式</span><span data-content-lang="en" lang="en">2.5 Temperature effect and Andrade equation</span></h2>
+    <div class="section-keypoints" data-display-group="keypoints"><strong><i data-lucide="key-round" class="course-icon" aria-hidden="true"></i> <span data-content-lang="zh" lang="zh-TW">本節重點</span><span data-content-lang="en" lang="en">Key points</span></strong>
+      <span>① <span data-content-lang="zh" lang="zh-TW">溫度升高使分子熱運動增強，液體黏度呈指數型下降</span><span data-content-lang="en" lang="en">Higher temperature enhances thermal motion, causing viscosity to decrease exponentially</span></span>
+      <span>② <span data-content-lang="zh" lang="zh-TW">Andrade 方程式：$\eta = A e^{E_a / (RT)}$</span><span data-content-lang="en" lang="en">Andrade equation: $\eta = A e^{E_a / (RT)}$</span></span>
+      <span>③ <span data-content-lang="zh" lang="zh-TW">27 °C 升至 37 °C：水黏度降 17%，蓖麻油黏度降 51%</span><span data-content-lang="en" lang="en">From 27 °C to 37 °C: water viscosity drops 17%, castor oil drops 51%</span></span>
+    </div>
+    <p><span data-content-lang="zh" lang="zh-TW">溫度上升會增加液體分子的熱運動動能（kinetic motion），減弱分子間的吸引束縛力，使得液體黏度隨溫度升高呈<strong>指數型下降（decreases exponentially）</strong>。</span><span data-content-lang="en" lang="en">Increasing temperature elevates molecular kinetic motion and weakens intermolecular cohesive forces, causing liquid viscosity to <strong>decrease exponentially</strong> with rising temperature.</span></p>
+    <div class="formula-card" data-display-group="formula">
+      <div class="formula-label"><span data-content-lang="zh" lang="zh-TW">Andrade 溫度方程式（講義 p.20）</span><span data-content-lang="en" lang="en">Andrade equation for temperature dependence (lecture p.20)</span></div>
+      <div class="eq">$$\eta = A e^{\frac{E_a}{RT}} \iff \log_{10} \eta = \log_{10} A + \frac{E_a}{2.303 RT}$$</div>
+      <div class="formula-note">
+        <span data-content-lang="zh" lang="zh-TW">$R$ 為氣體常數（$1.987\ \text{cal}/(\text{mol}\cdot\text{K})$），$T$ 為絕對溫度（$\text{K}$）。$A$ 為取決於液體分子量與莫耳體積的常數。$E_a$（或 $\Delta E$）為分子間起始流動所需之活化能（activation energy required to initiate flow between molecules）。</span>
+        <span data-content-lang="en" lang="en">$R$ is the gas constant ($1.987\ \text{cal}/(\text{mol}\cdot\text{K})$), $T$ is absolute temperature in $\text{K}$. $A$ is a constant depending on molecular weight and molar volume. $E_a$ (or $\Delta E$) is the activation energy required to initiate flow between molecules.</span>
+      </div>
+    </div>
+    <p><span data-content-lang="zh" lang="zh-TW">講義量化比較：當溫度自 $27\ ^\circ\text{C}$（300 K）升至人體體溫 $37\ ^\circ\text{C}$（310 K）時：</span><span data-content-lang="en" lang="en">Quantitative lecture comparison: when temperature rises from $27\ ^\circ\text{C}$ (300 K) to body temperature $37\ ^\circ\text{C}$ (310 K):</span></p>
+    <ul class="content">
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>水（$\text{H}_2\text{O}$）</strong>：黏度下降約 $17\%$。</span><span data-content-lang="en" lang="en"><strong>Water ($\text{H}_2\text{O}$)</strong>: viscosity decreases by ~17%.</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>蓖麻油（castor oil）</strong>：黏度下降約 $51\%$（流動活化能高，對溫度更為敏感）。</span><span data-content-lang="en" lang="en"><strong>Castor oil</strong>: viscosity decreases by ~51% (higher activation energy, much more temperature-sensitive).</span></li>
+    </ul>
+  </section>
+
+  <section id="s2-6">
+    <h2><span data-content-lang="zh" lang="zh-TW">2.6 非牛頓流動分類</span><span data-content-lang="en" lang="en">2.6 Non-Newtonian flow types</span></h2>
+    <div class="section-keypoints" data-display-group="keypoints"><strong><i data-lucide="key-round" class="course-icon" aria-hidden="true"></i> <span data-content-lang="zh" lang="zh-TW">本節重點</span><span data-content-lang="en" lang="en">Key points</span></strong>
+      <span>① <span data-content-lang="zh" lang="zh-TW">非牛頓流體不遵守 $\tau = \eta \dot{\gamma}$；流變圖繪製剪應力對剪速率</span><span data-content-lang="en" lang="en">Non-Newtonian fluids do not follow $\tau = \eta \dot{\gamma}$; rheograms plot stress vs shear rate</span></span>
+      <span>② <span data-content-lang="zh" lang="zh-TW">塑型流（Bingham）：具降伏值，超過後呈線性流動</span><span data-content-lang="en" lang="en">Plastic (Bingham): has a yield value, then flows linearly</span></span>
+      <span>③ <span data-content-lang="zh" lang="zh-TW">假塑型（剪切稀化）：親水性高分子聚合物溶液</span><span data-content-lang="en" lang="en">Pseudoplastic (shear-thinning): hydrophilic polymer solutions</span></span>
+      <span>④ <span data-content-lang="zh" lang="zh-TW">脹流（剪切增稠）：高固含量（約 $\ge 50\%$）分散懸浮液</span><span data-content-lang="en" lang="en">Dilatant (shear-thickening): high solid content ($\ge 50\%$) suspensions</span></span>
+    </div>
+    <p><span data-content-lang="zh" lang="zh-TW"><strong>非牛頓流動（non-Newtonian flow）</strong>指黏度隨剪應力或剪速率改變而不遵守 Newton 流動方程式的流體系統。在剪應力（$\tau$）對剪速率（$\dot{\gamma}$）作圖所得到的<strong>流變曲線（rheogram）</strong>上，講義區分出四大流動型態（講義 p.21–24）：</span><span data-content-lang="en" lang="en"><strong>Non-Newtonian flows</strong> do not follow Newton's law; their viscosity varies with applied shear stress or shear rate. On a <strong>rheogram</strong> plotting shearing stress ($\tau$) versus rate of shear ($\dot{\gamma}$), four flow types are classified (lecture pp. 21–24):</span></p>
+    <figure class="figure" data-display-group="visual">
+      <img src="../../pages/slides/fig_ch02-p021-1_c.png" alt="講義 p.21：流變圖：牛頓、塑型、假塑與脹流曲線。" width="1409" height="622" loading="lazy" decoding="async">
+      <figcaption><span data-content-lang="zh" lang="zh-TW"><strong>圖 2.4</strong>（講義 p.21）流變圖：牛頓、塑型、假塑與脹流曲線。</span><span data-content-lang="en" lang="en"><strong>Fig. 2.4</strong> (lecture p.21) Rheogram: Newtonian, plastic, pseudoplastic, and dilatant curves.</span></figcaption>
+    </figure>
+    <figure class="figure" data-display-group="visual">
+      <img src="../../pages/slides/fig_ch02-p023-1_c.png" alt="講義 p.23：假塑型流動：親液高分子溶液的凹曲線。" width="997" height="531" loading="lazy" decoding="async">
+      <figcaption><span data-content-lang="zh" lang="zh-TW"><strong>圖 2.5</strong>（講義 p.23）假塑型流動：親液高分子溶液的凹曲線。</span><span data-content-lang="en" lang="en"><strong>Fig. 2.5</strong> (lecture p.23) Pseudoplastic flow of hydrophilic polymer solutions.</span></figcaption>
+    </figure>
+
+    <ul class="content">
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>牛頓流動（Newtonian flow，曲線 B）</strong>：曲線為通過原點之直線，黏度為常數，不隨剪速率改變。如純水、乙醇、低分子量溶劑。</span><span data-content-lang="en" lang="en"><strong>Newtonian flow (Curve B)</strong>: Straight line passing through the origin with constant viscosity independent of shear rate (e.g., pure water, ethanol, simple solvents).</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>塑型流動（Plastic flow / Bingham body，曲線 D）</strong>：
+        在低剪應力下抗拒流動；必須施加足夠的剪應力達到<strong>降伏值（yield value, Y）</strong>後，結構被破壞才開始表現出類似牛頓流動的線性流動。
+        <br>典型材料：糊劑（paste）、凝膠（gel）、軟膏（ointment）、乳膏（cream）、牙膏（toothpaste）、美乃滋（mayonnaise）、明膠（gelatin）。</span><span data-content-lang="en" lang="en"><strong>Plastic flow / Bingham body (Curve D)</strong>:
+        Resists flow at low stress; linear Newtonian-like flow begins only after sufficient stress exceeding the <strong>yield value (Y)</strong> is applied.
+        <br>Representative materials: Pastes, gels, ointments, creams, toothpaste, mayonnaise, gelatin.</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>假塑型流動（Pseudoplastic flow / 剪切稀化 Shear-thinning，曲線 C）</strong>：
+        親水性膠體溶液的特徵流動；流變曲線通過原點但凹向剪速率軸（表觀黏度隨剪速率增加而下降）。
+        <br>機制：高分子聚合物在靜止時隨機纏結；剪切時高分子鏈沿流動方向排列並解開纏結，阻力降低。
+        <br>範例：高分子聚合物溶液（如甲基纖維素 methylcellulose、羧甲基纖維素鈉 sodium carboxymethylcellulose）與植物膠（如西黃蓍膠 tragacanth、阿拉伯膠 acacia）。</span><span data-content-lang="en" lang="en"><strong>Pseudoplastic flow / Shear-thinning (Curve C)</strong>:
+        Characteristic of hydrophilic colloidal solutions; curve passes through origin but is concave toward the rate-of-shear axis (apparent viscosity decreases with increasing shear rate).
+        <br>Mechanism: Entangled polymer coils align in the flow direction under shear, reducing flow resistance.
+        <br>Examples: Polymer solutions (methylcellulose, sodium carboxymethylcellulose) and natural gums (tragacanth, acacia).</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>脹流流動（Dilatant flow / 剪切增稠 Shear-thickening，曲線 A）</strong>：
+        高固含量（約 $50\%$ 或以上）的分散固體懸浮液之特徵；流動阻力隨剪應力增加而顯著上升（表觀黏度隨剪切增大）。
+        <br>機制：靜止時固體粒子緊密堆積，間隙最小且充滿潤滑液；劇烈剪切時粒子被迫相互錯開，空隙體積膨脹（dilate），潤滑液被吸入內部，導致粒子直接摩擦阻力驟增。
+        <br>範例：玉米澱粉懸浮液（corn starch suspension）。</span><span data-content-lang="en" lang="en"><strong>Dilatant flow / Shear-thickening (Curve A)</strong>:
+        Characteristic of suspensions with high percentages of dispersed solids (~50% or greater); flow resistance increases with increasing shearing stress.
+        <br>Mechanism: Close-packed particles at rest dilate under shear; void volume increases, sucking liquid inward and drastically increasing interparticle friction.
+        <br>Example: Corn starch suspension.</span></li>
+    </ul>
+  </section>
+
+  <section id="s2-7">
+    <h2><span data-content-lang="zh" lang="zh-TW">2.7 觸變性與遲滯環</span><span data-content-lang="en" lang="en">2.7 Thixotropy and hysteresis loop</span></h2>
+    <div class="section-keypoints" data-display-group="keypoints"><strong><i data-lucide="key-round" class="course-icon" aria-hidden="true"></i> <span data-content-lang="zh" lang="zh-TW">本節重點</span><span data-content-lang="en" lang="en">Key points</span></strong>
+      <span>① <span data-content-lang="zh" lang="zh-TW">觸變性：靜置時成凝膠，搖動時轉為液體（可逆 gel–sol 轉變）</span><span data-content-lang="en" lang="en">Thixotropy: gel on standing, liquid on shaking (reversible gel–sol transition)</span></span>
+      <span>② <span data-content-lang="zh" lang="zh-TW">剪切稠度破壞後，在等溫下緩慢恢復</span><span data-content-lang="en" lang="en">Isothermal, comparatively slow recovery of consistency after shear</span></span>
+      <span>③ <span data-content-lang="zh" lang="zh-TW">遲滯環面積越大代表觸變破壞程度越大</span><span data-content-lang="en" lang="en">A larger hysteresis loop area indicates a greater degree of thixotropic break</span></span>
+    </div>
+    <p><span data-content-lang="zh" lang="zh-TW"><strong>觸變性（thixotropy）</strong>是物質在靜置時轉變為凝膠（gel），在受到搖動或剪切時轉變回液體（sol）的性質；屬於<strong>等溫且相對緩慢（isothermal and comparatively slow）</strong>恢復剪切破壞稠度的現象。</span><span data-content-lang="en" lang="en"><strong>Thixotropy</strong> is the property of a liquid to transform into a gel on standing and revert into a liquid again on shaking (gel-sol-gel); it is an <strong>isothermal and comparatively slow recovery</strong> of consistency lost through shear.</span></p>
+    <figure class="figure" data-display-group="visual">
+      <img src="../../pages/slides/fig_ch02-p026-1_c.png" alt="講義 p.26：觸變遲滯環：面積愈大表示結構破壞愈多。" width="1391" height="570" loading="lazy" decoding="async">
+      <figcaption><span data-content-lang="zh" lang="zh-TW"><strong>圖 2.6</strong>（講義 p.26）觸變遲滯環：面積愈大表示結構破壞愈多。</span><span data-content-lang="en" lang="en"><strong>Fig. 2.6</strong> (lecture p.26) Thixotropic hysteresis loop; larger area means more structural break.</span></figcaption>
+    </figure>
+
+    <ul class="content">
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>三項依賴性</strong>：觸變行為高度依賴<strong>時間（time）</strong>、<strong>組成（composition）</strong>與<strong>溫度（temperature）</strong>。</span><span data-content-lang="en" lang="en"><strong>Triple dependence</strong>: Thixotropic behavior depends closely on <strong>time</strong>, <strong>composition</strong>, and <strong>temperature</strong>.</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>遲滯環（Hysteresis loop）</strong>：在流變曲線中，遞增剪速率的上行曲線（up-curve）與隨後遞減剪速率的下行曲線（down-curve）不重合而圍成封閉區域。遲滯環面積越大，代表觸變結構破壞程度（degree of thixotropic break）越高。</span><span data-content-lang="en" lang="en"><strong>Hysteresis loop</strong>: The enclosed area between the increasing shear rate up-curve and the decreasing down-curve. The larger the area, the greater the degree of thixotropic breakdown.</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>布朗運動限制</strong>：剪切停止後，網狀結構的重建仰賴布朗運動（Brownian motion），但在高黏度、特定組成或低溫下重建速率十分緩慢。</span><span data-content-lang="en" lang="en"><strong>Brownian motion limit</strong>: Network reformation relies on Brownian motion, which is slow in high-viscosity formulations, specific compositions, or low temperatures.</span></li>
+    </ul>
+    <div class="callout" data-display-group="supplemental"><strong><span data-content-lang="zh" lang="zh-TW">藥劑學製劑實例（講義 p.26）</span><span data-content-lang="en" lang="en">Pharmaceutic formulation examples (lecture p.26)</span></strong><br>
+      <ul class="content">
+        <li><span data-content-lang="zh" lang="zh-TW"><strong>皂土岩漿（Bentonite magma）</strong>：$5\%\ (\text{w/v})$ 鈉皂土在水中的分散液，靜置形成凝膠防止沉降，搖動即成流動液體方便倒出。</span><span data-content-lang="en" lang="en"><strong>Bentonite magma</strong>: $5\%\ (\text{w/v})$ sodium bentonite dispersion in water, forming a gel at rest to prevent settling, yet liquefying upon shaking for easy pouring.</span></li>
+        <li><span data-content-lang="zh" lang="zh-TW"><strong>普魯卡因盤尼西林 G 懸浮注射劑（Procaine penicillin G suspension）</strong>：$4\%\sim 70\%\ (\text{w/v})$ 微粒化懸浮液；搖動時黏度降低易於通過細針頭注射，進入肌肉組織後靜置轉為凝膠儲庫（depot），緩慢釋放藥物延長療效。</span><span data-content-lang="en" lang="en"><strong>Procaine penicillin G suspension</strong>: $4\%\sim 70\%\ (\text{w/v})$ micronized suspension; fluid upon shaking for easy syringe injection, then gelling in intramuscular tissue into a depot for prolonged release.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="s2-8">
+    <h2><span data-content-lang="zh" lang="zh-TW">2.8 分散系之 Einstein 黏度關係</span><span data-content-lang="en" lang="en">2.8 Einstein viscosity relation for dispersions</span></h2>
+    <div class="section-keypoints" data-display-group="keypoints"><strong><i data-lucide="key-round" class="course-icon" aria-hidden="true"></i> <span data-content-lang="zh" lang="zh-TW">本節重點</span><span data-content-lang="en" lang="en">Key points</span></strong>
+      <span>① <span data-content-lang="zh" lang="zh-TW">Einstein 黏度式：$\eta_{12} = \eta_1 (1 + 2.5\Phi)$</span><span data-content-lang="en" lang="en">Einstein viscosity equation: $\eta_{12} = \eta_1 (1 + 2.5\Phi)$</span></span>
+      <span>② <span data-content-lang="zh" lang="zh-TW">$\Phi$ 為分散相之體積分率</span><span data-content-lang="en" lang="en">$\Phi$ is the volume fraction of the dispersed phase</span></span>
+      <span>③ <span data-content-lang="zh" lang="zh-TW">嚴格適用於極稀薄、剛性球形且無交互作用之粒子系統</span><span data-content-lang="en" lang="en">Strictly valid for very dilute, rigid, spherical, and non-interacting particle systems</span></span>
+    </div>
+    <p><span data-content-lang="zh" lang="zh-TW"><strong>Einstein 黏度方程式（Einstein viscosity equation）</strong>是描述溶膠（sols）與懸浮液流動行為最簡潔的理論方程式，建立了分散系黏度與分散相體積分率之間的關係。</span><span data-content-lang="en" lang="en">The <strong>Einstein viscosity equation</strong> is the simplest theoretical expression describing the flow of sols and suspensions, linking dispersion viscosity to the dispersed volume fraction.</span></p>
+    <div class="formula-card" data-display-group="formula">
+      <div class="formula-label"><span data-content-lang="zh" lang="zh-TW">Einstein 黏度方程式（講義 p.27）</span><span data-content-lang="en" lang="en">Einstein viscosity equation (lecture p.27)</span></div>
+      <div class="eq">$$\eta_{12} = \eta_1 (1 + 2.5\Phi)$$</div>
+      <div class="formula-note">
+        <span data-content-lang="zh" lang="zh-TW">$\eta_{12}$ 為分散系之黏度，$\eta_1$ 為液體連續介質之黏度，$\Phi$ 為分散相體積分率（$\Phi = V_{\text{dispersed}} / V_{\text{total}}$）。相對黏度 $\eta_{\text{rel}} = \frac{\eta_{12}}{\eta_1} = 1 + 2.5\Phi$；特異黏度 $\eta_{\text{sp}} = \frac{\eta_{12}-\eta_1}{\eta_1} = 2.5\Phi$。</span>
+        <span data-content-lang="en" lang="en">$\eta_{12}$ is dispersion viscosity, $\eta_1$ is continuous medium viscosity, and $\Phi$ is the dispersed phase volume fraction ($\Phi = V_{\text{dispersed}} / V_{\text{total}}$). Relative viscosity $\eta_{\text{rel}} = \frac{\eta_{12}}{\eta_1} = 1 + 2.5\Phi$; specific viscosity $\eta_{\text{sp}} = \frac{\eta_{12}-\eta_1}{\eta_1} = 2.5\Phi$.</span>
+      </div>
+    </div>
+    <p><span data-content-lang="zh" lang="zh-TW"><strong>成立之六大嚴格假設條件（講義 p.27）</strong>：</span><span data-content-lang="en" lang="en"><strong>Six strict limiting assumptions (lecture p.27)</strong>:</span></p>
+    <ul class="content">
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>a.</strong> 重力與慣性效應可忽略，且無亂流（effects of gravity and inertia are negligible and no turbulence）。</span><span data-content-lang="en" lang="en"><strong>a.</strong> Gravity and inertia effects are negligible and flow is non-turbulent.</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>b.</strong> 粒子為球形（particles are spherical）。</span><span data-content-lang="en" lang="en"><strong>b.</strong> Particles are spherical.</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>c.</strong> 粒子尺寸遠大於溶劑分子（particles are large compared to solvent molecules）。</span><span data-content-lang="en" lang="en"><strong>c.</strong> Particles are large compared to solvent molecules.</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>d.</strong> 粒子為剛性體（particles are rigid）。</span><span data-content-lang="en" lang="en"><strong>d.</strong> Particles are rigid.</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>e.</strong> 粒子間無相互作用力，既無吸引力亦無排斥力（no interaction between particles, neither attraction nor repulsion）。</span><span data-content-lang="en" lang="en"><strong>e.</strong> No interparticle interaction (neither attraction nor repulsion).</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>f.</strong> 系統極為稀薄（the system is very dilute）。</span><span data-content-lang="en" lang="en"><strong>f.</strong> The system is very dilute.</span></li>
+    </ul>
+  </section>
+
+  <section id="summary" data-display-group="keypoints">
+    <h2><span data-content-lang="zh" lang="zh-TW">本章摘要</span><span data-content-lang="en" lang="en">Summary</span></h2>
+    <div class="chapter-summary">
+      <ul class="content">
+        <li><span data-content-lang="zh" lang="zh-TW"><strong>流變學基礎</strong>：流變學研究固體變形（Hooke 彈性，$\tau = E \times r$）與液體流動（Newton 黏度，$\tau = \eta \dot{\gamma}$）。超出彈性極限將發生永久蠕變。</span><span data-content-lang="en" lang="en"><strong>Rheological basics</strong>: Rheology investigates solid deformation (Hooke's elasticity, $\tau = E \times r$) and liquid flow (Newton's viscosity, $\tau = \eta \dot{\gamma}$). Exceeding the elastic limit causes permanent creep.</span></li>
+        <li><span data-content-lang="zh" lang="zh-TW"><strong>黏度量測與溫度</strong>：Poiseuille 定律描述毛細管黏度測定（$\eta = K \rho t$）；Andrade 方程式描述黏度隨溫度升高呈指數型下降（$\eta = A e^{E_a/(RT)}$）。</span><span data-content-lang="en" lang="en"><strong>Viscometry and temperature</strong>: Poiseuille's law governs capillary viscometry ($\eta = K \rho t$); the Andrade equation models exponential viscosity reduction with temperature ($\eta = A e^{E_a/(RT)}$).</span></li>
+        <li><span data-content-lang="zh" lang="zh-TW"><strong>非牛頓流動類型</strong>：塑型流（具降伏值，如軟膏牙膏）、假塑型流（剪切稀化，如親水性高分子溶液）、脹流（剪切增稠，如 $\ge 50\%$ 固含量澱粉懸浮液）。</span><span data-content-lang="en" lang="en"><strong>Non-Newtonian flow types</strong>: Plastic flow (yield value required, e.g., ointments), pseudoplastic flow (shear-thinning, e.g., polymer solutions), and dilatant flow (shear-thickening, e.g., $\ge 50\%$ solid starch suspensions).</span></li>
+        <li><span data-content-lang="zh" lang="zh-TW"><strong>觸變與分散系</strong>：觸變性為可逆之等溫 gel–sol 轉變，以遲滯環面積反映破壞程度；Einstein 黏度式（$\eta_{12} = \eta_1(1+2.5\Phi)$）精確適用於稀薄剛性球形分散體系。</span><span data-content-lang="en" lang="en"><strong>Thixotropy and dispersions</strong>: Thixotropy is a reversible isothermal gel–sol transformation whose breakdown degree is measured by hysteresis loop area; the Einstein relation ($\eta_{12} = \eta_1(1+2.5\Phi)$) holds for dilute, rigid, spherical dispersion systems.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="common-mistakes" data-display-group="keypoints">
+    <h2><span data-content-lang="zh" lang="zh-TW">常見錯誤</span><span data-content-lang="en" lang="en">Common mistakes</span></h2>
+    <div class="callout-warn"><strong><i data-lucide="zap" class="course-icon" aria-hidden="true"></i> <span data-content-lang="zh" lang="zh-TW">注意非牛頓流體與觸變性的本質差異</span><span data-content-lang="en" lang="en">Do not confuse pure shear-thinning with time-dependent thixotropy</span></strong><br>
+      <span data-content-lang="zh" lang="zh-TW">1. 假塑型（剪切稀化）黏度僅取決於「剪速率大小」，剪力停止時瞬間復原；而<strong>觸變性（thixotropy）</strong>具「時間依賴性」，剪切停止後需經歷一段時間由布朗運動緩慢恢復（形成遲滯環）。<br>2. <strong>脹流（dilatant）</strong>不是膠體高分子溶液，而是高固體濃度（$\ge 50\%$）粒子在剪切下空隙膨脹導致流動阻力劇增。<br>3. <strong>Einstein 黏度公式</strong>不能直接套用於濃懸浮液或非球形高分子溶液，因其忽略了粒子間相互作用與非球形效應。</span>
+      <span data-content-lang="en" lang="en">1. Pseudoplastic shear-thinning depends only on shear rate and recovers instantly when shear stops, whereas <strong>thixotropy</strong> is time-dependent and requires time for Brownian motion to rebuild structure (creating a hysteresis loop).<br>2. <strong>Dilatant flow</strong> is not a polymer phenomenon, but occurs in high-solid ($\ge 50\%$) suspensions where shear expands void volume and drastically increases friction.<br>3. The <strong>Einstein viscosity equation</strong> cannot be directly applied to concentrated suspensions or non-spherical polymers because it assumes zero particle interaction and spherical shape.</span>
+    </div>
+  </section>
+
+  <section id="self-check" data-display-group="practice">
+    <h2><span data-content-lang="zh" lang="zh-TW">自我檢測</span><span data-content-lang="en" lang="en">Self-check</span></h2>
+    <details class="self-check-item">
+      <summary><span data-content-lang="zh" lang="zh-TW">為什麼微粒化普魯卡因盤尼西林 G 注射劑設計為觸變性系統？</span><span data-content-lang="en" lang="en">Why is micronized procaine penicillin G suspension formulated as a thixotropic system?</span></summary>
+      <div class="self-check-answer"><span data-content-lang="zh" lang="zh-TW">施加剪力（搖動或推針）時黏度驟降，能輕易通過細針頭注射；注射進入肌肉後處於靜置狀態，體系迅速恢復為凝膠儲庫（depot），減緩藥物擴散以達到長效緩釋效果。</span><span data-content-lang="en" lang="en">Under shear (shaking or syringe plunge), viscosity drops to pass easily through a fine needle; once injected into intramuscular tissue at rest, it regels into a depot, slowing drug diffusion to achieve prolonged release.</span></div>
+    </details>
+    <details class="self-check-item">
+      <summary><span data-content-lang="zh" lang="zh-TW">流變曲線（rheogram）中遲滯環（hysteresis loop）的面積代表什麼意義？</span><span data-content-lang="en" lang="en">What does the area of the hysteresis loop represent in a rheogram?</span></summary>
+      <div class="self-check-answer"><span data-content-lang="zh" lang="zh-TW">代表觸變結構破壞程度（degree of thixotropic break）：面積越大，表示剪切過程中所造成的結構破壞越劇烈，且回復所需之滯後時間越長。</span><span data-content-lang="en" lang="en">It represents the degree of thixotropic breakdown: a larger enclosed area indicates more severe shear-induced structural disruption and a longer recovery lag.</span></div>
+    </details>
+    <details class="self-check-item">
+      <summary><span data-content-lang="zh" lang="zh-TW">甲基纖維素（methylcellulose）水溶液在受剪切時黏度下降的分子機制為何？</span><span data-content-lang="en" lang="en">What is the molecular mechanism behind the viscosity reduction of methylcellulose aqueous solutions under shear?</span></summary>
+      <div class="self-check-answer"><span data-content-lang="zh" lang="zh-TW">屬於假塑型流動（剪切稀化）。靜止時高分子鏈隨機交織纏結且包覆溶劑；受剪切時分子鏈解開纏結並沿流動方向平行排列，大幅降低流動阻力。</span><span data-content-lang="en" lang="en">It exhibits pseudoplastic (shear-thinning) flow. At rest, polymer chains are randomly coiled and entangled; shear forces them to untangle and orient parallel to the streamlines, substantially decreasing flow resistance.</span></div>
+    </details>
+    <details class="self-check-item">
+      <summary><span data-content-lang="zh" lang="zh-TW">若將剛性球形粒子以 $1\%$ 體積分率（$\Phi = 0.01$）分散於水（$1.0\ \text{cp}$）中，依 Einstein 公式計算分散系黏度為何？</span><span data-content-lang="en" lang="en">If rigid spherical particles are dispersed in water ($1.0\ \text{cp}$) at $1\%$ volume fraction ($\Phi = 0.01$), what is the dispersion viscosity by Einstein's equation?</span></summary>
+      <div class="self-check-answer"><span data-content-lang="zh" lang="zh-TW">依 Einstein 黏度式：$\eta_{12} = \eta_1 (1 + 2.5\Phi) = 1.0 \times (1 + 2.5 \times 0.01) = 1.0 \times 1.025 = 1.025\ \text{cp}$。</span><span data-content-lang="en" lang="en">Using Einstein's equation: $\eta_{12} = \eta_1 (1 + 2.5\Phi) = 1.0 \times (1 + 2.5 \times 0.01) = 1.025\ \text{cp}$.</span></div>
+    </details>
+  </section>
+
+  <section id="extras" data-display-group="resource">
+    <h2><span data-content-lang="zh" lang="zh-TW">延伸閱讀</span><span data-content-lang="en" lang="en">Further reading</span></h2>
+    <div class="further-reading">
+      <p><span data-content-lang="zh" lang="zh-TW">來源：2024 Liaw《Pharmaceutics I》講義 Rheology，PDF 第 11–28 頁。涵蓋物理藥劑學經典理論（Martin's Physical Pharmacy 第 19 章 Rheology 及 Ansel's Pharmaceutical Dosage Forms）。</span><span data-content-lang="en" lang="en">Source: 2024 Liaw Pharmaceutics I lecture, Rheology, PDF pp. 11–28. Based on classical physical pharmacy references including Martin's Physical Pharmacy (Chapter 19, Rheology) and Ansel's Pharmaceutical Dosage Forms.</span></p>
+    </div>
+  </section>
+</main>
+</body>
+</html>

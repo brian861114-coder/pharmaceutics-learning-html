@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="zh-TW" data-theme="light" data-font="medium" data-width="wide" data-bilingual="true">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="藥劑學 I 吸附：物理吸附、化學吸附與 Freundlich、Langmuir、BET 等溫線。">
+  <title>第 4 章 吸附｜藥劑學 I</title>
+  <script>window.MathJax={loader:{load:["[tex]/boldsymbol"]},tex:{packages:{"[+]":["boldsymbol"]},inlineMath:[["$","$"]],displayMath:[["$$","$$"]],tags:"ams"},startup:{typeset:false}};</script>
+  <script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+  <link rel="stylesheet" href="../../../../shared/core.css">
+  <link rel="stylesheet" href="../../../../shared/navigation.css" data-shared-navigation>
+  <script src="../../../../shared/core.js" defer></script>
+</head>
+<body>
+<a class="portal-home-link" href="../../index.html">← 返回學習中心</a>
+<nav class="sidebar" aria-label="本章目錄">
+  <div class="sidebar-header">
+    <div class="sidebar-subtitle"><span data-content-lang="zh" lang="zh-TW">藥劑學 I</span><span data-content-lang="en" lang="en">Pharmaceutics I</span></div>
+    <h2 class="sidebar-title"><span data-content-lang="zh" lang="zh-TW">吸附</span><span data-content-lang="en" lang="en">Adsorption</span></h2>
+  </div>
+  <ul class="toc">
+    <li class="ns"><span data-content-lang="zh" lang="zh-TW">本章預覽</span><span data-content-lang="en" lang="en">Overview</span></li>
+    <li class="nsub"><a href="#preview"><span data-content-lang="zh" lang="zh-TW">核心問題與學習目標</span><span data-content-lang="en" lang="en">Question and objectives</span></a></li>
+    <li class="ns"><span data-content-lang="zh" lang="zh-TW">核心內容</span><span data-content-lang="en" lang="en">Core content</span></li>
+    <li class="nsub"><a href="#s4-1"><span data-content-lang="zh" lang="zh-TW">4.1 定義與名詞</span><span data-content-lang="en" lang="en">4.1 Definitions</span></a></li>
+    <li class="nsub"><a href="#s4-2"><span data-content-lang="zh" lang="zh-TW">4.2 等溫線形狀</span><span data-content-lang="en" lang="en">4.2 Isotherm shape</span></a></li>
+    <li class="nsub"><a href="#s4-3"><span data-content-lang="zh" lang="zh-TW">4.3 Freundlich</span><span data-content-lang="en" lang="en">4.3 Freundlich</span></a></li>
+    <li class="nsub"><a href="#s4-4"><span data-content-lang="zh" lang="zh-TW">4.4 Langmuir</span><span data-content-lang="en" lang="en">4.4 Langmuir</span></a></li>
+    <li class="nsub"><a href="#s4-5"><span data-content-lang="zh" lang="zh-TW">4.5 BET</span><span data-content-lang="en" lang="en">4.5 BET</span></a></li>
+    <li class="ns"><span data-content-lang="zh" lang="zh-TW">章末整理</span><span data-content-lang="en" lang="en">Wrap-up</span></li>
+    <li><a href="#summary"><span data-content-lang="zh" lang="zh-TW">本章摘要</span><span data-content-lang="en" lang="en">Summary</span></a></li>
+    <li><a href="#common-mistakes"><span data-content-lang="zh" lang="zh-TW">常見錯誤</span><span data-content-lang="en" lang="en">Common mistakes</span></a></li>
+    <li><a href="#self-check"><span data-content-lang="zh" lang="zh-TW">自我檢測</span><span data-content-lang="en" lang="en">Self-check</span></a></li>
+    <li><a href="#extras"><span data-content-lang="zh" lang="zh-TW">延伸閱讀</span><span data-content-lang="en" lang="en">Further reading</span></a></li>
+  </ul>
+  <div class="sidebar-tools"><button type="button" data-action="toggle-theme" aria-label="切換深色或淺色模式">切換顯示主題</button></div>
+</nav>
+
+<main class="chapter-page" data-chapter-title="吸附" data-prev-href="ch03_molecular_weight_zh.html" data-prev-label="分子量與粒子重量" data-next-href="ch05_micromeritics_zh.html" data-next-label="微粉學">
+  <header class="chapter-header">
+    <div class="tag">Ch 4 · lecture Ch 3</div>
+    <h1><span data-content-lang="zh" lang="zh-TW">吸附</span><span data-content-lang="en" lang="en">Adsorption</span></h1>
+    <p class="chapter-subtitle" lang="en">Pharmaceutics I · Liaw 2024 · PDF pp. 41–48</p>
+    <div class="chapter-meta" data-display-group="source"><span>Pharmaceutics I</span><span>廖嘉鴻 (Liaw)</span><span>pp. 41–48</span></div>
+  </header>
+
+  <section id="preview">
+    <h2><span data-content-lang="zh" lang="zh-TW">本章預覽</span><span data-content-lang="en" lang="en">Chapter preview</span></h2>
+    <div class="chapter-preview" data-display-group="orientation">
+      <h3><span data-content-lang="zh" lang="zh-TW">核心問題</span><span data-content-lang="en" lang="en">Core question</span></h3>
+      <div class="core-question">
+        <span data-content-lang="zh" lang="zh-TW">藥物分子如何附著在固體或界面上？附著量如何隨濃度變化，又如何用等溫線描述？</span>
+        <span data-content-lang="en" lang="en">How do drug molecules adhere to a surface, and how does the adsorbed amount change with concentration?</span>
+      </div>
+      <h3><span data-content-lang="zh" lang="zh-TW">學習目標</span><span data-content-lang="en" lang="en">Objectives</span></h3>
+      <ol class="learning-objectives">
+        <li><span data-content-lang="zh" lang="zh-TW">分清物理吸附與化學吸附，以及吸附劑與吸附質。</span><span data-content-lang="en" lang="en">Distinguish physisorption from chemisorption, and adsorbent from sorbate.</span></li>
+        <li><span data-content-lang="zh" lang="zh-TW">讀懂 $x/m$ 對 $C$ 的等溫線，並指出單層飽和。</span><span data-content-lang="en" lang="en">Read an $x/m$ versus $C$ isotherm and locate monolayer saturation.</span></li>
+        <li><span data-content-lang="zh" lang="zh-TW">比較 Freundlich、Langmuir 與 BET 的假設與適用範圍。</span><span data-content-lang="en" lang="en">Compare Freundlich, Langmuir, and BET assumptions and limits.</span></li>
+      </ol>
+      <div class="callout-warn prerequisite"><strong><span data-content-lang="zh" lang="zh-TW">先備知識</span><span data-content-lang="en" lang="en">Prerequisites</span></strong><br>
+        <span data-content-lang="zh" lang="zh-TW">需要膠體／分散系統與界面的直觀：粒子有表面、表面能吸附溶質。</span>
+        <span data-content-lang="en" lang="en">You need the idea that dispersed particles have surfaces that can take up solute.</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="s4-1">
+    <h2><span data-content-lang="zh" lang="zh-TW">4.1 定義與名詞</span><span data-content-lang="en" lang="en">4.1 Definitions</span></h2>
+    <div class="section-keypoints" data-display-group="keypoints"><strong><i data-lucide="key-round" class="course-icon" aria-hidden="true"></i> <span data-content-lang="zh" lang="zh-TW">本節重點</span><span data-content-lang="en" lang="en">Key points</span></strong>
+      <span>① <span data-content-lang="zh" lang="zh-TW">吸附是分子附著在另一物質表面</span><span data-content-lang="en" lang="en">Adsorption is adhesion onto a surface</span></span>
+      <span>② <span data-content-lang="zh" lang="zh-TW">物理吸附靠弱 van der Waals 力</span><span data-content-lang="en" lang="en">Physisorption uses weak van der Waals forces</span></span>
+      <span>③ <span data-content-lang="zh" lang="zh-TW">化學吸附形成較強化學鍵</span><span data-content-lang="en" lang="en">Chemisorption uses strong chemical bonds</span></span>
+    </div>
+    <p><span data-content-lang="zh" lang="zh-TW">講義把<strong>吸附（adsorption）</strong>定義為：液體、氣體或溶解物質的分子，附著到另一物質的表面。</span><span data-content-lang="en" lang="en"><strong>Adsorption</strong> is adhesion of molecules of a liquid, gas, or dissolved substance to the surface of another substance.</span></p>
+    <ul class="content">
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>物理吸附（physical adsorption）</strong>：靠弱的 van der Waals 型作用。</span><span data-content-lang="en" lang="en"><strong>Physical adsorption</strong>: molecular adherence through weak van der Waals-type forces.</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>化學吸附（chemisorption）</strong>：靠較強的化學鍵。</span><span data-content-lang="en" lang="en"><strong>Chemisorption</strong>: molecular adherence by strong chemical bonds.</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>吸附劑（adsorbent, $M$）</strong>：提供表面、承接他物的材料。</span><span data-content-lang="en" lang="en"><strong>Adsorbent ($M$)</strong>: material that adsorbs other substances onto its surface.</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW"><strong>吸附質（sorbate / adsorbate, $X$）</strong>：被吸附的物質。</span><span data-content-lang="en" lang="en"><strong>Sorbate (adsorbate, $X$)</strong>: substance being adsorbed.</span></li>
+    </ul>
+    <p><span data-content-lang="zh" lang="zh-TW"><strong>吸附等溫線（adsorption isotherm）</strong>是定溫下，吸附量對吸附質濃度的圖：$x/m$ 對 $C$。</span><span data-content-lang="en" lang="en">An <strong>adsorption isotherm</strong> plots the amount of sorbate adsorbed versus sorbate concentration at constant temperature ($x/m$ vs $C$).</span></p>
+    <div class="callout" data-display-group="supplemental"><strong><span data-content-lang="zh" lang="zh-TW">教學補充</span><span data-content-lang="en" lang="en">Teaching note</span></strong><br>
+      <span data-content-lang="zh" lang="zh-TW">吸附發生在表面；吸收（absorption）是進入內部。講義未寫吸收，這裡只作對照，避免把兩個詞混用。</span>
+      <span data-content-lang="en" lang="en">Adsorption is a surface process. Absorption means uptake into the bulk. The lecture does not define absorption; this contrast is a teaching note.</span>
+    </div>
+  </section>
+
+  <section id="s4-2">
+    <h2><span data-content-lang="zh" lang="zh-TW">4.2 等溫線形狀</span><span data-content-lang="en" lang="en">4.2 Isotherm shape</span></h2>
+    <div class="section-keypoints" data-display-group="keypoints"><strong><i data-lucide="key-round" class="course-icon" aria-hidden="true"></i> <span data-content-lang="zh" lang="zh-TW">本節重點</span><span data-content-lang="en" lang="en">Key points</span></strong>
+      <span>① <span data-content-lang="zh" lang="zh-TW">低濃度時 $x/m$ 隨 $C$ 上升</span><span data-content-lang="en" lang="en">At low $C$, $x/m$ rises with $C$</span></span>
+      <span>② <span data-content-lang="zh" lang="zh-TW">高濃度趨近單層飽和</span><span data-content-lang="en" lang="en">At high $C$ the curve approaches monolayer saturation</span></span>
+      <span>③ <span data-content-lang="zh" lang="zh-TW">平台對應 $(X/M)_{\mathrm{max}}$</span><span data-content-lang="en" lang="en">The plateau is $(X/M)_{\mathrm{max}}$</span></span>
+    </div>
+    <p><span data-content-lang="zh" lang="zh-TW">典型等溫線從原點升起，斜率逐漸變小，最後接近水平。</span><span data-content-lang="en" lang="en">A typical isotherm rises from the origin, then flattens toward a horizontal limit.</span></p>
+    <figure class="figure" data-display-group="visual">
+      <img src="../../pages/slides/fig_ch04-p043-1_c.png" alt="講義 p.43：典型吸附等溫線：$x/m$ 對 $C$，單層飽和平台。" width="1270" height="713" loading="eager" decoding="async">
+      <figcaption><span data-content-lang="zh" lang="zh-TW"><strong>圖 4.1</strong>（講義 p.43）典型吸附等溫線：$x/m$ 對 $C$，單層飽和平台。</span><span data-content-lang="en" lang="en"><strong>Fig. 4.1</strong> (lecture p.43) Typical adsorption isotherm: $x/m$ vs $C$, monolayer plateau.</span></figcaption>
+    </figure>
+
+    <p><span data-content-lang="zh" lang="zh-TW">講義把這個水平極限標成 <strong>monolayer, saturated</strong>：表面已被單層吸附質佔滿。</span><span data-content-lang="en" lang="en">The lecture labels the limit <strong>monolayer, saturated</strong>: the surface is covered by a close-packed monolayer.</span></p>
+  </section>
+
+  <section id="s4-3">
+    <h2><span data-content-lang="zh" lang="zh-TW">4.3 Freundlich 等溫線</span><span data-content-lang="en" lang="en">4.3 Freundlich isotherm</span></h2>
+    <div class="section-keypoints" data-display-group="keypoints"><strong><i data-lucide="key-round" class="course-icon" aria-hidden="true"></i> <span data-content-lang="zh" lang="zh-TW">本節重點</span><span data-content-lang="en" lang="en">Key points</span></strong>
+      <span>① <span data-content-lang="zh" lang="zh-TW">經驗式：$x/m = k C^{1/n}$</span><span data-content-lang="en" lang="en">Empirical form: $x/m = k C^{1/n}$</span></span>
+      <span>② <span data-content-lang="zh" lang="zh-TW">對數圖斜率是 $1/n$</span><span data-content-lang="en" lang="en">The log–log slope is $1/n$</span></span>
+      <span>③ <span data-content-lang="zh" lang="zh-TW">只在中等濃度較可靠</span><span data-content-lang="en" lang="en">It holds at moderate concentration, not at very low $C$</span></span>
+    </div>
+    <p><span data-content-lang="zh" lang="zh-TW">Freundlich 式把吸附量寫成濃度的冪次。$k$ 是結合常數；$n$ 通常大於 1。</span><span data-content-lang="en" lang="en">The Freundlich equation writes uptake as a power of concentration. $k$ is a binding constant; $n$ is usually greater than 1.</span></p>
+    <div class="formula-card" data-display-group="formula">
+      <div class="formula-label"><span data-content-lang="zh" lang="zh-TW">Freundlich 式（講義 p.44）</span><span data-content-lang="en" lang="en">Freundlich equation (lecture p.44)</span></div>
+      <div class="eq">$$\frac{x}{m}=k C^{1/n}$$</div>
+      <div class="formula-note"><span data-content-lang="zh" lang="zh-TW">對數形：$\log(x/m)=\log k+(1/n)\log C$。低濃度不直線，只在中等濃度較符合。</span><span data-content-lang="en" lang="en">Log form: $\log(x/m)=\log k+(1/n)\log C$. Not linear at low $C$; obeyed at moderate $C$.</span></div>
+    </div>
+  </section>
+
+  <section id="s4-4">
+    <h2><span data-content-lang="zh" lang="zh-TW">4.4 Langmuir 等溫線</span><span data-content-lang="en" lang="en">4.4 Langmuir isotherm</span></h2>
+    <div class="section-keypoints" data-display-group="keypoints"><strong><i data-lucide="key-round" class="course-icon" aria-hidden="true"></i> <span data-content-lang="zh" lang="zh-TW">本節重點</span><span data-content-lang="en" lang="en">Key points</span></strong>
+      <span>① <span data-content-lang="zh" lang="zh-TW">假設單層、相鄰分子不互吸互斥</span><span data-content-lang="en" lang="en">Assumes a monolayer and no neighbor attraction or repulsion</span></span>
+      <span>② <span data-content-lang="zh" lang="zh-TW">吸附與脫附速率在平衡時相等</span><span data-content-lang="en" lang="en">Adsorption and desorption rates are equal at equilibrium</span></span>
+      <span>③ <span data-content-lang="zh" lang="zh-TW">直線化圖的斜率給出 $(x/m)_{\max}$</span><span data-content-lang="en" lang="en">The linearized plot slope gives $(x/m)_{\max}$</span></span>
+    </div>
+    <p><span data-content-lang="zh" lang="zh-TW">Langmuir 模型把表面看成有限位置。佔有分率 $\theta$ 等於 $x/m$ 相對單層上限的比例。</span><span data-content-lang="en" lang="en">Langmuir treats the surface as a limited set of sites. The occupied fraction $\theta$ is $x/m$ relative to the monolayer limit.</span></p>
+    <figure class="figure" data-display-group="visual">
+      <img src="../../pages/slides/fig_ch04-p046-d1_c.png" alt="講義 p.46：Langmuir 直線化：$C/(x/m)$ 對 $C$。" width="811" height="550" loading="lazy" decoding="async">
+      <figcaption><span data-content-lang="zh" lang="zh-TW"><strong>圖 4.2</strong>（講義 p.46）Langmuir 直線化：$C/(x/m)$ 對 $C$。</span><span data-content-lang="en" lang="en"><strong>Fig. 4.2</strong> (lecture p.46) Langmuir linearization: $C/(x/m)$ versus $C$.</span></figcaption>
+    </figure>
+
+    <ul class="content">
+      <li><span data-content-lang="zh" lang="zh-TW">相鄰已吸附分子不互相吸引或排斥。</span><span data-content-lang="en" lang="en">Neighboring adsorbed molecules do not attract or repel each other.</span></li>
+      <li><span data-content-lang="zh" lang="zh-TW">吸附劑被緊密單層覆蓋時即飽和。</span><span data-content-lang="en" lang="en">The adsorbent is saturated when covered by a close-packed monolayer.</span></li>
+    </ul>
+    <div class="formula-card" data-display-group="formula">
+      <div class="formula-label"><span data-content-lang="zh" lang="zh-TW">Langmuir 單層式（講義 p.45–46）</span><span data-content-lang="en" lang="en">Langmuir monolayer equation (lecture p.45–46)</span></div>
+      <div class="eq">$$\frac{x}{m}=\frac{(x/m)_{\max}\, bC}{1+bC}$$</div>
+      <div class="formula-note"><span data-content-lang="zh" lang="zh-TW">$b=k_1/k_2$。$r_1=k_1 C(1-\theta)$，$r_2=k_2\theta$，平衡時 $r_1=r_2$。</span><span data-content-lang="en" lang="en">$b=k_1/k_2$. $r_1=k_1 C(1-\theta)$, $r_2=k_2\theta$, and $r_1=r_2$ at equilibrium.</span></div>
+    </div>
+    <p><span data-content-lang="zh" lang="zh-TW">$(x/m)_{\max}$ 是 1 g 吸附劑完成單層時能吸附的量。</span><span data-content-lang="en" lang="en">$(x/m)_{\max}$ is the sorbate that 1 g of adsorbent can hold when the monolayer is complete.</span></p>
+  </section>
+
+  <section id="s4-5">
+    <h2><span data-content-lang="zh" lang="zh-TW">4.5 BET 等溫線</span><span data-content-lang="en" lang="en">4.5 BET isotherm</span></h2>
+    <div class="section-keypoints" data-display-group="keypoints"><strong><i data-lucide="key-round" class="course-icon" aria-hidden="true"></i> <span data-content-lang="zh" lang="zh-TW">本節重點</span><span data-content-lang="en" lang="en">Key points</span></strong>
+      <span>① <span data-content-lang="zh" lang="zh-TW">BET 允許第二層以上的吸附</span><span data-content-lang="en" lang="en">BET allows layers beyond the first monolayer</span></span>
+      <span>② <span data-content-lang="zh" lang="zh-TW">$C_0$ 是吸附劑被吸附質飽和時的濃度</span><span data-content-lang="en" lang="en">$C_0$ is the sorbate concentration at adsorbent saturation</span></span>
+      <span>③ <span data-content-lang="zh" lang="zh-TW">膝部附近對應 $(x/m)_{\max}$</span><span data-content-lang="en" lang="en">The knee of the curve marks $(x/m)_{\max}$</span></span>
+    </div>
+    <p><span data-content-lang="zh" lang="zh-TW">當濃度接近飽和，吸附不必停在單層。BET（Brunauer–Emmett–Teller）描述多層。</span><span data-content-lang="en" lang="en">Near saturation, uptake need not stop at one layer. BET (Brunauer–Emmett–Teller) describes multilayers.</span></p>
+    <figure class="figure" data-display-group="visual">
+      <img src="../../pages/slides/fig_ch04-p047-1_c.png" alt="講義 p.47：BET 等溫線：$C/C_0$ 與膝部單層容量。" width="739" height="638" loading="lazy" decoding="async">
+      <figcaption><span data-content-lang="zh" lang="zh-TW"><strong>圖 4.3</strong>（講義 p.47）BET 等溫線：$C/C_0$ 與膝部單層容量。</span><span data-content-lang="en" lang="en"><strong>Fig. 4.3</strong> (lecture p.47) BET isotherm: $C/C_0$ and the monolayer knee.</span></figcaption>
+    </figure>
+
+    <p><span data-content-lang="zh" lang="zh-TW">$b$ 正比於第一層吸附熱與後續層冷凝潛熱之差。</span><span data-content-lang="en" lang="en">$b$ is proportional to the difference between the heat of adsorption of the first layer and the latent heat of condensation of higher layers.</span></p>
+    <div class="formula-card" data-display-group="formula">
+      <div class="formula-label"><span data-content-lang="zh" lang="zh-TW">BET 關係（講義 p.47，符號待核）</span><span data-content-lang="en" lang="en">BET relation (lecture p.47; symbols NEEDS_CHECK)</span></div>
+      <div class="eq">$$\frac{C}{(x/m)(C_0-C)}=\frac{1}{(x/m)_{\max} b}+\frac{b-1}{(x/m)_{\max} b}\frac{C}{C_0}$$</div>
+      <div class="formula-note"><span data-content-lang="zh" lang="zh-TW">投影片公式被拆成向量碎片。此式依講義符號與標準 BET 形重建。</span><span data-content-lang="en" lang="en">Slide glyphs were fragmented. This form follows lecture symbols and the standard BET linearization.</span></div>
+    </div>
+  </section>
+
+  <section id="summary" data-display-group="keypoints">
+    <h2><span data-content-lang="zh" lang="zh-TW">本章摘要</span><span data-content-lang="en" lang="en">Summary</span></h2>
+    <div class="chapter-summary">
+      <ul class="content">
+        <li><span data-content-lang="zh" lang="zh-TW">等溫線把定溫吸附量連到濃度 $C$。</span><span data-content-lang="en" lang="en">The isotherm links uptake at constant temperature to concentration $C$.</span></li>
+        <li><span data-content-lang="zh" lang="zh-TW">Freundlich：經驗冪次，中等濃度較適用。</span><span data-content-lang="en" lang="en">Freundlich: empirical power law, better at moderate $C$.</span></li>
+        <li><span data-content-lang="zh" lang="zh-TW">Langmuir：單層飽和，可用直線化求 $(x/m)_{\max}$ 與 $b$。</span><span data-content-lang="en" lang="en">Langmuir: monolayer saturation; linearize to get $(x/m)_{\max}$ and $b$.</span></li>
+        <li><span data-content-lang="zh" lang="zh-TW">BET：允許多層，用 $C/C_0$ 描述接近飽和的行為。</span><span data-content-lang="en" lang="en">BET: multilayer uptake, described with $C/C_0$ near saturation.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="common-mistakes" data-display-group="keypoints">
+    <h2><span data-content-lang="zh" lang="zh-TW">常見錯誤</span><span data-content-lang="en" lang="en">Common mistakes</span></h2>
+    <div class="callout-warn"><strong><i data-lucide="zap" class="course-icon" aria-hidden="true"></i> <span data-content-lang="zh" lang="zh-TW">不要把三條等溫線當成同一件事</span><span data-content-lang="en" lang="en">Do not treat the three isotherms as interchangeable</span></strong><br>
+      <span data-content-lang="zh" lang="zh-TW">Freundlich 不保證出現單層平台。Langmuir 不處理多層。BET 的 $C_0$ 不是普通溶液濃度 $C$。</span>
+      <span data-content-lang="en" lang="en">Freundlich does not require a monolayer plateau. Langmuir does not treat multilayers. BET’s $C_0$ is not the same as ordinary $C$.</span>
+    </div>
+  </section>
+
+  <section id="self-check" data-display-group="practice">
+    <h2><span data-content-lang="zh" lang="zh-TW">自我檢測</span><span data-content-lang="en" lang="en">Self-check</span></h2>
+    <details class="self-check-item">
+      <summary><span data-content-lang="zh" lang="zh-TW">等溫線出現水平平台，較符合哪一個模型？</span><span data-content-lang="en" lang="en">A horizontal plateau is more consistent with which model?</span></summary>
+      <div class="self-check-answer"><span data-content-lang="zh" lang="zh-TW">Langmuir 單層飽和。Freundlich 在講義中被標成中等濃度才適用，且對數圖是斜線而非平台。</span><span data-content-lang="en" lang="en">Langmuir monolayer saturation. Freundlich is stated to hold at moderate $C$, and its log plot is a slope, not a plateau.</span></div>
+    </details>
+    <details class="self-check-item">
+      <summary><span data-content-lang="zh" lang="zh-TW">$C/C_0$ 接近 1 且曲線在膝部後再上升，代表什麼？</span><span data-content-lang="en" lang="en">If $C/C_0$ approaches 1 and the curve rises after a knee, what does that mean?</span></summary>
+      <div class="self-check-answer"><span data-content-lang="zh" lang="zh-TW">接近吸附質飽和，BET 多層開始明顯；膝部附近仍可讀 $(x/m)_{\max}$。</span><span data-content-lang="en" lang="en">The system is near sorbate saturation; BET multilayers become visible, while the knee still locates $(x/m)_{\max}$.</span></div>
+    </details>
+  </section>
+
+  <section id="extras" data-display-group="resource">
+    <h2><span data-content-lang="zh" lang="zh-TW">延伸閱讀</span><span data-content-lang="en" lang="en">Further reading</span></h2>
+    <div class="further-reading">
+      <p><span data-content-lang="zh" lang="zh-TW">來源：2024 Liaw《Pharmaceutics I》講義 Chapter 3，PDF 第 41–48 頁。講義封面所列參考書含 Martin’s Physical Pharmacy 與 Ansel 劑型教科書，尚未逐條核對進本頁。</span><span data-content-lang="en" lang="en">Source: 2024 Liaw Pharmaceutics I lecture, Chapter 3, PDF pp. 41–48. Cover references include Martin’s Physical Pharmacy and Ansel; those books are not yet mapped into this page.</span></p>
+    </div>
+  </section>
+</main>
+</body>
+</html>
