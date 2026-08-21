@@ -208,9 +208,22 @@
   .formula-card { margin: 1.4rem 0; padding: 1.2rem; border: 1px solid var(--course-border); border-radius: var(--course-radius); background: var(--course-surface); box-shadow: 0 4px 16px rgb(24 39 58 / 4%); }
   .formula-label { color: var(--course-accent); font-weight: 800; }
   .eq, mjx-container[display="true"] { min-width: 0; max-width: 100%; overflow-x: auto; overflow-y: hidden; padding-block: 0.35rem; overscroll-behavior-inline: contain; }
-  .chapter-page mjx-container:not([display="true"]) { display: inline-block; max-width: 100%; overflow: visible; vertical-align: middle; }
+  .chapter-page mjx-container:not([display="true"]) { display: inline-block; max-width: 100%; overflow: visible; vertical-align: -0.12em; margin-inline: 0.06em 0.14em; }
+  .chapter-page p mjx-container[display="true"],
+  .chapter-page li mjx-container[display="true"],
+  .formula-note mjx-container[display="true"],
+  .example-body mjx-container[display="true"],
+  .section-keypoints mjx-container[display="true"] {
+    display: block;
+    margin-block: 0.65rem;
+  }
   mjx-assistive-mml { position: absolute !important; width: 1px !important; height: 1px !important; margin: -1px !important; padding: 0 !important; overflow: hidden !important; clip: rect(0 0 0 0) !important; white-space: nowrap !important; border: 0 !important; }
-  .formula-note { color: var(--course-muted); font-size: var(--course-fs-note); }
+  .formula-card .eq { margin-block: 0.55rem 0.85rem; }
+  .formula-note { color: var(--course-muted); font-size: var(--course-fs-note); line-height: 1.68; }
+  html[data-content-lang="en"] .formula-note,
+  html[data-content-lang="en"] .section-keypoints > span,
+  html[data-content-lang="en"] .chapter-page p,
+  html[data-content-lang="en"] .chapter-page li { line-height: 1.72; text-wrap: pretty; }
 
   details.example, details.derive, details.self-check-item { margin: 1.1rem 0; overflow: hidden; border: 1px solid color-mix(in srgb, var(--course-example) 40%, var(--course-border)); border-left: 5px solid var(--course-example); border-radius: var(--course-radius-sm); background: var(--course-example-soft); }
   details.beginner-layer { margin: 1.1rem 0; overflow: hidden; border: 1px solid color-mix(in srgb, var(--course-accent) 40%, var(--course-border)); border-left: 5px solid var(--course-accent); border-radius: var(--course-radius); background: var(--course-accent-soft); }
@@ -725,7 +738,7 @@ html[data-focus="on"] .portal-home-link:focus-visible {
   opacity: 1;
 }
 
-@media (max-width: 768px) {
+@media (max-width: 1024px) {
   html[data-focus="on"] {
     --course-sidebar-width: 280px;
   }
@@ -758,7 +771,7 @@ html[data-focus="on"] .portal-home-link:focus-visible {
   @media (max-width: 900px) {
     .learning-objectives, .card-grid[data-columns="3"] { grid-template-columns: 1fr 1fr; }
   }
-  @media (max-width: 768px) {
+  @media (max-width: 1024px) {
     html, body { overflow-x: clip; }
     .sidebar { transform: translateX(-100%); transition: transform 0.18s ease-out; }
     .sidebar.open { transform: none; }
@@ -768,7 +781,8 @@ html[data-focus="on"] .portal-home-link:focus-visible {
     .learning-objectives, .card-grid, .figure-grid, .chapter-pager { grid-template-columns: 1fr !important; }
     .chapter-pager > :last-child { text-align: left; }
     .chapter-page > *, .chapter-page section > * { min-width: 0; max-width: 100%; }
-    p, li { overflow-wrap: anywhere; }
+    p, li, .formula-note, .section-keypoints > span { overflow-wrap: break-word; }
+    .section-keypoints { gap: 0.5rem; }
     .display-reveal-notice { align-items: flex-start; flex-direction: column; }
     .display-settings-dialog { width: calc(100vw - 1rem); max-height: calc(100dvh - 1rem); }
     .display-options { grid-template-columns: 1fr; }

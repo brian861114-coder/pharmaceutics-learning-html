@@ -60,7 +60,7 @@ html body .sidebar-collapse-button svg.lucide {
   height: 1.15em;
 }
 
-@media (min-width: 769px) {
+@media (min-width: 1025px) {
   html body.sidebar-collapsed .sidebar {
     /* Prefer left offset over transform: some host shells zero-out percentage/matrix transforms. */
     inset: 0 auto 0 calc(-1 * var(--course-sidebar-width));
@@ -258,7 +258,7 @@ html body .chapter-pager strong {
 html body .chapter-pager a:hover { border-color: var(--course-accent); background: var(--course-accent-soft); }
 html body .chapter-pager [aria-disabled="true"] { opacity: 0.58; }
 
-@media (max-width: 768px) {
+@media (max-width: 1024px) {
   html body .sidebar-collapse-button { display: none; }
   html body .sidebar { transform: translateX(-100%); transition: transform 0.22s; }
   html body .sidebar.open { transform: none; pointer-events: auto; }

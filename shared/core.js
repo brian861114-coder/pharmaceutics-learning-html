@@ -186,7 +186,7 @@
     menu.addEventListener("click", () => setMenu(!sidebar.classList.contains("open")));
     overlay.addEventListener("click", () => setMenu(false));
     sidebar.addEventListener("click", event => {
-      if (event.target.closest("a") && matchMedia("(max-width: 768px)").matches) setMenu(false);
+      if (event.target.closest("a") && matchMedia("(max-width: 1024px)").matches) setMenu(false);
     });
     document.addEventListener("keydown", event => {
       if (event.key === "Escape") setMenu(false);
@@ -513,7 +513,7 @@
   };
 
   const onFocusPointerMove = event => {
-    if (html.dataset.focus !== "on" || html.dataset.ruler !== "on" || matchMedia("(max-width: 768px)").matches) return;
+    if (html.dataset.focus !== "on" || html.dataset.ruler !== "on" || matchMedia("(max-width: 1024px)").matches) return;
     placeFocusRuler(event.clientY);
   };
   const onFocusScroll = () => {
